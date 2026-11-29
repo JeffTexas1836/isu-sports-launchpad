@@ -1,14 +1,34 @@
 {
-  "updated_at": "2026-11-28T05:47:12-06:00",
+  "updated_at": "2026-11-29T05:48:06-06:00",
   "last_slot": "6am CT",
   "last_published": true,
   "pages_url": "https://jefftexas1836.github.io/isu-sports-launchpad/",
-  "reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt--Tz93Fi4v_I, yt-2vUvC0531Fw, yt-BtedeN1BJvE, yt-I-qjEwB2AQQ, yt-Tg3IsfjTn9c; new high-signal social in top8: cf-radio-recap-no-13-st-john-s-scores-34-po, cf-release-iowa-state-women-drain-16-3-poin, cf-t-j-otzelberger-st-john-s-postgame-press",
-  "change_summary": "Saturday 6am CT refresh: Daily Clone pair unchanged — Three Keys to Farmaggedon remains first, Previewing Tennessee in Vegas remains second. New on the launchpad: The Breakfast Club Talks Iowa State | The Night Cap; T.J. Otzelberger St. John's Postgame Press Conference; Week 13 Picks & Preview | Picks After Dark; St. John's Recap with Jake Brend; CF POSTGAME: Iowa State falls to St. John's; DYNASTY: Iowa State Set To CRUSH Kansas State In Final Farmageddon, Earning Bowl Eligibility; RELEASE: Iowa State women drain 16 3-pointers, rout Belmont in the Bahamas; T.J. Otzelberger St. John’s Postgame Press Conference.",
-  "generated_at": "2026-11-28T05:47:09-06:00",
-  "generated_at_display": "Sat Nov 28, 2026 · 5:47 AM CT",
+  "reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-94h8tJuQ7tU, yt-OONKk7cs8D8, yt-UM7zZYihuIU, yt-Za82zCCuOBk, yt-k3fEomc3FWE, yt-tgDuEa-5uB4; new high-signal social in top8: cf-farmaggedon-recap-with-jake-brend, cf-gray-flora-not-concerned-with-earning-fl, cf-peterson-aiden-flora-gives-iowa-state-pl, cf-williams-not-all-six-win-seasons-are-cre, ie-iowa-state-is-bowl-eligible-cyclones-run",
+  "change_summary": "Sunday 6am CT refresh: Daily Clone pair unchanged — Three Keys to Farmaggedon remains first, Previewing Tennessee in Vegas remains second. New on the launchpad: Farmaggedon Recap with Jake Brend; Jimmy Rogers K-State Postgame Press Conference; HIGHLIGHTS: Iowa State wins the Farmaggedon, 38-20; CF POSTGAME: Iowa State beats Kansas State to secure bowl eligibility; Aiden Flora K-State Postgame Interview; IOWA STATE IS BOWL ELIGIBLE! Cyclones Run Wild on Kansas State | Instant Iowa State; WILLIAMS: Not all six-win seasons are created equal; Farmaggedon Recap with Jake Brend.",
+  "generated_at": "2026-11-29T05:48:06-06:00",
+  "generated_at_display": "Sun Nov 29, 2026 · 5:48 AM CT",
   "meaningful": true,
   "daily_clones": [
+    {
+      "title": "Three Keys to Farmaggedon | DAILY CLONE",
+      "url": "https://www.youtube.com/watch?v=UONA6Cy2eAg",
+      "published_display": "2 days ago"
+    },
+    {
+      "title": "Previewing Tennessee in Vegas | DAILY CLONE",
+      "url": "https://www.youtube.com/watch?v=d5gK-VRSJL8",
+      "published_display": "3 days ago"
+    }
+  ],
+  "last_checked_at": "2026-11-29T05:48:06-06:00",
+  "last_checked_slot": "6am CT Sun Nov 29",
+  "last_check_meaningful": true,
+  "last_check_published": true,
+  "last_check_reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-94h8tJuQ7tU, yt-OONKk7cs8D8, yt-UM7zZYihuIU, yt-Za82zCCuOBk, yt-k3fEomc3FWE, yt-tgDuEa-5uB4; new high-signal social in top8: cf-farmaggedon-recap-with-jake-brend, cf-gray-flora-not-concerned-with-earning-fl, cf-peterson-aiden-flora-gives-iowa-state-pl, cf-williams-not-all-six-win-seasons-are-cre, ie-iowa-state-is-bowl-eligible-cyclones-run",
+  "prior_meaningful": true,
+  "prior_reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt--Tz93Fi4v_I, yt-2vUvC0531Fw, yt-BtedeN1BJvE, yt-I-qjEwB2AQQ, yt-Tg3IsfjTn9c; new high-signal social in top8: cf-radio-recap-no-13-st-john-s-scores-34-po, cf-release-iowa-state-women-drain-16-3-poin, cf-t-j-otzelberger-st-john-s-postgame-press",
+  "prior_change_summary": "Saturday 6am CT refresh: Daily Clone pair unchanged — Three Keys to Farmaggedon remains first, Previewing Tennessee in Vegas remains second. New on the launchpad: The Breakfast Club Talks Iowa State | The Night Cap; T.J. Otzelberger St. John's Postgame Press Conference; Week 13 Picks & Preview | Picks After Dark; St. John's Recap with Jake Brend; CF POSTGAME: Iowa State falls to St. John's; DYNASTY: Iowa State Set To CRUSH Kansas State In Final Farmageddon, Earning Bowl Eligibility; RELEASE: Iowa State women drain 16 3-pointers, rout Belmont in the Bahamas; T.J. Otzelberger St. John’s Postgame Press Conference.",
+  "prior_daily_clones": [
     {
       "title": "Three Keys to Farmaggedon | DAILY CLONE",
       "url": "https://www.youtube.com/watch?v=UONA6Cy2eAg",
@@ -20,32 +40,12 @@
       "published_display": "2 days ago"
     }
   ],
-  "last_checked_at": "2026-11-28T05:47:09-06:00",
-  "last_checked_slot": "6am CT Sat Nov 28",
-  "last_check_meaningful": true,
-  "last_check_published": true,
-  "last_check_reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt--Tz93Fi4v_I, yt-2vUvC0531Fw, yt-BtedeN1BJvE, yt-I-qjEwB2AQQ, yt-Tg3IsfjTn9c; new high-signal social in top8: cf-radio-recap-no-13-st-john-s-scores-34-po, cf-release-iowa-state-women-drain-16-3-poin, cf-t-j-otzelberger-st-john-s-postgame-press",
-  "prior_meaningful": true,
-  "prior_reason": "Daily Clone URL changed; YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt--tXRWXrx7WA, yt-5sKlqdzPIcA, yt-DEVvx_EISzg, yt-MwaN0sZv9Us, yt-UONA6Cy2eAg, yt-h3XtHY-b3u4, yt-kHM1h9ZhzwM; new high-signal social in top8: cf-big-12-buzz-rivalry-week-preview, cf-tennessee-recap-with-jake-brend, ie-aiden-flora-returning-to-iowa-state-is-h, ie-iowa-state-vs-kansas-state-prediction-ca",
-  "prior_change_summary": "Friday 6am CT refresh: New Daily Clone — Three Keys to Farmaggedon is first; Previewing Tennessee in Vegas moves to second. New on the launchpad: Three Keys to Farmaggedon | DAILY CLONE; T.J. Otzelberger Tennessee Postgame Press Conference; CF POSTGAME: Iowa State falls to Tennessee in second round of the Players Era 16; Tennessee Recap with Jake Brend; Iowa State Struggles Shooting, Falls To Tennessee | Post PostGame; HIGHLIGHTS: Iowa State gets shut down by Tennessee, 75-64.; Tennessee Recap with Jake Brend; Big 12 Buzz: Rivalry Week Preview.",
-  "prior_daily_clones": [
-    {
-      "title": "Three Keys to Farmaggedon | DAILY CLONE",
-      "url": "https://www.youtube.com/watch?v=UONA6Cy2eAg",
-      "published_display": "10 hours ago"
-    },
-    {
-      "title": "Previewing Tennessee in Vegas | DAILY CLONE",
-      "url": "https://www.youtube.com/watch?v=d5gK-VRSJL8",
-      "published_display": "1 day ago"
-    }
-  ],
   "prior_last_published": true,
-  "prior_updated_at": "2026-11-27T05:46:12-06:00",
+  "prior_updated_at": "2026-11-28T05:47:12-06:00",
   "prior_last_slot": "6am CT",
-  "prior_generated_at": "2026-11-27T05:46:08-06:00",
-  "prior_generated_at_display": "Fri Nov 27, 2026 · 5:46 AM CT",
-  "prior_published_at": "2026-11-27T05:46:12-06:00",
+  "prior_generated_at": "2026-11-28T05:47:09-06:00",
+  "prior_generated_at_display": "Sat Nov 28, 2026 · 5:47 AM CT",
+  "prior_published_at": "2026-11-28T05:47:12-06:00",
   "prior_slot": "6am CT",
   "last_actual_publish_at": "2026-11-28T05:47:12-06:00",
   "last_actual_publish_commit": "cf98ea1"
