@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-11-29T14:17:06-06:00",
-  "last_slot": "2pm CT",
+  "updated_at": "2026-11-30T06:10:00-06:00",
+  "last_slot": "6am CT",
   "last_published": true,
   "pages_url": "https://jefftexas1836.github.io/isu-sports-launchpad/",
-  "reason": "YouTube top5 membership changed; new high-signal YT in top8: yt-1MmrLXoN2J4",
-  "change_summary": "Sunday 2pm CT refresh: Daily Clone pair unchanged — Three Keys to Farmaggedon remains first, Previewing Tennessee in Vegas remains second. New on the launchpad: Aiden Flora and Iowa State Run To Bowl Eligibility | Post-PostGame; Iowa State Football Highlights vs. Kansas State (2026); bowl bound ✅🌪️; FARMAGEDDON DUB 🌪️; are you listening? @HeismanTrophy.",
-  "generated_at": "2026-11-29T14:16:18-06:00",
-  "generated_at_display": "Sun Nov 29, 2026 · 2:16 PM CT",
+  "reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt--ecp7eogN5M, yt-Cfp7lo45y8c, yt-EKbaZsVzWAc, yt-iZ_veyuePPU, yt-uMoKcCyEF5I; new high-signal social in top8: cf-monday-musings-cyclones-bowl-a-strike-ov, ie-iowa-s-playoff-fate-in-the-hands-of-cfp",
+  "change_summary": "Monday 6am CT refresh: Daily Clone pair unchanged — Three Keys to Farmaggedon remains first, Previewing Tennessee in Vegas remains second. New on the launchpad: Going Bowling, Aiden Flora, Jimmy Rogers & What's Next | InCYde Zone; Iowa State will go bowling & we couldn’t be more excited | Williams & Blum; The Cyclones are going bowling; Rogers makes case for Flora's Heisman campaign; Iowa's playoff fate in the hands of CFP selection committee, Iowa State going bowling | Two Guys; Monday Musings: Cyclones bowl a strike over the Farmageddon grave; Iowa's playoff fate in the hands of CFP selection committee, Iowa State going bowling | Two Guys (YouTube); BENI 😲🤯 @beni_ngoyi 📺 ESPN+ // #SCTop10.",
+  "generated_at": "2026-11-30T06:09:58-06:00",
+  "generated_at_display": "Mon Nov 30, 2026 · 6:09 AM CT",
   "meaningful": true,
   "daily_clones": [
     {
       "title": "Three Keys to Farmaggedon | DAILY CLONE",
       "url": "https://www.youtube.com/watch?v=UONA6Cy2eAg",
-      "published_display": "2 days ago"
+      "published_display": "3 days ago"
     },
     {
       "title": "Previewing Tennessee in Vegas | DAILY CLONE",
       "url": "https://www.youtube.com/watch?v=d5gK-VRSJL8",
-      "published_display": "3 days ago"
+      "published_display": "4 days ago"
     }
   ],
-  "last_checked_at": "2026-11-29T14:16:33-06:00",
-  "last_checked_slot": "2pm CT Sun Nov 29",
+  "last_checked_at": "2026-11-30T06:10:00-06:00",
+  "last_checked_slot": "6am CT Mon Nov 30",
   "last_check_meaningful": true,
   "last_check_published": true,
-  "last_check_reason": "YouTube top5 membership changed; new high-signal YT in top8: yt-1MmrLXoN2J4",
+  "last_check_reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt--ecp7eogN5M, yt-Cfp7lo45y8c, yt-EKbaZsVzWAc, yt-iZ_veyuePPU, yt-uMoKcCyEF5I; new high-signal social in top8: cf-monday-musings-cyclones-bowl-a-strike-ov, ie-iowa-s-playoff-fate-in-the-hands-of-cfp",
   "prior_meaningful": true,
-  "prior_reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-94h8tJuQ7tU, yt-OONKk7cs8D8, yt-UM7zZYihuIU, yt-Za82zCCuOBk, yt-k3fEomc3FWE, yt-tgDuEa-5uB4; new high-signal social in top8: cf-farmaggedon-recap-with-jake-brend, cf-gray-flora-not-concerned-with-earning-fl, cf-peterson-aiden-flora-gives-iowa-state-pl, cf-williams-not-all-six-win-seasons-are-cre, ie-iowa-state-is-bowl-eligible-cyclones-run",
-  "prior_change_summary": "Sunday 6am CT refresh: Daily Clone pair unchanged — Three Keys to Farmaggedon remains first, Previewing Tennessee in Vegas remains second. New on the launchpad: Farmaggedon Recap with Jake Brend; Jimmy Rogers K-State Postgame Press Conference; HIGHLIGHTS: Iowa State wins the Farmaggedon, 38-20; CF POSTGAME: Iowa State beats Kansas State to secure bowl eligibility; Aiden Flora K-State Postgame Interview; IOWA STATE IS BOWL ELIGIBLE! Cyclones Run Wild on Kansas State | Instant Iowa State; WILLIAMS: Not all six-win seasons are created equal; Farmaggedon Recap with Jake Brend.",
+  "prior_reason": "YouTube top5 membership changed; new high-signal YT in top8: yt-1MmrLXoN2J4",
+  "prior_change_summary": "Sunday 2pm CT refresh: Daily Clone pair unchanged — Three Keys to Farmaggedon remains first, Previewing Tennessee in Vegas remains second. New on the launchpad: Aiden Flora and Iowa State Run To Bowl Eligibility | Post-PostGame; Iowa State Football Highlights vs. Kansas State (2026); bowl bound ✅🌪️; FARMAGEDDON DUB 🌪️; are you listening? @HeismanTrophy.",
   "prior_daily_clones": [
     {
       "title": "Three Keys to Farmaggedon | DAILY CLONE",
@@ -41,12 +41,12 @@
     }
   ],
   "prior_last_published": true,
-  "prior_updated_at": "2026-11-29T05:48:10-06:00",
-  "prior_last_slot": "6am CT",
-  "prior_generated_at": "2026-11-29T05:48:06-06:00",
-  "prior_generated_at_display": "Sun Nov 29, 2026 · 5:48 AM CT",
-  "prior_published_at": "2026-11-29T05:48:10-06:00",
-  "prior_slot": "6am CT",
+  "prior_updated_at": "2026-11-29T14:17:06-06:00",
+  "prior_last_slot": "2pm CT",
+  "prior_generated_at": "2026-11-29T14:16:18-06:00",
+  "prior_generated_at_display": "Sun Nov 29, 2026 · 2:16 PM CT",
+  "prior_published_at": "2026-11-29T14:17:06-06:00",
+  "prior_slot": "2pm CT",
   "last_actual_publish_at": "2026-11-29T14:17:06-06:00",
   "last_actual_publish_commit": "fd2935d"
 }
