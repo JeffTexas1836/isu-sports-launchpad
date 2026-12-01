@@ -1,7 +1,7 @@
 {
   "title": "Iowa State Sports Launchpad",
-  "generated_at": "2026-11-30T14:05:50-06:00",
-  "generated_at_display": "Mon Nov 30, 2026 · 2:05 PM CT",
+  "generated_at": "2026-12-01T06:10:46-06:00",
+  "generated_at_display": "Tue Dec 1, 2026 · 6:10 AM CT",
   "timezone": "America/Chicago",
   "source_priority": [
     "1. Cyclone Fanatic (latest two Daily Clones always featured)",
@@ -11,31 +11,31 @@
   ],
   "daily_clone": {
     "found": true,
-    "title": "Three Keys to Farmaggedon | DAILY CLONE",
-    "url": "https://www.youtube.com/watch?v=UONA6Cy2eAg",
+    "title": "What bowl game will Iowa State play in? DAILY CLONE",
+    "url": "https://www.youtube.com/watch?v=z_IaEkVrKkc",
     "channel": "Cyclone Fanatic",
-    "published": "2026-11-26T19:00:11-06:00",
-    "published_display": "3 days ago",
-    "views": 887
+    "published": "2026-11-30T16:13:35-06:00",
+    "published_display": "13 hours ago",
+    "views": 3752
   },
   "daily_clones": [
+    {
+      "found": true,
+      "title": "What bowl game will Iowa State play in? DAILY CLONE",
+      "url": "https://www.youtube.com/watch?v=z_IaEkVrKkc",
+      "channel": "Cyclone Fanatic",
+      "published": "2026-11-30T16:13:35-06:00",
+      "published_display": "13 hours ago",
+      "views": 3752
+    },
     {
       "found": true,
       "title": "Three Keys to Farmaggedon | DAILY CLONE",
       "url": "https://www.youtube.com/watch?v=UONA6Cy2eAg",
       "channel": "Cyclone Fanatic",
       "published": "2026-11-26T19:00:11-06:00",
-      "published_display": "3 days ago",
-      "views": 887
-    },
-    {
-      "found": true,
-      "title": "Previewing Tennessee in Vegas | DAILY CLONE",
-      "url": "https://www.youtube.com/watch?v=d5gK-VRSJL8",
-      "channel": "Cyclone Fanatic",
-      "published": "2026-11-25T18:34:35-06:00",
       "published_display": "4 days ago",
-      "views": 1691
+      "views": 887
     }
   ],
   "sources_note": {
@@ -61,8 +61,7 @@
       "cyclones.com/rss.aspx empty; /news listing 404 — used football pages + known article URLs",
       "iowaeverywhere.com/feed/ returns HTML not RSS; used episode pages + YouTube",
       "Filled Daily Clone from prior: Three Keys to Farmaggedon | DAILY CLONE",
-      "Filled Daily Clone from prior: Previewing Tennessee in Vegas | DAILY CLONE",
-      "Merged/filled 2 Daily Clone(s) to keep two featured"
+      "Merged/filled 1 Daily Clone(s) to keep two featured"
     ]
   },
   "counts": {
@@ -71,30 +70,43 @@
   },
   "youtube": [
     {
-      "id": "yt-UONA6Cy2eAg",
-      "title": "Three Keys to Farmaggedon | DAILY CLONE",
+      "id": "yt-z_IaEkVrKkc",
+      "title": "What bowl game will Iowa State play in? DAILY CLONE",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=UONA6Cy2eAg",
-      "published": "2026-11-26T19:00:11-06:00",
-      "published_display": "3 days ago",
-      "views": 887,
+      "url": "https://www.youtube.com/watch?v=z_IaEkVrKkc",
+      "published": "2026-11-30T16:13:35-06:00",
+      "published_display": "13 hours ago",
+      "views": 3752,
       "sport": "football",
       "is_daily_clone": true,
       "source_priority": "cyclone_fanatic",
       "rank_score": 100
     },
     {
-      "id": "yt-d5gK-VRSJL8",
-      "title": "Previewing Tennessee in Vegas | DAILY CLONE",
+      "id": "yt-UONA6Cy2eAg",
+      "title": "Three Keys to Farmaggedon | DAILY CLONE",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=d5gK-VRSJL8",
-      "published": "2026-11-25T18:34:35-06:00",
+      "url": "https://www.youtube.com/watch?v=UONA6Cy2eAg",
+      "published": "2026-11-26T19:00:11-06:00",
       "published_display": "4 days ago",
-      "views": 1691,
+      "views": 887,
       "sport": "football",
       "is_daily_clone": true,
       "source_priority": "cyclone_fanatic",
       "rank_score": 99
+    },
+    {
+      "id": "yt-hSD7RI1QnVU",
+      "title": "The Cyclones Are Going Bowling | K-State Recap | DOWN THE PIPE",
+      "channel": "Cyclone Fanatic",
+      "url": "https://www.youtube.com/watch?v=hSD7RI1QnVU",
+      "published": "2026-11-30T19:07:17-06:00",
+      "published_display": "11 hours ago",
+      "views": 734,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 98
     },
     {
       "id": "yt-q34DG04NK-E",
@@ -102,12 +114,12 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=q34DG04NK-E",
       "published": "2026-11-30T12:06:30-06:00",
-      "published_display": "1 hour ago",
-      "views": 317,
+      "published_display": "18 hours ago",
+      "views": 2067,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
-      "rank_score": 98
+      "rank_score": 97
     },
     {
       "id": "yt-Z7TyO_J7gvQ",
@@ -115,12 +127,12 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=Z7TyO_J7gvQ",
       "published": "2026-11-30T11:34:26-06:00",
-      "published_display": "2 hours ago",
-      "views": 164,
+      "published_display": "18 hours ago",
+      "views": 945,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
-      "rank_score": 97
+      "rank_score": 96
     },
     {
       "id": "yt-nLQeGE54awM",
@@ -128,12 +140,12 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=nLQeGE54awM",
       "published": "2026-11-30T11:30:49-06:00",
-      "published_display": "2 hours ago",
-      "views": 87,
+      "published_display": "18 hours ago",
+      "views": 606,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
-      "rank_score": 96
+      "rank_score": 95
     },
     {
       "id": "yt-uMoKcCyEF5I",
@@ -141,34 +153,21 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=uMoKcCyEF5I",
       "published": "2026-11-30T04:00:28-06:00",
-      "published_display": "10 hours ago",
-      "views": 884,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 95
-    },
-    {
-      "id": "yt-iZ_veyuePPU",
-      "title": "Iowa State will go bowling & we couldn’t be more excited | Williams & Blum",
-      "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=iZ_veyuePPU",
-      "published": "2026-11-29T18:48:14-06:00",
-      "published_display": "19 hours ago",
-      "views": 7117,
+      "published_display": "1 day ago",
+      "views": 1524,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 94
     },
     {
-      "id": "yt-Cfp7lo45y8c",
-      "title": "Iowa's playoff fate in the hands of CFP selection committee, Iowa State going bowling | Two Guys",
+      "id": "yt-pAYpYUl4pGY",
+      "title": "From Picked LAST to Bowl Eligible: Iowa State's Surprising Season | Murph & Andy",
       "channel": "Iowa Everywhere",
-      "url": "https://www.youtube.com/watch?v=Cfp7lo45y8c",
-      "published": "2026-11-29T19:39:36-06:00",
-      "published_display": "18 hours ago",
-      "views": 17170,
+      "url": "https://www.youtube.com/watch?v=pAYpYUl4pGY",
+      "published": "2026-11-30T17:15:03-06:00",
+      "published_display": "12 hours ago",
+      "views": 4057,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "iowa_everywhere",
@@ -179,13 +178,26 @@
       "title": "Iowa Belongs and ISU Bowls | Murph & Andy",
       "channel": "Iowa Everywhere",
       "url": "https://www.youtube.com/watch?v=rlmZkpIIVvo",
-      "published": "2026-11-30T11:05:20-06:00",
-      "published_display": "3 hours ago",
-      "views": 674,
+      "published": "2026-11-30T14:29:43-06:00",
+      "published_display": "15 hours ago",
+      "views": 5366,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "iowa_everywhere",
       "rank_score": 92
+    },
+    {
+      "id": "yt-Cfp7lo45y8c",
+      "title": "Iowa's playoff fate in the hands of CFP selection committee, Iowa State going bowling | Two Guys",
+      "channel": "Iowa Everywhere",
+      "url": "https://www.youtube.com/watch?v=Cfp7lo45y8c",
+      "published": "2026-11-29T19:39:36-06:00",
+      "published_display": "1 day ago",
+      "views": 19712,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "iowa_everywhere",
+      "rank_score": 91
     },
     {
       "id": "yt-OONKk7cs8D8",
@@ -193,21 +205,8 @@
       "channel": "Iowa Everywhere",
       "url": "https://www.youtube.com/watch?v=OONKk7cs8D8",
       "published": "2026-11-28T17:36:32-06:00",
-      "published_display": "1 day ago",
-      "views": 7040,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "iowa_everywhere",
-      "rank_score": 91
-    },
-    {
-      "id": "yt-DEVvx_EISzg",
-      "title": "Iowa State vs. Kansas State Prediction: Can the Cyclones Finish 6-6? | Two Guys",
-      "channel": "Iowa Everywhere",
-      "url": "https://www.youtube.com/watch?v=DEVvx_EISzg",
-      "published": "2026-11-26T10:00:03-06:00",
-      "published_display": "4 days ago",
-      "views": 2077,
+      "published_display": "2 days ago",
+      "views": 7244,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "iowa_everywhere",
@@ -220,11 +219,24 @@
       "url": "https://www.youtube.com/watch?v=eQAXFUbI8_0",
       "published": "2026-11-29T10:34:51-06:00",
       "published_display": "1 day ago",
-      "views": 1137,
+      "views": 1266,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
       "rank_score": 89
+    },
+    {
+      "id": "yt-hejBNvsjEII",
+      "title": "DOMINANT: Iowa State DEFIES All Odds Making Bowl Game, Jimmy Rogers The RIGHT Coach For Cyclones",
+      "channel": "Locked On Cyclones",
+      "url": "https://www.youtube.com/watch?v=hejBNvsjEII",
+      "published": "2026-11-30T17:48:31-06:00",
+      "published_display": "12 hours ago",
+      "views": 239,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "other",
+      "rank_score": 88
     },
     {
       "id": "yt-Jt2nbcQFoBg",
@@ -233,40 +245,61 @@
       "url": "https://www.youtube.com/watch?v=Jt2nbcQFoBg",
       "published": "2026-11-22T17:44:00-06:00",
       "published_display": "Nov 22, 2026",
-      "views": 5156,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "official",
-      "rank_score": 88
-    },
-    {
-      "id": "yt-i83xyQDhveU",
-      "title": "Iowa State Volleyball Highlights vs. Colorado (2026)",
-      "channel": "Cyclones.tv",
-      "url": "https://www.youtube.com/watch?v=i83xyQDhveU",
-      "published": "2026-11-28T10:11:14-06:00",
-      "published_display": "2 days ago",
-      "views": 117,
+      "views": 5222,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
       "rank_score": 87
     },
     {
-      "id": "yt-qbkibzZxSkE",
-      "title": "Iowa State Men's Basketball Highlights vs. St. Johns (2026)",
+      "id": "yt-2e7wpdi90X0",
+      "title": "Iowa State Football Highlights vs. Cincinnati (2026)",
       "channel": "Cyclones.tv",
-      "url": "https://www.youtube.com/watch?v=qbkibzZxSkE",
-      "published": "2026-11-28T09:44:37-06:00",
-      "published_display": "2 days ago",
-      "views": 136,
-      "sport": "basketball",
+      "url": "https://www.youtube.com/watch?v=2e7wpdi90X0",
+      "published": "2026-11-15T10:28:50-06:00",
+      "published_display": "Nov 15, 2026",
+      "views": 1325,
+      "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
       "rank_score": 86
     }
   ],
   "social": [
+    {
+      "id": "cf-iowa-state-head-volleyball-coach-christy",
+      "type": "news",
+      "author": "Cyclone Fanatic",
+      "author_name": "Cyclone Fanatic",
+      "text": "Iowa State head volleyball coach Christy Johnson-Lynch Announces Retirement",
+      "url": "https://cyclonefanatic.com/2026/11/iowa-state-head-volleyball-coach-christy-johnson-lynch-announces-retirement-2/",
+      "published": "2026-11-30T18:29:30-06:00",
+      "published_display": "Nov 30, 2026",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "CF headline",
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 100
+    },
+    {
+      "id": "cf-iowa-state-flips-2027-3-star-lb-robenson",
+      "type": "news",
+      "author": "Cyclone Fanatic",
+      "author_name": "Cyclone Fanatic",
+      "text": "Iowa State flips 2027 3-star LB Robenson Duclona ahead of signing day",
+      "url": "https://cyclonefanatic.com/2026/11/iowa-state-flips-2027-3-star-lb-robenson-duclona-ahead-of-signing-day/",
+      "published": "2026-11-30T18:23:03-06:00",
+      "published_display": "Nov 30, 2026",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "CF headline",
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 99
+    },
     {
       "id": "cf-peterson-an-iowa-state-penn-state-bowl-g",
       "type": "news",
@@ -282,7 +315,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 100
+      "rank_score": 98
     },
     {
       "id": "cf-aiden-flora-wins-4th-big-12-offensive-pl",
@@ -299,7 +332,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 99
+      "rank_score": 97
     },
     {
       "id": "cf-watch-otzelberger-lipsey-singleton-at-mo",
@@ -316,7 +349,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 98
+      "rank_score": 96
     },
     {
       "id": "cf-monday-musings-cyclones-bowl-a-strike-ov",
@@ -333,50 +366,16 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 97
-    },
-    {
-      "id": "cf-williams-not-all-six-win-seasons-are-cre",
-      "type": "news",
-      "author": "Cyclone Fanatic",
-      "author_name": "Cyclone Fanatic",
-      "text": "WILLIAMS: Not all six-win seasons are created equal",
-      "url": "https://cyclonefanatic.com/2026/11/williams-not-all-six-win-seasons-are-created-equal/",
-      "published": "2026-11-28T22:05:10-06:00",
-      "published_display": "Nov 28, 2026",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "topic": "CF headline",
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 96
-    },
-    {
-      "id": "cf-farmaggedon-recap-with-jake-brend",
-      "type": "news",
-      "author": "Cyclone Fanatic",
-      "author_name": "Cyclone Fanatic",
-      "text": "Farmaggedon Recap with Jake Brend",
-      "url": "https://cyclonefanatic.com/2026/11/farmaggedon-recap-with-jake-brend/",
-      "published": "2026-11-28T20:02:52-06:00",
-      "published_display": "Nov 28, 2026",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "topic": "CF headline",
-      "source_priority": "cyclone_fanatic",
       "rank_score": 95
     },
     {
-      "id": "ie-iowa-belongs-and-isu-bowls-murph-andy",
+      "id": "ie-from-picked-last-to-bowl-eligible-iowa-s",
       "type": "news",
       "author": "Iowa Everywhere",
       "author_name": "Iowa Everywhere",
-      "text": "Iowa Belongs and ISU Bowls | Murph & Andy (YouTube clip)",
-      "url": "https://www.youtube.com/watch?v=rlmZkpIIVvo",
-      "published": "2026-11-30T11:05:20-06:00",
+      "text": "From Picked LAST to Bowl Eligible: Iowa State's Surprising Season | Murph & Andy (YouTube)",
+      "url": "https://www.youtube.com/watch?v=pAYpYUl4pGY",
+      "published": "2026-11-30T17:15:03-06:00",
       "published_display": "Nov 30, 2026",
       "likes": null,
       "retweets": null,
@@ -385,6 +384,23 @@
       "topic": "Iowa Everywhere",
       "source_priority": "iowa_everywhere",
       "rank_score": 94
+    },
+    {
+      "id": "ie-iowa-belongs-and-isu-bowls-murph-andy",
+      "type": "news",
+      "author": "Iowa Everywhere",
+      "author_name": "Iowa Everywhere",
+      "text": "Iowa Belongs and ISU Bowls | Murph & Andy (YouTube clip)",
+      "url": "https://www.youtube.com/watch?v=rlmZkpIIVvo",
+      "published": "2026-11-30T14:29:43-06:00",
+      "published_display": "Nov 30, 2026",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "Iowa Everywhere",
+      "source_priority": "iowa_everywhere",
+      "rank_score": 93
     },
     {
       "id": "ie-iowa-s-playoff-fate-in-the-hands-of-cfp",
@@ -401,7 +417,7 @@
       "views": null,
       "topic": "Iowa Everywhere",
       "source_priority": "iowa_everywhere",
-      "rank_score": 93
+      "rank_score": 92
     },
     {
       "id": "ie-iowa-state-is-bowl-eligible-cyclones-run",
@@ -412,23 +428,6 @@
       "url": "https://www.youtube.com/watch?v=OONKk7cs8D8",
       "published": "2026-11-28T17:36:32-06:00",
       "published_display": "Nov 28, 2026",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "topic": "Iowa Everywhere",
-      "source_priority": "iowa_everywhere",
-      "rank_score": 92
-    },
-    {
-      "id": "ie-iowa-state-vs-kansas-state-prediction-ca",
-      "type": "news",
-      "author": "Iowa Everywhere",
-      "author_name": "Iowa Everywhere",
-      "text": "Iowa State vs. Kansas State Prediction: Can the Cyclones Finish 6-6? | Two Guys (YouTube)",
-      "url": "https://www.youtube.com/watch?v=DEVvx_EISzg",
-      "published": "2026-11-26T10:00:03-06:00",
-      "published_display": "Nov 26, 2026",
       "likes": null,
       "retweets": null,
       "replies": null,
@@ -446,10 +445,10 @@
       "url": "https://x.com/realapp/status/2098256013858165182",
       "published": "2026-09-10T22:43:12-05:00",
       "published_display": "Sep 10, 2026",
-      "likes": 5837,
+      "likes": 5835,
       "retweets": 743,
       "replies": 54,
-      "views": 123173,
+      "views": 123180,
       "topic": "Cyclones in the NFL — Brock Purdy",
       "source_priority": "other",
       "rank_score": 90
@@ -466,7 +465,7 @@
       "likes": 2756,
       "retweets": 160,
       "replies": 20,
-      "views": 63896,
+      "views": 63898,
       "topic": "Cyclones in the NFL",
       "source_priority": "other",
       "rank_score": 89
@@ -480,10 +479,10 @@
       "url": "https://x.com/CycloneFB/status/2096309361005969853",
       "published": "2026-09-05T13:47:53-05:00",
       "published_display": "Sep 5, 2026",
-      "likes": 1246,
+      "likes": 1245,
       "retweets": 225,
       "replies": 9,
-      "views": 899427,
+      "views": 899439,
       "topic": "Official — SEMO highlight",
       "source_priority": "other",
       "rank_score": 88
@@ -506,20 +505,20 @@
       "rank_score": 87
     },
     {
-      "id": "x-2126803367695421575",
-      "type": "x",
-      "author": "@CycloneFB",
-      "author_name": "Iowa State Football",
-      "text": "bowl bound ✅🌪️",
-      "url": "https://x.com/CycloneFB/status/2126803367695421575",
-      "published": "2026-11-28T16:20:11-06:00",
-      "published_display": "Nov 28, 2026",
-      "likes": 3110,
-      "retweets": 386,
-      "replies": 32,
-      "views": 113687,
-      "topic": "X / social",
-      "source_priority": "other",
+      "id": "news-2026-9-15-football-primer-iowa-state-vs",
+      "type": "news",
+      "author": "Iowa State Athletics",
+      "author_name": "Iowa State Athletics",
+      "text": "PRIMER: Iowa State vs. Bowling Green — Saturday, Sept. 19, 11 a.m. CT on ESPNU at Jack Trice Stadium.",
+      "url": "https://cyclones.com/news/2026/9/15/football-primer-iowa-state-vs-bowling-green",
+      "published": "2026-09-15T12:00:00-05:00",
+      "published_display": "Sep 15, 2026",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "Gameday primer",
+      "source_priority": "official",
       "rank_score": 86
     }
   ]
