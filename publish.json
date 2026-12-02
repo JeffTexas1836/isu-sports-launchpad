@@ -1,14 +1,34 @@
 {
-  "updated_at": "2026-12-01T14:14:28-06:00",
-  "last_slot": "2pm CT",
+  "updated_at": "2026-12-02T06:12:59-06:00",
+  "last_slot": "6am CT",
   "last_published": true,
   "pages_url": "https://jefftexas1836.github.io/isu-sports-launchpad/",
-  "reason": "Daily Clone URL changed; YouTube top5 membership changed; new high-signal YT in top8: yt-czHHzhyDKTU",
-  "change_summary": "Tuesday 2pm CT refresh: New Daily Clone — State of the Union on Cyclone Basketball is first; What bowl game will Iowa State play in? DAILY CLONE moves to second. New on the launchpad: State of the Union on Cyclone Basketball | DAILY CLONE.",
-  "generated_at": "2026-12-01T14:14:23-06:00",
-  "generated_at_display": "Tue Dec 1, 2026 · 2:14 PM CT",
+  "reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-KZbrX-N8A_s, yt-RdHrxEWdqNw, yt-Yo8M58EZCNo, yt-qeII2AFsxys, yt-xFElNN5aH5w; new high-signal social in top8: cf-alcorn-state-recap-with-jake-brend, cf-isu-struggles-to-consistently-meet-the-s, cf-watch-otzelberger-buchanan-and-bond-foll",
+  "change_summary": "Wednesday 6am CT refresh: Daily Clone pair unchanged — State of the Union on Cyclone Basketball remains first, What bowl game will Iowa State play in? DAILY CLONE remains second. New on the launchpad: Recapping the Players Era 16 and Looking Ahead to Purdue | Let Him Cook; T.J. Otzelberger Alcorn State Postgame Press Conference; Alcorn State Recap with Jake Brend; Iowa State Dismantles Alcorn State | Post Postgame; Leon Bond & Blake Buchanan Alcorn State Postgame Press Conference; Iowa State Men's Basketball Highlights vs. Alcorn State (2026); WATCH Otzelberger, Buchanan and Bond following Alcorn State win; Alcorn State Recap with Jake Brend.",
+  "generated_at": "2026-12-02T06:12:56-06:00",
+  "generated_at_display": "Wed Dec 2, 2026 · 6:12 AM CT",
   "meaningful": true,
   "daily_clones": [
+    {
+      "title": "State of the Union on Cyclone Basketball | DAILY CLONE",
+      "url": "https://www.youtube.com/watch?v=czHHzhyDKTU",
+      "published_display": "18 hours ago"
+    },
+    {
+      "title": "What bowl game will Iowa State play in? DAILY CLONE",
+      "url": "https://www.youtube.com/watch?v=z_IaEkVrKkc",
+      "published_display": "1 day ago"
+    }
+  ],
+  "last_checked_at": "2026-12-02T06:12:59-06:00",
+  "last_checked_slot": "6am CT Wed Dec 2",
+  "last_check_meaningful": true,
+  "last_check_published": true,
+  "last_check_reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-KZbrX-N8A_s, yt-RdHrxEWdqNw, yt-Yo8M58EZCNo, yt-qeII2AFsxys, yt-xFElNN5aH5w; new high-signal social in top8: cf-alcorn-state-recap-with-jake-brend, cf-isu-struggles-to-consistently-meet-the-s, cf-watch-otzelberger-buchanan-and-bond-foll",
+  "prior_meaningful": true,
+  "prior_reason": "Daily Clone URL changed; YouTube top5 membership changed; new high-signal YT in top8: yt-czHHzhyDKTU",
+  "prior_change_summary": "Tuesday 2pm CT refresh: New Daily Clone — State of the Union on Cyclone Basketball is first; What bowl game will Iowa State play in? DAILY CLONE moves to second. New on the launchpad: State of the Union on Cyclone Basketball | DAILY CLONE.",
+  "prior_daily_clones": [
     {
       "title": "State of the Union on Cyclone Basketball | DAILY CLONE",
       "url": "https://www.youtube.com/watch?v=czHHzhyDKTU",
@@ -20,33 +40,13 @@
       "published_display": "22 hours ago"
     }
   ],
-  "last_checked_at": "2026-12-01T14:14:25-06:00",
-  "last_checked_slot": "2pm CT Tue Dec 1",
-  "last_check_meaningful": true,
-  "last_check_published": true,
-  "last_check_reason": "Daily Clone URL changed; YouTube top5 membership changed; new high-signal YT in top8: yt-czHHzhyDKTU",
-  "prior_meaningful": true,
-  "prior_reason": "Daily Clone URL changed; YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-hSD7RI1QnVU, yt-pAYpYUl4pGY, yt-z_IaEkVrKkc; new high-signal social in top8: cf-iowa-state-flips-2027-3-star-lb-robenson, cf-iowa-state-head-volleyball-coach-christy, ie-from-picked-last-to-bowl-eligible-iowa-s",
-  "prior_change_summary": "Tuesday 6am CT refresh: New Daily Clone — What bowl game will Iowa State play in? DAILY CLONE is first; Three Keys to Farmaggedon moves to second. New on the launchpad: What bowl game will Iowa State play in? DAILY CLONE; The Cyclones Are Going Bowling | K-State Recap | DOWN THE PIPE; From Picked LAST to Bowl Eligible: Iowa State's Surprising Season | Murph & Andy; DOMINANT: Iowa State DEFIES All Odds Making Bowl Game, Jimmy Rogers The RIGHT Coach For Cyclones; Iowa State Football Highlights vs. Cincinnati (2026); Iowa State head volleyball coach Christy Johnson-Lynch Announces Retirement; Iowa State flips 2027 3-star LB Robenson Duclona ahead of signing day; From Picked LAST to Bowl Eligible: Iowa State's Surprising Season | Murph & Andy (YouTube).",
-  "prior_daily_clones": [
-    {
-      "title": "What bowl game will Iowa State play in? DAILY CLONE",
-      "url": "https://www.youtube.com/watch?v=z_IaEkVrKkc",
-      "published_display": "13 hours ago"
-    },
-    {
-      "title": "Three Keys to Farmaggedon | DAILY CLONE",
-      "url": "https://www.youtube.com/watch?v=UONA6Cy2eAg",
-      "published_display": "4 days ago"
-    }
-  ],
   "prior_last_published": true,
-  "prior_updated_at": "2026-12-01T06:10:52-06:00",
-  "prior_last_slot": "6am CT",
-  "prior_generated_at": "2026-12-01T06:10:46-06:00",
-  "prior_generated_at_display": "Tue Dec 1, 2026 · 6:10 AM CT",
-  "prior_published_at": "2026-12-01T06:10:52-06:00",
-  "prior_slot": "6am CT",
+  "prior_updated_at": "2026-12-01T14:14:28-06:00",
+  "prior_last_slot": "2pm CT",
+  "prior_generated_at": "2026-12-01T14:14:23-06:00",
+  "prior_generated_at_display": "Tue Dec 1, 2026 · 2:14 PM CT",
+  "prior_published_at": "2026-12-01T14:14:28-06:00",
+  "prior_slot": "2pm CT",
   "last_actual_publish_at": "2026-12-01T14:14:28-06:00",
   "last_actual_publish_commit": "c393310"
 }
