@@ -1,7 +1,7 @@
 {
   "title": "Iowa State Sports Launchpad",
-  "generated_at": "2026-12-04T06:08:42-06:00",
-  "generated_at_display": "Fri Dec 4, 2026 · 6:08 AM CT",
+  "generated_at": "2026-12-04T14:10:11-06:00",
+  "generated_at_display": "Fri Dec 4, 2026 · 2:10 PM CT",
   "timezone": "America/Chicago",
   "source_priority": [
     "1. Cyclone Fanatic (latest two Daily Clones always featured)",
@@ -15,8 +15,8 @@
     "url": "https://www.youtube.com/watch?v=vFU4ln31WbI",
     "channel": "Cyclone Fanatic",
     "published": "2026-12-03T09:00:12-06:00",
-    "published_display": "21 hours ago",
-    "views": 1233
+    "published_display": "1 day ago",
+    "views": 1355
   },
   "daily_clones": [
     {
@@ -25,8 +25,8 @@
       "url": "https://www.youtube.com/watch?v=vFU4ln31WbI",
       "channel": "Cyclone Fanatic",
       "published": "2026-12-03T09:00:12-06:00",
-      "published_display": "21 hours ago",
-      "views": 1233
+      "published_display": "1 day ago",
+      "views": 1355
     },
     {
       "found": true,
@@ -35,7 +35,7 @@
       "channel": "Cyclone Fanatic",
       "published": "2026-12-02T17:00:15-06:00",
       "published_display": "1 day ago",
-      "views": 5034
+      "views": 5210
     }
   ],
   "sources_note": {
@@ -73,8 +73,8 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=vFU4ln31WbI",
       "published": "2026-12-03T09:00:12-06:00",
-      "published_display": "21 hours ago",
-      "views": 1233,
+      "published_display": "1 day ago",
+      "views": 1355,
       "sport": "football",
       "is_daily_clone": true,
       "source_priority": "cyclone_fanatic",
@@ -87,24 +87,50 @@
       "url": "https://www.youtube.com/watch?v=CSQ4AIhzjrs",
       "published": "2026-12-02T17:00:15-06:00",
       "published_display": "1 day ago",
-      "views": 5034,
+      "views": 5210,
       "sport": "football",
       "is_daily_clone": true,
       "source_priority": "cyclone_fanatic",
       "rank_score": 99
     },
     {
-      "id": "yt-2oAgSCCVOcw",
-      "title": "Offensively Offensive: Recap of the Players Era + Previewing  Purdue",
+      "id": "yt-35k7ZSKuQXM",
+      "title": "T.J. Otzelberger Pre Purdue Press Conference",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=2oAgSCCVOcw",
-      "published": "2026-12-03T19:35:34-06:00",
-      "published_display": "10 hours ago",
-      "views": 279,
+      "url": "https://www.youtube.com/watch?v=35k7ZSKuQXM",
+      "published": "2026-12-04T12:07:57-06:00",
+      "published_display": "2 hours ago",
+      "views": 134,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 98
+    },
+    {
+      "id": "yt-2oAgSCCVOcw",
+      "title": "Offensively Offensive: Recap of the Players Era + Previewing  Purdue",
+      "channel": "Cyclone Fanatic",
+      "url": "https://www.youtube.com/watch?v=2oAgSCCVOcw",
+      "published": "2026-12-04T09:48:04-06:00",
+      "published_display": "4 hours ago",
+      "views": 436,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 97
+    },
+    {
+      "id": "yt-Vzb6lA3dSyE",
+      "title": "Jamarion Batemon & Dom Pleta Pre Purdue Press Conference",
+      "channel": "Cyclone Fanatic",
+      "url": "https://www.youtube.com/watch?v=Vzb6lA3dSyE",
+      "published": "2026-12-04T11:44:49-06:00",
+      "published_display": "2 hours ago",
+      "views": 60,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 96
     },
     {
       "id": "yt-S_LFxos_nSU",
@@ -113,11 +139,11 @@
       "url": "https://www.youtube.com/watch?v=S_LFxos_nSU",
       "published": "2026-12-03T04:00:14-06:00",
       "published_display": "1 day ago",
-      "views": 3150,
+      "views": 3454,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
-      "rank_score": 97
+      "rank_score": 95
     },
     {
       "id": "yt-yrCwz-Td3jk",
@@ -126,33 +152,7 @@
       "url": "https://www.youtube.com/watch?v=yrCwz-Td3jk",
       "published": "2026-12-02T15:37:01-06:00",
       "published_display": "1 day ago",
-      "views": 5431,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 96
-    },
-    {
-      "id": "yt-rVN6qPTuAns",
-      "title": "Iowa State's Basketball Wake-Up Call? Plus, latest on Bowl Game | Williams & Blum",
-      "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=rVN6qPTuAns",
-      "published": "2026-12-02T10:12:47-06:00",
-      "published_display": "1 day ago",
-      "views": 6116,
-      "sport": "basketball",
-      "is_daily_clone": false,
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 95
-    },
-    {
-      "id": "yt-KZbrX-N8A_s",
-      "title": "Iowa State Dismantles Alcorn State | Post Postgame",
-      "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=KZbrX-N8A_s",
-      "published": "2026-12-02T10:05:02-06:00",
-      "published_display": "1 day ago",
-      "views": 789,
+      "views": 5594,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
@@ -163,13 +163,26 @@
       "title": "Cy- Hawk week lookahead, Iowa's Purdue Win, Iowa State's Questions & More | Buckets!",
       "channel": "Iowa Everywhere",
       "url": "https://www.youtube.com/watch?v=ITOThn0_p6s",
-      "published": "2026-12-03T19:26:14-06:00",
-      "published_display": "10 hours ago",
-      "views": 509,
+      "published": "2026-12-04T10:12:25-06:00",
+      "published_display": "3 hours ago",
+      "views": 921,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "iowa_everywhere",
       "rank_score": 93
+    },
+    {
+      "id": "yt-6RMF7mzzTH4",
+      "title": "It's been quite the 6-week turnaround for both Iowa State and Iowa",
+      "channel": "Iowa Everywhere",
+      "url": "https://www.youtube.com/watch?v=6RMF7mzzTH4",
+      "published": "2026-12-04T09:26:06-06:00",
+      "published_display": "4 hours ago",
+      "views": 956,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "iowa_everywhere",
+      "rank_score": 92
     },
     {
       "id": "yt-1UDYpaeo7iY",
@@ -178,24 +191,24 @@
       "url": "https://www.youtube.com/watch?v=1UDYpaeo7iY",
       "published": "2026-12-02T17:00:23-06:00",
       "published_display": "1 day ago",
-      "views": 4949,
+      "views": 5138,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "iowa_everywhere",
-      "rank_score": 92
+      "rank_score": 91
     },
     {
-      "id": "yt-6fAG0ohn-sY",
-      "title": "SURGE: Jimmy Rogers' First Recruiting Class SHAKES UP Big 12, Cyclones Look To Improve On 2026",
+      "id": "yt-2eq_BHy7guI",
+      "title": "How Jimmy Rogers And ISU Attack Transfer Portal Will DETERMINE Next Season's Success",
       "channel": "Locked On Cyclones",
-      "url": "https://www.youtube.com/watch?v=6fAG0ohn-sY",
-      "published": "2026-12-03T07:42:07-06:00",
-      "published_display": "22 hours ago",
-      "views": 1036,
+      "url": "https://www.youtube.com/watch?v=2eq_BHy7guI",
+      "published": "2026-12-04T07:45:16-06:00",
+      "published_display": "6 hours ago",
+      "views": 179,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "other",
-      "rank_score": 91
+      "rank_score": 90
     },
     {
       "id": "yt-Jt2nbcQFoBg",
@@ -204,21 +217,8 @@
       "url": "https://www.youtube.com/watch?v=Jt2nbcQFoBg",
       "published": "2026-11-22T17:44:00-06:00",
       "published_display": "Nov 22, 2026",
-      "views": 5345,
+      "views": 5351,
       "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "official",
-      "rank_score": 90
-    },
-    {
-      "id": "yt-u83LfSINZfo",
-      "title": "Iowa State Men's Basketball Highlights vs. Alcorn State (2026)",
-      "channel": "Cyclones.tv",
-      "url": "https://www.youtube.com/watch?v=u83LfSINZfo",
-      "published": "2026-12-01T21:35:56-06:00",
-      "published_display": "2 days ago",
-      "views": 375,
-      "sport": "basketball",
       "is_daily_clone": false,
       "source_priority": "official",
       "rank_score": 89
@@ -229,8 +229,8 @@
       "channel": "Cyclones.tv",
       "url": "https://www.youtube.com/watch?v=eQAXFUbI8_0",
       "published": "2026-11-29T10:34:51-06:00",
-      "published_display": "4 days ago",
-      "views": 1423,
+      "published_display": "5 days ago",
+      "views": 1424,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
@@ -243,23 +243,23 @@
       "url": "https://www.youtube.com/watch?v=2e7wpdi90X0",
       "published": "2026-11-15T10:28:50-06:00",
       "published_display": "Nov 15, 2026",
-      "views": 1333,
+      "views": 1330,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
       "rank_score": 87
     },
     {
-      "id": "yt-YYeTviWYRDo",
-      "title": "Admin needed a second opinion",
-      "channel": "Iowa State Athletics",
-      "url": "https://www.youtube.com/watch?v=YYeTviWYRDo",
-      "published": "2026-12-02T11:43:24-06:00",
+      "id": "yt-6fAG0ohn-sY",
+      "title": "SURGE: Jimmy Rogers' First Recruiting Class SHAKES UP Big 12, Cyclones Look To Improve On 2026",
+      "channel": "Locked On Cyclones",
+      "url": "https://www.youtube.com/watch?v=6fAG0ohn-sY",
+      "published": "2026-12-03T07:42:07-06:00",
       "published_display": "1 day ago",
-      "views": 155,
+      "views": 1257,
       "sport": "football",
       "is_daily_clone": false,
-      "source_priority": "official",
+      "source_priority": "other",
       "rank_score": 86
     }
   ],
@@ -373,8 +373,8 @@
       "author_name": "Iowa Everywhere",
       "text": "Cy- Hawk week lookahead, Iowa's Purdue Win, Iowa State's Questions & More | Buckets! (YouTube)",
       "url": "https://www.youtube.com/watch?v=ITOThn0_p6s",
-      "published": "2026-12-03T19:26:14-06:00",
-      "published_display": "Dec 3, 2026",
+      "published": "2026-12-04T10:12:25-06:00",
+      "published_display": "Dec 4, 2026",
       "likes": null,
       "retweets": null,
       "replies": null,
@@ -382,6 +382,23 @@
       "topic": "Iowa Everywhere",
       "source_priority": "iowa_everywhere",
       "rank_score": 94
+    },
+    {
+      "id": "ie-it-s-been-quite-the-6-week-turnaround-fo",
+      "type": "news",
+      "author": "Iowa Everywhere",
+      "author_name": "Iowa Everywhere",
+      "text": "It's been quite the 6-week turnaround for both Iowa State and Iowa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=6RMF7mzzTH4",
+      "published": "2026-12-04T09:26:06-06:00",
+      "published_display": "Dec 4, 2026",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "Iowa Everywhere",
+      "source_priority": "iowa_everywhere",
+      "rank_score": 93
     },
     {
       "id": "ie-why-penn-state-and-iowa-state-don-t-want",
@@ -398,7 +415,7 @@
       "views": null,
       "topic": "Iowa Everywhere",
       "source_priority": "iowa_everywhere",
-      "rank_score": 93
+      "rank_score": 92
     },
     {
       "id": "x-2098256013858165182",
@@ -412,10 +429,10 @@
       "likes": 5831,
       "retweets": 742,
       "replies": 54,
-      "views": 123205,
+      "views": 123208,
       "topic": "Cyclones in the NFL — Brock Purdy",
       "source_priority": "other",
-      "rank_score": 92
+      "rank_score": 91
     },
     {
       "id": "x-2099592706225832265",
@@ -432,7 +449,7 @@
       "views": 63899,
       "topic": "Cyclones in the NFL",
       "source_priority": "other",
-      "rank_score": 91
+      "rank_score": 90
     },
     {
       "id": "x-2096309361005969853",
@@ -446,10 +463,10 @@
       "likes": 1245,
       "retweets": 225,
       "replies": 9,
-      "views": 899483,
+      "views": 899491,
       "topic": "Official — SEMO highlight",
       "source_priority": "other",
-      "rank_score": 90
+      "rank_score": 89
     },
     {
       "id": "news-2026-9-16-football-cyclones-in-the-nfl-2",
@@ -466,7 +483,7 @@
       "views": null,
       "topic": "Official news",
       "source_priority": "official",
-      "rank_score": 89
+      "rank_score": 88
     },
     {
       "id": "news-2026-9-15-football-primer-iowa-state-vs",
@@ -483,7 +500,7 @@
       "views": null,
       "topic": "Gameday primer",
       "source_priority": "official",
-      "rank_score": 88
+      "rank_score": 87
     },
     {
       "id": "x-2099262200737128671",
@@ -500,23 +517,6 @@
       "views": 38364,
       "topic": "Official social",
       "source_priority": "other",
-      "rank_score": 87
-    },
-    {
-      "id": "news-2026-9-14-football-iowa-state-utah-to-ki",
-      "type": "news",
-      "author": "Iowa State Athletics",
-      "author_name": "Iowa State Athletics",
-      "text": "Iowa State–Utah to kick off at 2:30 p.m. on Fox — first Big 12 home game Sept. 26.",
-      "url": "https://cyclones.com/news/2026/9/14/football-iowa-state-utah-to-kick-off-at-2-30-pm",
-      "published": "2026-09-14T12:00:00-05:00",
-      "published_display": "Sep 14, 2026",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "topic": "Schedule",
-      "source_priority": "official",
       "rank_score": 86
     }
   ]
