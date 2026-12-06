@@ -1,7 +1,7 @@
 {
   "title": "Iowa State Sports Launchpad",
-  "generated_at": "2026-12-06T06:04:01-06:00",
-  "generated_at_display": "Sun Dec 6, 2026 · 6:04 AM CT",
+  "generated_at": "2026-12-06T14:10:55-06:00",
+  "generated_at_display": "Sun Dec 6, 2026 · 2:10 PM CT",
   "timezone": "America/Chicago",
   "source_priority": [
     "1. Cyclone Fanatic (latest two Daily Clones always featured)",
@@ -15,8 +15,8 @@
     "url": "https://www.youtube.com/watch?v=vFU4ln31WbI",
     "channel": "Cyclone Fanatic",
     "published": "2026-12-03T09:00:12-06:00",
-    "published_display": "2 days ago",
-    "views": 1862
+    "published_display": "3 days ago",
+    "views": 1875
   },
   "daily_clones": [
     {
@@ -25,8 +25,8 @@
       "url": "https://www.youtube.com/watch?v=vFU4ln31WbI",
       "channel": "Cyclone Fanatic",
       "published": "2026-12-03T09:00:12-06:00",
-      "published_display": "2 days ago",
-      "views": 1862
+      "published_display": "3 days ago",
+      "views": 1875
     },
     {
       "found": true,
@@ -35,7 +35,7 @@
       "channel": "Cyclone Fanatic",
       "published": "2026-12-02T17:00:15-06:00",
       "published_display": "3 days ago",
-      "views": 5692
+      "views": 5719
     }
   ],
   "sources_note": {
@@ -73,8 +73,8 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=vFU4ln31WbI",
       "published": "2026-12-03T09:00:12-06:00",
-      "published_display": "2 days ago",
-      "views": 1862,
+      "published_display": "3 days ago",
+      "views": 1875,
       "sport": "football",
       "is_daily_clone": true,
       "source_priority": "cyclone_fanatic",
@@ -87,37 +87,11 @@
       "url": "https://www.youtube.com/watch?v=CSQ4AIhzjrs",
       "published": "2026-12-02T17:00:15-06:00",
       "published_display": "3 days ago",
-      "views": 5692,
+      "views": 5719,
       "sport": "football",
       "is_daily_clone": true,
       "source_priority": "cyclone_fanatic",
       "rank_score": 99
-    },
-    {
-      "id": "yt-_3LiB8mv04s",
-      "title": "Cyclones Obliterate Purdue in Hilton | POST-POSTGAME",
-      "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=_3LiB8mv04s",
-      "published": "2026-12-05T22:39:12-06:00",
-      "published_display": "7 hours ago",
-      "views": 1880,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 98
-    },
-    {
-      "id": "yt-rdb7r-IVELQ",
-      "title": "POSTGAME with CW: Cyclones ROUT Purdue",
-      "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=rdb7r-IVELQ",
-      "published": "2026-12-05T21:01:37-06:00",
-      "published_display": "9 hours ago",
-      "views": 2460,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 97
     },
     {
       "id": "yt-u79IEIz72uc",
@@ -125,12 +99,12 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=u79IEIz72uc",
       "published": "2026-12-05T23:50:59-06:00",
-      "published_display": "6 hours ago",
-      "views": 535,
+      "published_display": "14 hours ago",
+      "views": 2580,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
-      "rank_score": 96
+      "rank_score": 98
     },
     {
       "id": "yt-COkM4_FHljk",
@@ -138,8 +112,34 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=COkM4_FHljk",
       "published": "2026-12-06T00:08:29-06:00",
-      "published_display": "5 hours ago",
-      "views": 240,
+      "published_display": "14 hours ago",
+      "views": 1709,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 97
+    },
+    {
+      "id": "yt-_3LiB8mv04s",
+      "title": "Cyclones Obliterate Purdue in Hilton | POST-POSTGAME",
+      "channel": "Cyclone Fanatic",
+      "url": "https://www.youtube.com/watch?v=_3LiB8mv04s",
+      "published": "2026-12-05T22:39:12-06:00",
+      "published_display": "15 hours ago",
+      "views": 2335,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 96
+    },
+    {
+      "id": "yt-rdb7r-IVELQ",
+      "title": "POSTGAME with CW: Cyclones ROUT Purdue",
+      "channel": "Cyclone Fanatic",
+      "url": "https://www.youtube.com/watch?v=rdb7r-IVELQ",
+      "published": "2026-12-05T21:01:37-06:00",
+      "published_display": "17 hours ago",
+      "views": 3121,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
@@ -151,8 +151,8 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=IgGAEkq16f4",
       "published": "2026-12-06T00:47:52-06:00",
-      "published_display": "5 hours ago",
-      "views": 120,
+      "published_display": "13 hours ago",
+      "views": 834,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
@@ -164,8 +164,8 @@
       "channel": "Iowa Everywhere",
       "url": "https://www.youtube.com/watch?v=6RMF7mzzTH4",
       "published": "2026-12-04T09:26:06-06:00",
-      "published_display": "1 day ago",
-      "views": 5919,
+      "published_display": "2 days ago",
+      "views": 6209,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "iowa_everywhere",
@@ -177,24 +177,24 @@
       "channel": "Iowa Everywhere",
       "url": "https://www.youtube.com/watch?v=ITOThn0_p6s",
       "published": "2026-12-04T10:12:25-06:00",
-      "published_display": "1 day ago",
-      "views": 1287,
+      "published_display": "2 days ago",
+      "views": 1294,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "iowa_everywhere",
       "rank_score": 92
     },
     {
-      "id": "yt-1UDYpaeo7iY",
-      "title": "Why Penn State and Iowa State DON'T Want to Play Each Other in a Bowl Game | Murph & Andy",
-      "channel": "Iowa Everywhere",
-      "url": "https://www.youtube.com/watch?v=1UDYpaeo7iY",
-      "published": "2026-12-02T17:00:23-06:00",
-      "published_display": "3 days ago",
-      "views": 6920,
-      "sport": "football",
+      "id": "yt-4w9akaWmoVs",
+      "title": "Iowa State Men's Basketball Highlights vs. Purdue (2026)",
+      "channel": "Cyclones.tv",
+      "url": "https://www.youtube.com/watch?v=4w9akaWmoVs",
+      "published": "2026-12-06T09:42:13-06:00",
+      "published_display": "4 hours ago",
+      "views": 137,
+      "sport": "basketball",
       "is_daily_clone": false,
-      "source_priority": "iowa_everywhere",
+      "source_priority": "official",
       "rank_score": 91
     },
     {
@@ -204,7 +204,7 @@
       "url": "https://www.youtube.com/watch?v=Jt2nbcQFoBg",
       "published": "2026-11-22T17:44:00-06:00",
       "published_display": "Nov 22, 2026",
-      "views": 5388,
+      "views": 5392,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
@@ -216,25 +216,12 @@
       "channel": "Cyclones.tv",
       "url": "https://www.youtube.com/watch?v=eQAXFUbI8_0",
       "published": "2026-11-29T10:34:51-06:00",
-      "published_display": "6 days ago",
+      "published_display": "Nov 29, 2026",
       "views": 1448,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
       "rank_score": 89
-    },
-    {
-      "id": "yt-2e7wpdi90X0",
-      "title": "Iowa State Football Highlights vs. Cincinnati (2026)",
-      "channel": "Cyclones.tv",
-      "url": "https://www.youtube.com/watch?v=2e7wpdi90X0",
-      "published": "2026-11-15T10:28:50-06:00",
-      "published_display": "Nov 15, 2026",
-      "views": 1331,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "official",
-      "rank_score": 88
     },
     {
       "id": "yt-nKf_2l-u3LU",
@@ -247,7 +234,7 @@
       "sport": "basketball",
       "is_daily_clone": false,
       "source_priority": "official",
-      "rank_score": 87
+      "rank_score": 88
     },
     {
       "id": "yt-u83LfSINZfo",
@@ -258,6 +245,19 @@
       "published_display": "4 days ago",
       "views": 394,
       "sport": "basketball",
+      "is_daily_clone": false,
+      "source_priority": "official",
+      "rank_score": 87
+    },
+    {
+      "id": "yt-5yJMhpmS5A8",
+      "title": "Iowa State Football Highlights vs. UCF (2026)",
+      "channel": "Cyclones.tv",
+      "url": "https://www.youtube.com/watch?v=5yJMhpmS5A8",
+      "published": "2026-11-22T17:46:32-06:00",
+      "published_display": "Nov 22, 2026",
+      "views": 307,
+      "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
       "rank_score": 86
@@ -401,23 +401,6 @@
       "rank_score": 93
     },
     {
-      "id": "ie-why-penn-state-and-iowa-state-don-t-want",
-      "type": "news",
-      "author": "Iowa Everywhere",
-      "author_name": "Iowa Everywhere",
-      "text": "Why Penn State and Iowa State DON'T Want to Play Each Other in a Bowl Game | Murph & Andy (YouTube)",
-      "url": "https://www.youtube.com/watch?v=1UDYpaeo7iY",
-      "published": "2026-12-02T17:00:23-06:00",
-      "published_display": "Dec 2, 2026",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "topic": "Iowa Everywhere",
-      "source_priority": "iowa_everywhere",
-      "rank_score": 92
-    },
-    {
       "id": "x-2098256013858165182",
       "type": "x",
       "author": "@realapp",
@@ -426,13 +409,13 @@
       "url": "https://x.com/realapp/status/2098256013858165182",
       "published": "2026-09-10T22:43:12-05:00",
       "published_display": "Sep 10, 2026",
-      "likes": 5831,
+      "likes": 5832,
       "retweets": 742,
       "replies": 54,
-      "views": 123221,
+      "views": 123224,
       "topic": "Cyclones in the NFL — Brock Purdy",
       "source_priority": "other",
-      "rank_score": 91
+      "rank_score": 92
     },
     {
       "id": "x-2099592706225832265",
@@ -446,10 +429,10 @@
       "likes": 2756,
       "retweets": 160,
       "replies": 20,
-      "views": 63899,
+      "views": 63900,
       "topic": "Cyclones in the NFL",
       "source_priority": "other",
-      "rank_score": 90
+      "rank_score": 91
     },
     {
       "id": "x-2096309361005969853",
@@ -463,10 +446,10 @@
       "likes": 1244,
       "retweets": 225,
       "replies": 9,
-      "views": 899519,
+      "views": 899521,
       "topic": "Official — SEMO highlight",
       "source_priority": "other",
-      "rank_score": 89
+      "rank_score": 90
     },
     {
       "id": "news-2026-9-16-football-cyclones-in-the-nfl-2",
@@ -483,7 +466,7 @@
       "views": null,
       "topic": "Official news",
       "source_priority": "official",
-      "rank_score": 88
+      "rank_score": 89
     },
     {
       "id": "news-2026-9-15-football-primer-iowa-state-vs",
@@ -500,7 +483,7 @@
       "views": null,
       "topic": "Gameday primer",
       "source_priority": "official",
-      "rank_score": 87
+      "rank_score": 88
     },
     {
       "id": "x-2099262200737128671",
@@ -511,12 +494,29 @@
       "url": "https://x.com/CycloneFB/status/2099262200737128671",
       "published": "2026-09-13T17:21:25-05:00",
       "published_display": "Sep 13, 2026",
-      "likes": 1281,
+      "likes": 1280,
       "retweets": 71,
       "replies": 21,
       "views": 38364,
       "topic": "Official social",
       "source_priority": "other",
+      "rank_score": 87
+    },
+    {
+      "id": "news-2026-9-14-football-iowa-state-utah-to-ki",
+      "type": "news",
+      "author": "Iowa State Athletics",
+      "author_name": "Iowa State Athletics",
+      "text": "Iowa State–Utah to kick off at 2:30 p.m. on Fox — first Big 12 home game Sept. 26.",
+      "url": "https://cyclones.com/news/2026/9/14/football-iowa-state-utah-to-kick-off-at-2-30-pm",
+      "published": "2026-09-14T12:00:00-05:00",
+      "published_display": "Sep 14, 2026",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "Schedule",
+      "source_priority": "official",
       "rank_score": 86
     }
   ]
