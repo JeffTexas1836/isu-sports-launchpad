@@ -1,14 +1,34 @@
 {
-  "updated_at": "2026-12-07T06:09:08-06:00",
-  "last_slot": "6am CT",
+  "updated_at": "2026-12-07T14:09:18-06:00",
+  "last_slot": "2pm CT",
   "last_published": true,
   "pages_url": "https://jefftexas1836.github.io/isu-sports-launchpad/",
-  "reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-CmoYYUUmsbo, yt-EL-xFE6eK8M, yt-kATBkwgYOMY, yt-m8gAWiJqa8Y; new high-signal social in top8: cf-iowa-state-s-eager-to-face-great-opponen, cf-iowa-state-to-face-lsu-in-2027-autozone, cf-peterson-liberty-bowl-or-hilton-magic-io",
-  "change_summary": "Monday 6am CT refresh: Daily Clone pair unchanged — Is Saturday a must-win for Iowa State? DAILY CLONE remains first, Early Signing Day Recap remains second. New on the launchpad: Iowa State To Face LSU In The Liberty Bowl | Bowl Reaction; Jimmy Rogers & Jared Benko Liberty Bowl Selection Press Conference; IOWA STATE vs. LSU! Lane Kiffin, Big 12 Playoff Money & Purdue Blowout | Williams & Blum; Lane Kiffin Liberty Bowl Press Conference; Iowa State’s eager to face “great opponent” LSU in the Liberty Bowl in Memphis; PETERSON: Liberty Bowl or Hilton Magic? Iowa State fans face a tough choice; Iowa State to face LSU in 2027 AutoZone Liberty Bowl.",
-  "generated_at": "2026-12-07T06:09:02-06:00",
-  "generated_at_display": "Mon Dec 7, 2026 · 6:09 AM CT",
+  "reason": "Daily Clone URL changed; YouTube top5 membership changed; new high-signal YT in top8: yt-LZ653nh1CXY, yt-r2w3F4z9YSI; new high-signal social in top8: ie-rocky-top-opp-and-cyclones-draw-lane-mur",
+  "change_summary": "Monday 2pm CT refresh: New Daily Clone — Offensive Position Group Report Cards is first; Is Saturday a must-win for Iowa State? DAILY CLONE moves to second. New on the launchpad: Offensive Position Group Report Cards | DAILY CLONE; Rocky Top Opp and Cyclones Draw Lane | Murph & Andy; Iowa State Women's Basketball Highlights vs. Loyola-Chicago; TAKEOVER: Iowa State DOMINATES Purdue, Turns Around Tough Start To Season As New Player EMERGES; Rocky Top Opp and Cyclones Draw Lane | Murph & Andy (YouTube clip).",
+  "generated_at": "2026-12-07T14:09:16-06:00",
+  "generated_at_display": "Mon Dec 7, 2026 · 2:09 PM CT",
   "meaningful": true,
   "daily_clones": [
+    {
+      "title": "Offensive Position Group Report Cards | DAILY CLONE",
+      "url": "https://www.youtube.com/watch?v=r2w3F4z9YSI",
+      "published_display": "6 hours ago"
+    },
+    {
+      "title": "Is Saturday a must-win for Iowa State? DAILY CLONE",
+      "url": "https://www.youtube.com/watch?v=vFU4ln31WbI",
+      "published_display": "4 days ago"
+    }
+  ],
+  "last_checked_at": "2026-12-07T14:09:18-06:00",
+  "last_checked_slot": "2pm CT Mon Dec 7",
+  "last_check_meaningful": true,
+  "last_check_published": true,
+  "last_check_reason": "Daily Clone URL changed; YouTube top5 membership changed; new high-signal YT in top8: yt-LZ653nh1CXY, yt-r2w3F4z9YSI; new high-signal social in top8: ie-rocky-top-opp-and-cyclones-draw-lane-mur",
+  "prior_meaningful": true,
+  "prior_reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-CmoYYUUmsbo, yt-EL-xFE6eK8M, yt-kATBkwgYOMY, yt-m8gAWiJqa8Y; new high-signal social in top8: cf-iowa-state-s-eager-to-face-great-opponen, cf-iowa-state-to-face-lsu-in-2027-autozone, cf-peterson-liberty-bowl-or-hilton-magic-io",
+  "prior_change_summary": "Monday 6am CT refresh: Daily Clone pair unchanged — Is Saturday a must-win for Iowa State? DAILY CLONE remains first, Early Signing Day Recap remains second. New on the launchpad: Iowa State To Face LSU In The Liberty Bowl | Bowl Reaction; Jimmy Rogers & Jared Benko Liberty Bowl Selection Press Conference; IOWA STATE vs. LSU! Lane Kiffin, Big 12 Playoff Money & Purdue Blowout | Williams & Blum; Lane Kiffin Liberty Bowl Press Conference; Iowa State’s eager to face “great opponent” LSU in the Liberty Bowl in Memphis; PETERSON: Liberty Bowl or Hilton Magic? Iowa State fans face a tough choice; Iowa State to face LSU in 2027 AutoZone Liberty Bowl.",
+  "prior_daily_clones": [
     {
       "title": "Is Saturday a must-win for Iowa State? DAILY CLONE",
       "url": "https://www.youtube.com/watch?v=vFU4ln31WbI",
@@ -20,33 +40,13 @@
       "published_display": "4 days ago"
     }
   ],
-  "last_checked_at": "2026-12-07T06:09:04-06:00",
-  "last_checked_slot": "6am CT Mon Dec 7",
-  "last_check_meaningful": true,
-  "last_check_published": true,
-  "last_check_reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-CmoYYUUmsbo, yt-EL-xFE6eK8M, yt-kATBkwgYOMY, yt-m8gAWiJqa8Y; new high-signal social in top8: cf-iowa-state-s-eager-to-face-great-opponen, cf-iowa-state-to-face-lsu-in-2027-autozone, cf-peterson-liberty-bowl-or-hilton-magic-io",
-  "prior_meaningful": true,
-  "prior_reason": "YouTube top5 membership changed",
-  "prior_change_summary": "Sunday 2pm CT refresh: Daily Clone pair unchanged — Is Saturday a must-win for Iowa State? DAILY CLONE remains first, Early Signing Day Recap remains second. New on the launchpad: Iowa State Men's Basketball Highlights vs. Purdue (2026); Iowa State Football Highlights vs. UCF (2026); Iowa State–Utah to kick off at 2:30 p.m. on Fox — first Big 12 home game Sept. 26..",
-  "prior_daily_clones": [
-    {
-      "title": "Is Saturday a must-win for Iowa State? DAILY CLONE",
-      "url": "https://www.youtube.com/watch?v=vFU4ln31WbI",
-      "published_display": "3 days ago"
-    },
-    {
-      "title": "Early Signing Day Recap | DAILY CLONE",
-      "url": "https://www.youtube.com/watch?v=CSQ4AIhzjrs",
-      "published_display": "3 days ago"
-    }
-  ],
   "prior_last_published": true,
-  "prior_updated_at": "2026-12-06T14:11:00-06:00",
-  "prior_last_slot": "2pm CT",
-  "prior_generated_at": "2026-12-06T14:10:55-06:00",
-  "prior_generated_at_display": "Sun Dec 6, 2026 · 2:10 PM CT",
-  "prior_published_at": "2026-12-06T14:11:00-06:00",
-  "prior_slot": "2pm CT",
+  "prior_updated_at": "2026-12-07T06:09:08-06:00",
+  "prior_last_slot": "6am CT",
+  "prior_generated_at": "2026-12-07T06:09:02-06:00",
+  "prior_generated_at_display": "Mon Dec 7, 2026 · 6:09 AM CT",
+  "prior_published_at": "2026-12-07T06:09:08-06:00",
+  "prior_slot": "6am CT",
   "last_actual_publish_at": "2026-12-07T06:09:08-06:00",
   "last_actual_publish_commit": "03a707e"
 }
