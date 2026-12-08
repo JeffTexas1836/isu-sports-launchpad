@@ -1,7 +1,7 @@
 {
   "title": "Iowa State Sports Launchpad",
-  "generated_at": "2026-12-07T14:09:16-06:00",
-  "generated_at_display": "Mon Dec 7, 2026 · 2:09 PM CT",
+  "generated_at": "2026-12-08T06:11:49-06:00",
+  "generated_at_display": "Tue Dec 8, 2026 · 6:11 AM CT",
   "timezone": "America/Chicago",
   "source_priority": [
     "1. Cyclone Fanatic (latest two Daily Clones always featured)",
@@ -15,8 +15,8 @@
     "url": "https://www.youtube.com/watch?v=r2w3F4z9YSI",
     "channel": "Cyclone Fanatic",
     "published": "2026-12-07T08:00:26-06:00",
-    "published_display": "6 hours ago",
-    "views": 792
+    "published_display": "22 hours ago",
+    "views": 1950
   },
   "daily_clones": [
     {
@@ -25,8 +25,8 @@
       "url": "https://www.youtube.com/watch?v=r2w3F4z9YSI",
       "channel": "Cyclone Fanatic",
       "published": "2026-12-07T08:00:26-06:00",
-      "published_display": "6 hours ago",
-      "views": 792
+      "published_display": "22 hours ago",
+      "views": 1950
     },
     {
       "found": true,
@@ -59,7 +59,9 @@
       "YouTube @CyclonesTV handle maps to unrelated channel; used Cyclones.tv RSS UCOzN9D4MUO5jYbCSEE2iYEA",
       "YouTube @CycloneFanatic handle maps to empty channel; used UC7_Jgn6pDG-tS0dRgXqdBEA",
       "cyclones.com/rss.aspx empty; /news listing 404 — used football pages + known article URLs",
-      "iowaeverywhere.com/feed/ returns HTML not RSS; used episode pages + YouTube"
+      "iowaeverywhere.com/feed/ returns HTML not RSS; used episode pages + YouTube",
+      "Filled Daily Clone from search: Is Saturday a must-win for Iowa State? DAILY CLONE",
+      "Merged/filled 1 Daily Clone(s) to keep two featured"
     ]
   },
   "counts": {
@@ -73,8 +75,8 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=r2w3F4z9YSI",
       "published": "2026-12-07T08:00:26-06:00",
-      "published_display": "6 hours ago",
-      "views": 792,
+      "published_display": "22 hours ago",
+      "views": 1950,
       "sport": "football",
       "is_daily_clone": true,
       "source_priority": "cyclone_fanatic",
@@ -94,17 +96,30 @@
       "rank_score": 99
     },
     {
+      "id": "yt-MI6Ce5m3WCw",
+      "title": "Breaking Down Iowa State's Win Against Purdue & Looking Ahead to Cy-Hawk | Let Him Cook",
+      "channel": "Cyclone Fanatic",
+      "url": "https://www.youtube.com/watch?v=MI6Ce5m3WCw",
+      "published": "2026-12-08T04:00:00-06:00",
+      "published_display": "2 hours ago",
+      "views": 23,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 98
+    },
+    {
       "id": "yt-m8gAWiJqa8Y",
       "title": "Iowa State To Face LSU In The Liberty Bowl | Bowl Reaction",
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=m8gAWiJqa8Y",
       "published": "2026-12-07T04:18:07-06:00",
-      "published_display": "9 hours ago",
-      "views": 2298,
+      "published_display": "1 day ago",
+      "views": 2507,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
-      "rank_score": 98
+      "rank_score": 97
     },
     {
       "id": "yt-kATBkwgYOMY",
@@ -112,12 +127,12 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=kATBkwgYOMY",
       "published": "2026-12-06T20:56:37-06:00",
-      "published_display": "17 hours ago",
-      "views": 6582,
+      "published_display": "1 day ago",
+      "views": 9176,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
-      "rank_score": 97
+      "rank_score": 96
     },
     {
       "id": "yt-EL-xFE6eK8M",
@@ -125,12 +140,12 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=EL-xFE6eK8M",
       "published": "2026-12-06T19:04:49-06:00",
-      "published_display": "19 hours ago",
-      "views": 5897,
+      "published_display": "1 day ago",
+      "views": 6893,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
-      "rank_score": 96
+      "rank_score": 95
     },
     {
       "id": "yt-CmoYYUUmsbo",
@@ -138,60 +153,47 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=CmoYYUUmsbo",
       "published": "2026-12-06T19:06:24-06:00",
-      "published_display": "19 hours ago",
-      "views": 2542,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 95
-    },
-    {
-      "id": "yt-u79IEIz72uc",
-      "title": "Matt Painter on the Hilton Coliseum Experience and What Makes Iowa State So Tough",
-      "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=u79IEIz72uc",
-      "published": "2026-12-05T23:50:59-06:00",
       "published_display": "1 day ago",
-      "views": 4118,
+      "views": 3279,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 94
     },
     {
-      "id": "yt-LZ653nh1CXY",
-      "title": "Rocky Top Opp and Cyclones Draw Lane | Murph & Andy",
+      "id": "yt-s5c9AKpJ1Xc",
+      "title": "Jon Heacock Opens Up About Retirement, Iowa State Football & College Football's Changes | CW Pod",
       "channel": "Iowa Everywhere",
-      "url": "https://www.youtube.com/watch?v=LZ653nh1CXY",
-      "published": "2026-12-07T12:25:34-06:00",
-      "published_display": "1 hour ago",
-      "views": 613,
+      "url": "https://www.youtube.com/watch?v=s5c9AKpJ1Xc",
+      "published": "2026-12-08T04:00:28-06:00",
+      "published_display": "2 hours ago",
+      "views": 64,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "iowa_everywhere",
       "rank_score": 93
     },
     {
-      "id": "yt-6RMF7mzzTH4",
-      "title": "It's been quite the 6-week turnaround for both Iowa State and Iowa",
+      "id": "yt-NjLKOXfEnc4",
+      "title": "Can Iowa State Take Down Lane Kiffin and LSU in the Liberty Bowl? | Murph & Andy",
       "channel": "Iowa Everywhere",
-      "url": "https://www.youtube.com/watch?v=6RMF7mzzTH4",
-      "published": "2026-12-04T09:26:06-06:00",
-      "published_display": "3 days ago",
-      "views": 6775,
+      "url": "https://www.youtube.com/watch?v=NjLKOXfEnc4",
+      "published": "2026-12-07T17:00:37-06:00",
+      "published_display": "13 hours ago",
+      "views": 2544,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "iowa_everywhere",
       "rank_score": 92
     },
     {
-      "id": "yt-ITOThn0_p6s",
-      "title": "Cy- Hawk week lookahead, Iowa's Purdue Win, Iowa State's Questions & More | Buckets!",
+      "id": "yt-LZ653nh1CXY",
+      "title": "Rocky Top Opp and Cyclones Draw Lane | Murph & Andy",
       "channel": "Iowa Everywhere",
-      "url": "https://www.youtube.com/watch?v=ITOThn0_p6s",
-      "published": "2026-12-04T10:12:25-06:00",
-      "published_display": "3 days ago",
-      "views": 1318,
+      "url": "https://www.youtube.com/watch?v=LZ653nh1CXY",
+      "published": "2026-12-07T14:21:32-06:00",
+      "published_display": "15 hours ago",
+      "views": 3994,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "iowa_everywhere",
@@ -203,8 +205,8 @@
       "channel": "Cyclones.tv",
       "url": "https://www.youtube.com/watch?v=I2b88Vnj-Wk",
       "published": "2026-12-07T11:22:18-06:00",
-      "published_display": "2 hours ago",
-      "views": 37,
+      "published_display": "18 hours ago",
+      "views": 204,
       "sport": "basketball",
       "is_daily_clone": false,
       "source_priority": "official",
@@ -217,24 +219,11 @@
       "url": "https://www.youtube.com/watch?v=4w9akaWmoVs",
       "published": "2026-12-06T09:42:13-06:00",
       "published_display": "1 day ago",
-      "views": 601,
+      "views": 712,
       "sport": "basketball",
       "is_daily_clone": false,
       "source_priority": "official",
       "rank_score": 89
-    },
-    {
-      "id": "yt-zofyCLv2Ces",
-      "title": "TAKEOVER: Iowa State DOMINATES Purdue, Turns Around Tough Start To Season As New Player EMERGES",
-      "channel": "Locked On Cyclones",
-      "url": "https://www.youtube.com/watch?v=zofyCLv2Ces",
-      "published": "2026-12-07T07:42:43-06:00",
-      "published_display": "6 hours ago",
-      "views": 112,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "other",
-      "rank_score": 88
     },
     {
       "id": "yt-Jt2nbcQFoBg",
@@ -243,10 +232,23 @@
       "url": "https://www.youtube.com/watch?v=Jt2nbcQFoBg",
       "published": "2026-11-22T17:44:00-06:00",
       "published_display": "Nov 22, 2026",
-      "views": 5416,
+      "views": 5428,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
+      "rank_score": 88
+    },
+    {
+      "id": "yt-zofyCLv2Ces",
+      "title": "TAKEOVER: Iowa State DOMINATES Purdue, Turns Around Tough Start To Season As New Player EMERGES",
+      "channel": "Locked On Cyclones",
+      "url": "https://www.youtube.com/watch?v=zofyCLv2Ces",
+      "published": "2026-12-07T07:42:43-06:00",
+      "published_display": "22 hours ago",
+      "views": 290,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "other",
       "rank_score": 87
     },
     {
@@ -256,7 +258,7 @@
       "url": "https://www.youtube.com/watch?v=eQAXFUbI8_0",
       "published": "2026-11-29T10:34:51-06:00",
       "published_display": "Nov 29, 2026",
-      "views": 1453,
+      "views": 1462,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
@@ -264,6 +266,23 @@
     }
   ],
   "social": [
+    {
+      "id": "cf-monday-musings-can-the-cyclone-defense-m",
+      "type": "news",
+      "author": "Cyclone Fanatic",
+      "author_name": "Cyclone Fanatic",
+      "text": "Monday Musings: Can the Cyclone defense make the leap from elite to all-time?",
+      "url": "https://cyclonefanatic.com/2026/12/monday-musings-can-the-cyclone-defense-make-the-leap-from-elite-to-all-time/",
+      "published": "2026-12-07T16:57:08-06:00",
+      "published_display": "Dec 7, 2026",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "CF headline",
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 100
+    },
     {
       "id": "cf-iowa-state-s-eager-to-face-great-opponen",
       "type": "news",
@@ -279,7 +298,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 100
+      "rank_score": 99
     },
     {
       "id": "cf-peterson-liberty-bowl-or-hilton-magic-io",
@@ -296,7 +315,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 99
+      "rank_score": 98
     },
     {
       "id": "cf-iowa-state-to-face-lsu-in-2027-autozone",
@@ -313,7 +332,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 98
+      "rank_score": 97
     },
     {
       "id": "cf-watch-tre-singleton-jamarion-batemon-dis",
@@ -330,7 +349,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 97
+      "rank_score": 96
     },
     {
       "id": "cf-watch-t-j-otzelberger-matt-painter-react",
@@ -347,34 +366,17 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 96
-    },
-    {
-      "id": "cf-hilton-chainsaw-massacre-iowa-state-s-ma",
-      "type": "news",
-      "author": "Cyclone Fanatic",
-      "author_name": "Cyclone Fanatic",
-      "text": "HILTON “CHAINSAW” MASSACRE: Iowa State’s “masterpiece” pummels Purdue, 69-43",
-      "url": "https://cyclonefanatic.com/2026/12/hilton-chainsaw-massacre-iowa-states-masterpiece-pummels-purdue-69-43/",
-      "published": "2026-12-05T23:14:39-06:00",
-      "published_display": "Dec 5, 2026",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "topic": "CF headline",
-      "source_priority": "cyclone_fanatic",
       "rank_score": 95
     },
     {
-      "id": "ie-rocky-top-opp-and-cyclones-draw-lane-mur",
+      "id": "ie-jon-heacock-opens-up-about-retirement-io",
       "type": "news",
       "author": "Iowa Everywhere",
       "author_name": "Iowa Everywhere",
-      "text": "Rocky Top Opp and Cyclones Draw Lane | Murph & Andy (YouTube clip)",
-      "url": "https://www.youtube.com/watch?v=LZ653nh1CXY",
-      "published": "2026-12-07T12:25:34-06:00",
-      "published_display": "Dec 7, 2026",
+      "text": "Jon Heacock Opens Up About Retirement, Iowa State Football & College Football's Changes | CW Pod (YouTube)",
+      "url": "https://www.youtube.com/watch?v=s5c9AKpJ1Xc",
+      "published": "2026-12-08T04:00:28-06:00",
+      "published_display": "Dec 8, 2026",
       "likes": null,
       "retweets": null,
       "replies": null,
@@ -384,14 +386,14 @@
       "rank_score": 94
     },
     {
-      "id": "ie-cy-hawk-week-lookahead-iowa-s-purdue-win",
+      "id": "ie-can-iowa-state-take-down-lane-kiffin-and",
       "type": "news",
       "author": "Iowa Everywhere",
       "author_name": "Iowa Everywhere",
-      "text": "Cy- Hawk week lookahead, Iowa's Purdue Win, Iowa State's Questions & More | Buckets! (YouTube)",
-      "url": "https://www.youtube.com/watch?v=ITOThn0_p6s",
-      "published": "2026-12-04T10:12:25-06:00",
-      "published_display": "Dec 4, 2026",
+      "text": "Can Iowa State Take Down Lane Kiffin and LSU in the Liberty Bowl? | Murph & Andy (YouTube)",
+      "url": "https://www.youtube.com/watch?v=NjLKOXfEnc4",
+      "published": "2026-12-07T17:00:37-06:00",
+      "published_display": "Dec 7, 2026",
       "likes": null,
       "retweets": null,
       "replies": null,
@@ -401,14 +403,14 @@
       "rank_score": 93
     },
     {
-      "id": "ie-it-s-been-quite-the-6-week-turnaround-fo",
+      "id": "ie-rocky-top-opp-and-cyclones-draw-lane-mur",
       "type": "news",
       "author": "Iowa Everywhere",
       "author_name": "Iowa Everywhere",
-      "text": "It's been quite the 6-week turnaround for both Iowa State and Iowa (YouTube)",
-      "url": "https://www.youtube.com/watch?v=6RMF7mzzTH4",
-      "published": "2026-12-04T09:26:06-06:00",
-      "published_display": "Dec 4, 2026",
+      "text": "Rocky Top Opp and Cyclones Draw Lane | Murph & Andy (YouTube clip)",
+      "url": "https://www.youtube.com/watch?v=LZ653nh1CXY",
+      "published": "2026-12-07T14:21:32-06:00",
+      "published_display": "Dec 7, 2026",
       "likes": null,
       "retweets": null,
       "replies": null,
@@ -416,6 +418,23 @@
       "topic": "Iowa Everywhere",
       "source_priority": "iowa_everywhere",
       "rank_score": 92
+    },
+    {
+      "id": "ie-murph-andy-rocky-top-opp-and-cyclones-dr",
+      "type": "news",
+      "author": "Iowa Everywhere",
+      "author_name": "Iowa Everywhere",
+      "text": "Murph & Andy / Rocky Top Opp and Cyclones Draw Lane 17 hours ago",
+      "url": "https://www.iowaeverywhere.com/episodes/rocky-top-opp-and-cyclones-draw-lane",
+      "published": null,
+      "published_display": "",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "Iowa Everywhere",
+      "source_priority": "iowa_everywhere",
+      "rank_score": 91
     },
     {
       "id": "x-2098256013858165182",
@@ -426,13 +445,13 @@
       "url": "https://x.com/realapp/status/2098256013858165182",
       "published": "2026-09-10T22:43:12-05:00",
       "published_display": "Sep 10, 2026",
-      "likes": 5832,
+      "likes": 5831,
       "retweets": 742,
       "replies": 53,
-      "views": 123230,
+      "views": 123235,
       "topic": "Cyclones in the NFL — Brock Purdy",
       "source_priority": "other",
-      "rank_score": 91
+      "rank_score": 90
     },
     {
       "id": "x-2099592706225832265",
@@ -443,13 +462,13 @@
       "url": "https://x.com/YahooSports/status/2099592706225832265",
       "published": "2026-09-14T15:14:44-05:00",
       "published_display": "Sep 14, 2026",
-      "likes": 2756,
+      "likes": 2755,
       "retweets": 160,
       "replies": 20,
       "views": 63902,
       "topic": "Cyclones in the NFL",
       "source_priority": "other",
-      "rank_score": 90
+      "rank_score": 89
     },
     {
       "id": "x-2096309361005969853",
@@ -463,10 +482,10 @@
       "likes": 1244,
       "retweets": 225,
       "replies": 9,
-      "views": 899534,
+      "views": 899551,
       "topic": "Official — SEMO highlight",
       "source_priority": "other",
-      "rank_score": 89
+      "rank_score": 88
     },
     {
       "id": "news-2026-9-16-football-cyclones-in-the-nfl-2",
@@ -483,7 +502,7 @@
       "views": null,
       "topic": "Official news",
       "source_priority": "official",
-      "rank_score": 88
+      "rank_score": 87
     },
     {
       "id": "news-2026-9-15-football-primer-iowa-state-vs",
@@ -500,23 +519,6 @@
       "views": null,
       "topic": "Gameday primer",
       "source_priority": "official",
-      "rank_score": 87
-    },
-    {
-      "id": "x-2099262200737128671",
-      "type": "x",
-      "author": "@CycloneFB",
-      "author_name": "Iowa State Football",
-      "text": "More to come.",
-      "url": "https://x.com/CycloneFB/status/2099262200737128671",
-      "published": "2026-09-13T17:21:25-05:00",
-      "published_display": "Sep 13, 2026",
-      "likes": 1280,
-      "retweets": 71,
-      "replies": 21,
-      "views": 38366,
-      "topic": "Official social",
-      "source_priority": "other",
       "rank_score": 86
     }
   ]
