@@ -1,7 +1,7 @@
 {
   "title": "Iowa State Sports Launchpad",
-  "generated_at": "2026-12-08T14:07:47-06:00",
-  "generated_at_display": "Tue Dec 8, 2026 · 2:07 PM CT",
+  "generated_at": "2026-12-09T06:12:14-06:00",
+  "generated_at_display": "Wed Dec 9, 2026 · 6:12 AM CT",
   "timezone": "America/Chicago",
   "source_priority": [
     "1. Cyclone Fanatic (latest two Daily Clones always featured)",
@@ -15,8 +15,8 @@
     "url": "https://www.youtube.com/watch?v=qcj4i7tHvU8",
     "channel": "Cyclone Fanatic",
     "published": "2026-12-08T08:00:25-06:00",
-    "published_display": "6 hours ago",
-    "views": 553
+    "published_display": "22 hours ago",
+    "views": 1196
   },
   "daily_clones": [
     {
@@ -25,8 +25,8 @@
       "url": "https://www.youtube.com/watch?v=qcj4i7tHvU8",
       "channel": "Cyclone Fanatic",
       "published": "2026-12-08T08:00:25-06:00",
-      "published_display": "6 hours ago",
-      "views": 553
+      "published_display": "22 hours ago",
+      "views": 1196
     },
     {
       "found": true,
@@ -35,7 +35,7 @@
       "channel": "Cyclone Fanatic",
       "published": "2026-12-07T08:00:26-06:00",
       "published_display": "1 day ago",
-      "views": 2040
+      "views": 2291
     }
   ],
   "sources_note": {
@@ -73,8 +73,8 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=qcj4i7tHvU8",
       "published": "2026-12-08T08:00:25-06:00",
-      "published_display": "6 hours ago",
-      "views": 553,
+      "published_display": "22 hours ago",
+      "views": 1196,
       "sport": "football",
       "is_daily_clone": true,
       "source_priority": "cyclone_fanatic",
@@ -87,76 +87,89 @@
       "url": "https://www.youtube.com/watch?v=r2w3F4z9YSI",
       "published": "2026-12-07T08:00:26-06:00",
       "published_display": "1 day ago",
-      "views": 2040,
+      "views": 2291,
       "sport": "football",
       "is_daily_clone": true,
       "source_priority": "cyclone_fanatic",
       "rank_score": 99
     },
     {
-      "id": "yt-aklhjWYT4hc",
-      "title": "Bill Fennelly Pre Cy-Hawk Interview",
+      "id": "yt-xmfoRHKnWBo",
+      "title": "The Beat Reporters: CY-HAWK WEEK IS HERE! Iowa State vs. Iowa Basketball Preview & LSU Bowl Talk",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=aklhjWYT4hc",
-      "published": "2026-12-08T10:29:46-06:00",
-      "published_display": "3 hours ago",
-      "views": 126,
-      "sport": "football",
+      "url": "https://www.youtube.com/watch?v=xmfoRHKnWBo",
+      "published": "2026-12-09T04:00:22-06:00",
+      "published_display": "2 hours ago",
+      "views": 60,
+      "sport": "basketball",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 98
     },
     {
-      "id": "yt-AKtYXu_KvtA",
-      "title": "Ashleigh Connor Pre Cy-Hawk Interview",
+      "id": "yt-sav2ssxXgys",
+      "title": "Bowling in Memphis, CyHawk Basketball Week, & More | The Litecast",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=AKtYXu_KvtA",
-      "published": "2026-12-08T10:25:57-06:00",
-      "published_display": "3 hours ago",
-      "views": 69,
-      "sport": "football",
+      "url": "https://www.youtube.com/watch?v=sav2ssxXgys",
+      "published": "2026-12-08T20:19:35-06:00",
+      "published_display": "9 hours ago",
+      "views": 318,
+      "sport": "basketball",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 97
     },
     {
-      "id": "yt-LG9WwCuLk_g",
-      "title": "Arianna Jackson Pre Cy-Hawk Interview",
+      "id": "yt-kjpyu7S8Sak",
+      "title": "T.J. Otzelberger Pre Cy-Hawk Interview",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=LG9WwCuLk_g",
-      "published": "2026-12-08T10:27:17-06:00",
-      "published_display": "3 hours ago",
-      "views": 44,
+      "url": "https://www.youtube.com/watch?v=kjpyu7S8Sak",
+      "published": "2026-12-08T16:26:05-06:00",
+      "published_display": "13 hours ago",
+      "views": 1276,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 96
     },
     {
-      "id": "yt-MI6Ce5m3WCw",
-      "title": "Breaking Down Iowa State's Win Against Purdue & Looking Ahead to Cy-Hawk | Let Him Cook",
+      "id": "yt-eFuG47IikB4",
+      "title": "Leon Bond Pre Cy-Hawk Interview",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=MI6Ce5m3WCw",
-      "published": "2026-12-08T04:00:00-06:00",
-      "published_display": "10 hours ago",
-      "views": 465,
+      "url": "https://www.youtube.com/watch?v=eFuG47IikB4",
+      "published": "2026-12-08T16:24:10-06:00",
+      "published_display": "13 hours ago",
+      "views": 840,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 95
     },
     {
-      "id": "yt-m8gAWiJqa8Y",
-      "title": "Iowa State To Face LSU In The Liberty Bowl | Bowl Reaction",
+      "id": "yt-6HmYjoug-2k",
+      "title": "Tamin Lipsey Pre Cy-Hawk Interview",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=m8gAWiJqa8Y",
-      "published": "2026-12-07T04:18:07-06:00",
-      "published_display": "1 day ago",
-      "views": 2546,
+      "url": "https://www.youtube.com/watch?v=6HmYjoug-2k",
+      "published": "2026-12-08T16:24:56-06:00",
+      "published_display": "13 hours ago",
+      "views": 370,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 94
+    },
+    {
+      "id": "yt-g6pLoW4c2pA",
+      "title": "Fran Fraschilla on Iowa State, Hilton Coliseum & the Big 12 | CW Pod",
+      "channel": "Iowa Everywhere",
+      "url": "https://www.youtube.com/watch?v=g6pLoW4c2pA",
+      "published": "2026-12-09T04:00:07-06:00",
+      "published_display": "2 hours ago",
+      "views": 36,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "iowa_everywhere",
+      "rank_score": 93
     },
     {
       "id": "yt-s5c9AKpJ1Xc",
@@ -164,12 +177,12 @@
       "channel": "Iowa Everywhere",
       "url": "https://www.youtube.com/watch?v=s5c9AKpJ1Xc",
       "published": "2026-12-08T04:00:28-06:00",
-      "published_display": "10 hours ago",
-      "views": 2081,
+      "published_display": "1 day ago",
+      "views": 5669,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "iowa_everywhere",
-      "rank_score": 93
+      "rank_score": 92
     },
     {
       "id": "yt-NjLKOXfEnc4",
@@ -177,12 +190,12 @@
       "channel": "Iowa Everywhere",
       "url": "https://www.youtube.com/watch?v=NjLKOXfEnc4",
       "published": "2026-12-07T17:00:37-06:00",
-      "published_display": "21 hours ago",
-      "views": 3246,
+      "published_display": "1 day ago",
+      "views": 4448,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "iowa_everywhere",
-      "rank_score": 92
+      "rank_score": 91
     },
     {
       "id": "yt-LZ653nh1CXY",
@@ -190,12 +203,12 @@
       "channel": "Iowa Everywhere",
       "url": "https://www.youtube.com/watch?v=LZ653nh1CXY",
       "published": "2026-12-07T14:21:32-06:00",
-      "published_display": "23 hours ago",
-      "views": 4307,
+      "published_display": "1 day ago",
+      "views": 4699,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "iowa_everywhere",
-      "rank_score": 91
+      "rank_score": 90
     },
     {
       "id": "yt-I2b88Vnj-Wk",
@@ -204,37 +217,11 @@
       "url": "https://www.youtube.com/watch?v=I2b88Vnj-Wk",
       "published": "2026-12-07T11:22:18-06:00",
       "published_display": "1 day ago",
-      "views": 228,
+      "views": 248,
       "sport": "basketball",
       "is_daily_clone": false,
       "source_priority": "official",
-      "rank_score": 90
-    },
-    {
-      "id": "yt-qrPRXEnqAUQ",
-      "title": "SHOCKER: Iowa State Is Headed To LIBERTY BOWL In Jimmy Rogers First Season, Will Play LSU Tigers",
-      "channel": "Locked On Cyclones",
-      "url": "https://www.youtube.com/watch?v=qrPRXEnqAUQ",
-      "published": "2026-12-08T07:38:06-06:00",
-      "published_display": "6 hours ago",
-      "views": 183,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "other",
       "rank_score": 89
-    },
-    {
-      "id": "yt-4w9akaWmoVs",
-      "title": "Iowa State Men's Basketball Highlights vs. Purdue (2026)",
-      "channel": "Cyclones.tv",
-      "url": "https://www.youtube.com/watch?v=4w9akaWmoVs",
-      "published": "2026-12-06T09:42:13-06:00",
-      "published_display": "2 days ago",
-      "views": 718,
-      "sport": "basketball",
-      "is_daily_clone": false,
-      "source_priority": "official",
-      "rank_score": 88
     },
     {
       "id": "yt-Jt2nbcQFoBg",
@@ -243,10 +230,23 @@
       "url": "https://www.youtube.com/watch?v=Jt2nbcQFoBg",
       "published": "2026-11-22T17:44:00-06:00",
       "published_display": "Nov 22, 2026",
-      "views": 5432,
+      "views": 5456,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
+      "rank_score": 88
+    },
+    {
+      "id": "yt-qrPRXEnqAUQ",
+      "title": "SHOCKER: Iowa State Is Headed To LIBERTY BOWL In Jimmy Rogers First Season, Will Play LSU Tigers",
+      "channel": "Locked On Cyclones",
+      "url": "https://www.youtube.com/watch?v=qrPRXEnqAUQ",
+      "published": "2026-12-08T07:38:06-06:00",
+      "published_display": "22 hours ago",
+      "views": 518,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "other",
       "rank_score": 87
     },
     {
@@ -256,7 +256,7 @@
       "url": "https://www.youtube.com/watch?v=eQAXFUbI8_0",
       "published": "2026-11-29T10:34:51-06:00",
       "published_display": "Nov 29, 2026",
-      "views": 1465,
+      "views": 1471,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
@@ -264,6 +264,23 @@
     }
   ],
   "social": [
+    {
+      "id": "cf-williams-my-assessment-of-thursday-s-tos",
+      "type": "news",
+      "author": "Cyclone Fanatic",
+      "author_name": "Cyclone Fanatic",
+      "text": "WILLIAMS: My assessment of Thursday’s toss-up Cy-Hawk game in Iowa City",
+      "url": "https://cyclonefanatic.com/2026/12/williams-my-assessment-of-thursdays-toss-up-cy-hawk-game-in-iowa-city/",
+      "published": "2026-12-08T18:34:29-06:00",
+      "published_display": "Dec 8, 2026",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "CF headline",
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 100
+    },
     {
       "id": "cf-iowa-state-women-seek-to-prove-people-wr",
       "type": "news",
@@ -279,7 +296,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 100
+      "rank_score": 99
     },
     {
       "id": "cf-monday-musings-can-the-cyclone-defense-m",
@@ -296,7 +313,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 99
+      "rank_score": 98
     },
     {
       "id": "cf-iowa-state-s-eager-to-face-great-opponen",
@@ -313,7 +330,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 98
+      "rank_score": 97
     },
     {
       "id": "cf-peterson-liberty-bowl-or-hilton-magic-io",
@@ -330,7 +347,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 97
+      "rank_score": 96
     },
     {
       "id": "cf-iowa-state-to-face-lsu-in-2027-autozone",
@@ -347,24 +364,24 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 96
+      "rank_score": 95
     },
     {
-      "id": "cf-watch-tre-singleton-jamarion-batemon-dis",
+      "id": "ie-fran-fraschilla-on-iowa-state-hilton-col",
       "type": "news",
-      "author": "Cyclone Fanatic",
-      "author_name": "Cyclone Fanatic",
-      "text": "WATCH: Tre Singleton, Jamarion Batemon discuss Iowa State’s win over Purdue",
-      "url": "https://cyclonefanatic.com/2026/12/watch-tre-singleton-jamarion-batemon-discuss-iowa-states-win-over-purdue/",
-      "published": "2026-12-06T00:51:58-06:00",
-      "published_display": "Dec 6, 2026",
+      "author": "Iowa Everywhere",
+      "author_name": "Iowa Everywhere",
+      "text": "Fran Fraschilla on Iowa State, Hilton Coliseum & the Big 12 | CW Pod (YouTube)",
+      "url": "https://www.youtube.com/watch?v=g6pLoW4c2pA",
+      "published": "2026-12-09T04:00:07-06:00",
+      "published_display": "Dec 9, 2026",
       "likes": null,
       "retweets": null,
       "replies": null,
       "views": null,
-      "topic": "CF headline",
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 95
+      "topic": "Iowa Everywhere",
+      "source_priority": "iowa_everywhere",
+      "rank_score": 94
     },
     {
       "id": "ie-jon-heacock-opens-up-about-retirement-io",
@@ -381,7 +398,7 @@
       "views": null,
       "topic": "Iowa Everywhere",
       "source_priority": "iowa_everywhere",
-      "rank_score": 94
+      "rank_score": 93
     },
     {
       "id": "ie-can-iowa-state-take-down-lane-kiffin-and",
@@ -398,7 +415,7 @@
       "views": null,
       "topic": "Iowa Everywhere",
       "source_priority": "iowa_everywhere",
-      "rank_score": 93
+      "rank_score": 92
     },
     {
       "id": "ie-rocky-top-opp-and-cyclones-draw-lane-mur",
@@ -409,23 +426,6 @@
       "url": "https://www.youtube.com/watch?v=LZ653nh1CXY",
       "published": "2026-12-07T14:21:32-06:00",
       "published_display": "Dec 7, 2026",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "topic": "Iowa Everywhere",
-      "source_priority": "iowa_everywhere",
-      "rank_score": 92
-    },
-    {
-      "id": "ie-the-cw-pod-jon-heacock-opens-up-about-re",
-      "type": "news",
-      "author": "Iowa Everywhere",
-      "author_name": "Iowa Everywhere",
-      "text": "The CW Pod / Jon Heacock Opens Up About Retirement, Iowa State Football & College Football's Changes 10 hours ago",
-      "url": "https://www.iowaeverywhere.com/episodes/jon-heacock-opens-up-about-retirement-iowa-state-football-college-footballs-changes",
-      "published": null,
-      "published_display": "",
       "likes": null,
       "retweets": null,
       "replies": null,
@@ -444,9 +444,9 @@
       "published": "2026-09-10T22:43:12-05:00",
       "published_display": "Sep 10, 2026",
       "likes": 5832,
-      "retweets": 742,
+      "retweets": 741,
       "replies": 53,
-      "views": 123238,
+      "views": 123243,
       "topic": "Cyclones in the NFL — Brock Purdy",
       "source_priority": "other",
       "rank_score": 90
@@ -460,7 +460,7 @@
       "url": "https://x.com/YahooSports/status/2099592706225832265",
       "published": "2026-09-14T15:14:44-05:00",
       "published_display": "Sep 14, 2026",
-      "likes": 2754,
+      "likes": 2755,
       "retweets": 160,
       "replies": 20,
       "views": 63902,
@@ -477,10 +477,10 @@
       "url": "https://x.com/CycloneFB/status/2096309361005969853",
       "published": "2026-09-05T13:47:53-05:00",
       "published_display": "Sep 5, 2026",
-      "likes": 1245,
+      "likes": 1244,
       "retweets": 225,
       "replies": 9,
-      "views": 899555,
+      "views": 899572,
       "topic": "Official — SEMO highlight",
       "source_priority": "other",
       "rank_score": 88
