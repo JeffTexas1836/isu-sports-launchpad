@@ -1,14 +1,34 @@
 {
-  "updated_at": "2026-12-09T06:12:29-06:00",
-  "last_slot": "6am CT",
+  "updated_at": "2026-12-09T14:08:36-06:00",
+  "last_slot": "2pm CT",
   "last_published": true,
   "pages_url": "https://jefftexas1836.github.io/isu-sports-launchpad/",
-  "reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-6HmYjoug-2k, yt-eFuG47IikB4, yt-g6pLoW4c2pA, yt-kjpyu7S8Sak, yt-sav2ssxXgys, yt-xmfoRHKnWBo; new high-signal social in top8: cf-williams-my-assessment-of-thursday-s-tos, ie-fran-fraschilla-on-iowa-state-hilton-col",
-  "change_summary": "Wednesday 6am CT refresh: Daily Clone pair unchanged — Defensive Position Group Report Cards remains first, Offensive Position Group Report Cards remains second. New on the launchpad: The Beat Reporters: CY-HAWK WEEK IS HERE! Iowa State vs. Iowa Basketball Preview & LSU Bowl Talk; Bowling in Memphis, CyHawk Basketball Week, & More | The Litecast; T.J. Otzelberger Pre Cy-Hawk Interview; Leon Bond Pre Cy-Hawk Interview; Tamin Lipsey Pre Cy-Hawk Interview; Fran Fraschilla on Iowa State, Hilton Coliseum & the Big 12 | CW Pod; WILLIAMS: My assessment of Thursday’s toss-up Cy-Hawk game in Iowa City; Fran Fraschilla on Iowa State, Hilton Coliseum & the Big 12 | CW Pod (YouTube).",
-  "generated_at": "2026-12-09T06:12:14-06:00",
-  "generated_at_display": "Wed Dec 9, 2026 · 6:12 AM CT",
+  "reason": "Daily Clone URL changed; YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-4QWgr6ytx9E, yt-f_hD43dCqB8, yt-k6fpGiWQKY4; new high-signal social in top8: cf-locked-in-leon-bond-iii-could-be-isu-s-x, ie-analyzing-the-matchup-iowa-vs-tennessee, ie-cy-hawk-hoops-and-you-ve-got-hate-mail-m",
+  "change_summary": "Wednesday 2pm CT refresh: New Daily Clone — Cy-Hawk Hoops Preview with Brad Shultz is first; Defensive Position Group Report Cards moves to second. New on the launchpad: Cy-Hawk Hoops Preview with Brad Shultz | DAILY CLONE; Can Iowa State's Defense Take Over the Cy-Hawk Game? | Williams & Blum; Cy-Hawk Hoops and You've Got Hate Mail | Murph & Andy; Analyzing the Matchup: Iowa vs. Tennessee, Cy-Hawk Hoops preview | Two Guys; BIG 12 SQUAD - The Big 12 gets THREE TEAMS in the College Football Playoff! Utah, BYU & Texas Tech; BREAKDOWN: Is Iowa State's Defensive Identity Holding Them BACK? Cyclones NEED To Score To WIN; “Locked in” Leon Bond III could be ISU’s X-factor against Iowa and beyond; Analyzing the Matchup: Iowa vs. Tennessee, Cy-Hawk Hoops preview | Two Guys (YouTube).",
+  "generated_at": "2026-12-09T14:08:35-06:00",
+  "generated_at_display": "Wed Dec 9, 2026 · 2:08 PM CT",
   "meaningful": true,
   "daily_clones": [
+    {
+      "title": "Cy-Hawk Hoops Preview with Brad Shultz | DAILY CLONE",
+      "url": "https://www.youtube.com/watch?v=f_hD43dCqB8",
+      "published_display": "42 min ago"
+    },
+    {
+      "title": "Defensive Position Group Report Cards | DAILY CLONE",
+      "url": "https://www.youtube.com/watch?v=qcj4i7tHvU8",
+      "published_display": "1 day ago"
+    }
+  ],
+  "last_checked_at": "2026-12-09T14:08:36-06:00",
+  "last_checked_slot": "2pm CT Wed Dec 9",
+  "last_check_meaningful": true,
+  "last_check_published": true,
+  "last_check_reason": "Daily Clone URL changed; YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-4QWgr6ytx9E, yt-f_hD43dCqB8, yt-k6fpGiWQKY4; new high-signal social in top8: cf-locked-in-leon-bond-iii-could-be-isu-s-x, ie-analyzing-the-matchup-iowa-vs-tennessee, ie-cy-hawk-hoops-and-you-ve-got-hate-mail-m",
+  "prior_meaningful": true,
+  "prior_reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-6HmYjoug-2k, yt-eFuG47IikB4, yt-g6pLoW4c2pA, yt-kjpyu7S8Sak, yt-sav2ssxXgys, yt-xmfoRHKnWBo; new high-signal social in top8: cf-williams-my-assessment-of-thursday-s-tos, ie-fran-fraschilla-on-iowa-state-hilton-col",
+  "prior_change_summary": "Wednesday 6am CT refresh: Daily Clone pair unchanged — Defensive Position Group Report Cards remains first, Offensive Position Group Report Cards remains second. New on the launchpad: The Beat Reporters: CY-HAWK WEEK IS HERE! Iowa State vs. Iowa Basketball Preview & LSU Bowl Talk; Bowling in Memphis, CyHawk Basketball Week, & More | The Litecast; T.J. Otzelberger Pre Cy-Hawk Interview; Leon Bond Pre Cy-Hawk Interview; Tamin Lipsey Pre Cy-Hawk Interview; Fran Fraschilla on Iowa State, Hilton Coliseum & the Big 12 | CW Pod; WILLIAMS: My assessment of Thursday’s toss-up Cy-Hawk game in Iowa City; Fran Fraschilla on Iowa State, Hilton Coliseum & the Big 12 | CW Pod (YouTube).",
+  "prior_daily_clones": [
     {
       "title": "Defensive Position Group Report Cards | DAILY CLONE",
       "url": "https://www.youtube.com/watch?v=qcj4i7tHvU8",
@@ -20,33 +40,13 @@
       "published_display": "1 day ago"
     }
   ],
-  "last_checked_at": "2026-12-09T06:12:19-06:00",
-  "last_checked_slot": "6am CT Wed Dec 9",
-  "last_check_meaningful": true,
-  "last_check_published": true,
-  "last_check_reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-6HmYjoug-2k, yt-eFuG47IikB4, yt-g6pLoW4c2pA, yt-kjpyu7S8Sak, yt-sav2ssxXgys, yt-xmfoRHKnWBo; new high-signal social in top8: cf-williams-my-assessment-of-thursday-s-tos, ie-fran-fraschilla-on-iowa-state-hilton-col",
-  "prior_meaningful": true,
-  "prior_reason": "Daily Clone URL changed; YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-AKtYXu_KvtA, yt-LG9WwCuLk_g, yt-aklhjWYT4hc, yt-qcj4i7tHvU8; new high-signal social in top8: cf-iowa-state-women-seek-to-prove-people-wr",
-  "prior_change_summary": "Tuesday 2pm CT refresh: New Daily Clone — Defensive Position Group Report Cards is first; Offensive Position Group Report Cards moves to second. New on the launchpad: Defensive Position Group Report Cards | DAILY CLONE; Bill Fennelly Pre Cy-Hawk Interview; Ashleigh Connor Pre Cy-Hawk Interview; Arianna Jackson Pre Cy-Hawk Interview; SHOCKER: Iowa State Is Headed To LIBERTY BOWL In Jimmy Rogers First Season, Will Play LSU Tigers; Iowa State women seek to “prove people wrong” in Cy-Hawk game at No. 8 Iowa; The CW Pod / Jon Heacock Opens Up About Retirement, Iowa State Football & College Football's Changes 10 hours ago.",
-  "prior_daily_clones": [
-    {
-      "title": "Defensive Position Group Report Cards | DAILY CLONE",
-      "url": "https://www.youtube.com/watch?v=qcj4i7tHvU8",
-      "published_display": "6 hours ago"
-    },
-    {
-      "title": "Offensive Position Group Report Cards | DAILY CLONE",
-      "url": "https://www.youtube.com/watch?v=r2w3F4z9YSI",
-      "published_display": "1 day ago"
-    }
-  ],
   "prior_last_published": true,
-  "prior_updated_at": "2026-12-08T14:07:53-06:00",
-  "prior_last_slot": "2pm CT",
-  "prior_generated_at": "2026-12-08T14:07:47-06:00",
-  "prior_generated_at_display": "Tue Dec 8, 2026 · 2:07 PM CT",
-  "prior_published_at": "2026-12-08T14:07:53-06:00",
-  "prior_slot": "2pm CT",
+  "prior_updated_at": "2026-12-09T06:12:29-06:00",
+  "prior_last_slot": "6am CT",
+  "prior_generated_at": "2026-12-09T06:12:14-06:00",
+  "prior_generated_at_display": "Wed Dec 9, 2026 · 6:12 AM CT",
+  "prior_published_at": "2026-12-09T06:12:29-06:00",
+  "prior_slot": "6am CT",
   "last_actual_publish_at": "2026-12-09T06:12:29-06:00",
   "last_actual_publish_commit": "c55c119"
 }
