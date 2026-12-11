@@ -1,7 +1,7 @@
 {
   "title": "Iowa State Sports Launchpad",
-  "generated_at": "2026-12-11T06:10:13-06:00",
-  "generated_at_display": "Fri Dec 11, 2026 · 6:10 AM CT",
+  "generated_at": "2026-12-11T14:08:37-06:00",
+  "generated_at_display": "Fri Dec 11, 2026 · 2:08 PM CT",
   "timezone": "America/Chicago",
   "source_priority": [
     "1. Cyclone Fanatic (latest two Daily Clones always featured)",
@@ -15,7 +15,7 @@
     "url": "https://www.youtube.com/watch?v=f-M08amHW60",
     "channel": "Cyclone Fanatic",
     "published": "2026-12-10T12:46:06-06:00",
-    "published_display": "17 hours ago",
+    "published_display": "1 day ago",
     "views": 2058
   },
   "daily_clones": [
@@ -25,7 +25,7 @@
       "url": "https://www.youtube.com/watch?v=f-M08amHW60",
       "channel": "Cyclone Fanatic",
       "published": "2026-12-10T12:46:06-06:00",
-      "published_display": "17 hours ago",
+      "published_display": "1 day ago",
       "views": 2058
     },
     {
@@ -34,7 +34,7 @@
       "url": "https://www.youtube.com/watch?v=f_hD43dCqB8",
       "channel": "Cyclone Fanatic",
       "published": "2026-12-09T13:26:03-06:00",
-      "published_display": "1 day ago",
+      "published_display": "2 days ago",
       "views": 1547
     }
   ],
@@ -60,8 +60,9 @@
       "YouTube @CycloneFanatic handle maps to empty channel; used UC7_Jgn6pDG-tS0dRgXqdBEA",
       "cyclones.com/rss.aspx empty; /news listing 404 — used football pages + known article URLs",
       "iowaeverywhere.com/feed/ returns HTML not RSS; used episode pages + YouTube",
+      "Filled Daily Clone from search: Three Keys to the Cy-Hawk Game | DAILY CLONE",
       "Filled Daily Clone from search: Cy-Hawk Hoops Preview with Brad Shultz | DAILY CLONE",
-      "Merged/filled 1 Daily Clone(s) to keep two featured"
+      "Merged/filled 2 Daily Clone(s) to keep two featured"
     ]
   },
   "counts": {
@@ -75,7 +76,7 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=f-M08amHW60",
       "published": "2026-12-10T12:46:06-06:00",
-      "published_display": "17 hours ago",
+      "published_display": "1 day ago",
       "views": 2058,
       "sport": "football",
       "is_daily_clone": true,
@@ -88,7 +89,7 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=f_hD43dCqB8",
       "published": "2026-12-09T13:26:03-06:00",
-      "published_display": "1 day ago",
+      "published_display": "2 days ago",
       "views": 1547,
       "sport": "basketball",
       "is_daily_clone": true,
@@ -96,69 +97,95 @@
       "rank_score": 99
     },
     {
-      "id": "yt-oWAkVfRGTyE",
-      "title": "CF POSTGAME: Cyclone State! Iowa State takes Cy-Hawk Hoops Battle",
+      "id": "yt-gZZIQ1u5djs",
+      "title": "It's Still a Cyclone State | Post-Post Game",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=oWAkVfRGTyE",
-      "published": "2026-12-10T20:51:57-06:00",
-      "published_display": "9 hours ago",
-      "views": 6460,
-      "sport": "basketball",
+      "url": "https://www.youtube.com/watch?v=gZZIQ1u5djs",
+      "published": "2026-12-11T12:22:44-06:00",
+      "published_display": "1 hour ago",
+      "views": 795,
+      "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 98
     },
     {
-      "id": "yt-HoJezkTesvs",
-      "title": "It's Still a Cyclone State | Post-PostGame",
+      "id": "yt-XuP9JOySh2I",
+      "title": "Jaylen Raynor returns to Iowa State",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=HoJezkTesvs",
-      "published": "2026-12-10T21:36:49-06:00",
-      "published_display": "8 hours ago",
-      "views": 2096,
+      "url": "https://www.youtube.com/watch?v=XuP9JOySh2I",
+      "published": "2026-12-11T13:51:02-06:00",
+      "published_display": "17 min ago",
+      "views": 80,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 97
     },
     {
-      "id": "yt-fOJopyFM9-c",
-      "title": "Iowa State finishes strong without Singleton",
+      "id": "yt-r8_WE0LvyGI",
+      "title": "Jamal Polite Jr. Returning to Iowa State for his sophomore year",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=fOJopyFM9-c",
-      "published": "2026-12-11T01:52:56-06:00",
-      "published_display": "4 hours ago",
-      "views": 280,
+      "url": "https://www.youtube.com/watch?v=r8_WE0LvyGI",
+      "published": "2026-12-11T14:01:04-06:00",
+      "published_display": "7 min ago",
+      "views": 18,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 96
     },
     {
-      "id": "yt-Tvdg3phnJPY",
-      "title": "Iowa State controls Iowa in Carver",
+      "id": "yt-3rwx-SfMTIk",
+      "title": "Cyclones Find Defensive Swagger",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=Tvdg3phnJPY",
-      "published": "2026-12-11T02:39:25-06:00",
-      "published_display": "3 hours ago",
-      "views": 107,
+      "url": "https://www.youtube.com/watch?v=3rwx-SfMTIk",
+      "published": "2026-12-11T11:59:40-06:00",
+      "published_display": "2 hours ago",
+      "views": 144,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 95
     },
     {
-      "id": "yt-dYNnKCOl1Qo",
-      "title": "T.J. Otzelberger Cy-Hawk Postgame Press Conference",
+      "id": "yt-UNNPvIr6jQ8",
+      "title": "Leon Bond never quit",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=dYNnKCOl1Qo",
-      "published": "2026-12-10T21:36:26-06:00",
-      "published_display": "8 hours ago",
-      "views": 1642,
+      "url": "https://www.youtube.com/watch?v=UNNPvIr6jQ8",
+      "published": "2026-12-11T09:20:30-06:00",
+      "published_display": "4 hours ago",
+      "views": 622,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 94
+    },
+    {
+      "id": "yt-8n1nPQY3Ljs",
+      "title": "Cyclones make it four straight over Iowa, Lipsey goes nuts | Murph & Andy",
+      "channel": "Iowa Everywhere",
+      "url": "https://www.youtube.com/watch?v=8n1nPQY3Ljs",
+      "published": "2026-12-11T10:33:01-06:00",
+      "published_display": "3 hours ago",
+      "views": 673,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "iowa_everywhere",
+      "rank_score": 93
+    },
+    {
+      "id": "yt-rfTh-4TcsKs",
+      "title": "LANE KIFFIN vs. JIMMY ROGERS! | Two Guys",
+      "channel": "Iowa Everywhere",
+      "url": "https://www.youtube.com/watch?v=rfTh-4TcsKs",
+      "published": "2026-12-11T11:00:32-06:00",
+      "published_display": "3 hours ago",
+      "views": 350,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "iowa_everywhere",
+      "rank_score": 92
     },
     {
       "id": "yt-vakEF-jd5po",
@@ -166,12 +193,12 @@
       "channel": "Iowa Everywhere",
       "url": "https://www.youtube.com/watch?v=vakEF-jd5po",
       "published": "2026-12-10T21:11:14-06:00",
-      "published_display": "8 hours ago",
-      "views": 3613,
+      "published_display": "16 hours ago",
+      "views": 5625,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "iowa_everywhere",
-      "rank_score": 93
+      "rank_score": 91
     },
     {
       "id": "yt-uUW9RnNlevc",
@@ -179,38 +206,38 @@
       "channel": "Iowa Everywhere",
       "url": "https://www.youtube.com/watch?v=uUW9RnNlevc",
       "published": "2026-12-10T22:43:05-06:00",
-      "published_display": "7 hours ago",
-      "views": 523,
+      "published_display": "15 hours ago",
+      "views": 1258,
       "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "iowa_everywhere",
-      "rank_score": 92
-    },
-    {
-      "id": "yt-yxMvhoCWpgo",
-      "title": "Who is Cy-Hawk bigger for?",
-      "channel": "Iowa Everywhere",
-      "url": "https://www.youtube.com/watch?v=yxMvhoCWpgo",
-      "published": "2026-12-10T08:30:39-06:00",
-      "published_display": "21 hours ago",
-      "views": 1946,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "iowa_everywhere",
-      "rank_score": 91
-    },
-    {
-      "id": "yt-IvaqlVggDNQ",
-      "title": "Analyzing the Matchup: Iowa vs. Tennessee, Cy-Hawk Hoops preview | Two Guys",
-      "channel": "Iowa Everywhere",
-      "url": "https://www.youtube.com/watch?v=IvaqlVggDNQ",
-      "published": "2026-12-09T17:21:26-06:00",
-      "published_display": "1 day ago",
-      "views": 11905,
-      "sport": "basketball",
       "is_daily_clone": false,
       "source_priority": "iowa_everywhere",
       "rank_score": 90
+    },
+    {
+      "id": "yt-vYmJjfrfizI",
+      "title": "Iowa State Men's Basketball Highlights vs. Iowa (2026)",
+      "channel": "Cyclones.tv",
+      "url": "https://www.youtube.com/watch?v=vYmJjfrfizI",
+      "published": "2026-12-11T10:44:55-06:00",
+      "published_display": "3 hours ago",
+      "views": 286,
+      "sport": "basketball",
+      "is_daily_clone": false,
+      "source_priority": "official",
+      "rank_score": 89
+    },
+    {
+      "id": "yt-KbqBZV1fuNg",
+      "title": "ALERT: Iowa State's Offense REVAMPED In DOMINANT Win Over Iowa, Leon Bond Key To Cyclones In Big 12?",
+      "channel": "Locked On Cyclones",
+      "url": "https://www.youtube.com/watch?v=KbqBZV1fuNg",
+      "published": "2026-12-11T07:00:33-06:00",
+      "published_display": "7 hours ago",
+      "views": 115,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "other",
+      "rank_score": 88
     },
     {
       "id": "yt-6EPYYV6T9gg",
@@ -218,25 +245,12 @@
       "channel": "Locked On Cyclones",
       "url": "https://www.youtube.com/watch?v=6EPYYV6T9gg",
       "published": "2026-12-10T21:02:29-06:00",
-      "published_display": "9 hours ago",
-      "views": 128,
+      "published_display": "17 hours ago",
+      "views": 208,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "other",
-      "rank_score": 89
-    },
-    {
-      "id": "yt-FX3KSvtPif8",
-      "title": "BREAKING: ISU's Star Center LEAVING Cyclones, Jimmy Rogers Transfer Portal Success CRUCIAL To Year 2",
-      "channel": "Locked On Cyclones",
-      "url": "https://www.youtube.com/watch?v=FX3KSvtPif8",
-      "published": "2026-12-10T07:17:21-06:00",
-      "published_display": "22 hours ago",
-      "views": 1010,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "other",
-      "rank_score": 88
+      "rank_score": 87
     },
     {
       "id": "yt-Jt2nbcQFoBg",
@@ -245,20 +259,7 @@
       "url": "https://www.youtube.com/watch?v=Jt2nbcQFoBg",
       "published": "2026-11-22T17:44:00-06:00",
       "published_display": "Nov 22, 2026",
-      "views": 5512,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "official",
-      "rank_score": 87
-    },
-    {
-      "id": "yt-eQAXFUbI8_0",
-      "title": "Iowa State Football Highlights vs. Kansas State (2026)",
-      "channel": "Cyclones.tv",
-      "url": "https://www.youtube.com/watch?v=eQAXFUbI8_0",
-      "published": "2026-11-29T10:34:51-06:00",
-      "published_display": "Nov 29, 2026",
-      "views": 1482,
+      "views": 5520,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
@@ -266,6 +267,23 @@
     }
   ],
   "social": [
+    {
+      "id": "cf-dan-georgalas-named-11th-cyclone-volleyb",
+      "type": "news",
+      "author": "Cyclone Fanatic",
+      "author_name": "Cyclone Fanatic",
+      "text": "Dan Georgalas named 11th Cyclone Volleyball Head Coach",
+      "url": "https://cyclonefanatic.com/2026/12/dan-georgalas-named-11th-cyclone-volleyball-head-coach/",
+      "published": "2026-12-11T12:36:04-06:00",
+      "published_display": "Dec 11, 2026",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "CF headline",
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 100
+    },
     {
       "id": "cf-cy-hawk-postgame-report-with-jake-brend",
       "type": "news",
@@ -281,7 +299,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 100
+      "rank_score": 99
     },
     {
       "id": "cf-watch-otzelberger-lipsey-bond-react-to-f",
@@ -298,7 +316,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 99
+      "rank_score": 98
     },
     {
       "id": "cf-aiden-flora-named-most-versatile-player",
@@ -315,7 +333,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 98
+      "rank_score": 97
     },
     {
       "id": "cf-iowa-state-drops-cy-hawk-game-65-51",
@@ -332,7 +350,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 97
+      "rank_score": 96
     },
     {
       "id": "cf-peterson-against-lsu-aiden-flora-can-mak",
@@ -349,24 +367,41 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 96
+      "rank_score": 95
     },
     {
-      "id": "cf-locked-in-leon-bond-iii-could-be-isu-s-x",
+      "id": "ie-lane-kiffin-vs-jimmy-rogers-two-guys",
       "type": "news",
-      "author": "Cyclone Fanatic",
-      "author_name": "Cyclone Fanatic",
-      "text": "“Locked in” Leon Bond III could be ISU’s X-factor against Iowa and beyond",
-      "url": "https://cyclonefanatic.com/2026/12/locked-in-leon-bond-iii-could-be-isus-x-factor-in-against-iowa-and-beyond/",
-      "published": "2026-12-09T13:25:26-06:00",
-      "published_display": "Dec 9, 2026",
+      "author": "Iowa Everywhere",
+      "author_name": "Iowa Everywhere",
+      "text": "LANE KIFFIN vs. JIMMY ROGERS! | Two Guys (YouTube clip)",
+      "url": "https://www.youtube.com/watch?v=rfTh-4TcsKs",
+      "published": "2026-12-11T11:00:32-06:00",
+      "published_display": "Dec 11, 2026",
       "likes": null,
       "retweets": null,
       "replies": null,
       "views": null,
-      "topic": "CF headline",
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 95
+      "topic": "Iowa Everywhere",
+      "source_priority": "iowa_everywhere",
+      "rank_score": 94
+    },
+    {
+      "id": "ie-cyclones-make-it-four-straight-over-iowa",
+      "type": "news",
+      "author": "Iowa Everywhere",
+      "author_name": "Iowa Everywhere",
+      "text": "Cyclones make it four straight over Iowa, Lipsey goes nuts | Murph & Andy (YouTube)",
+      "url": "https://www.youtube.com/watch?v=8n1nPQY3Ljs",
+      "published": "2026-12-11T10:33:01-06:00",
+      "published_display": "Dec 11, 2026",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "Iowa Everywhere",
+      "source_priority": "iowa_everywhere",
+      "rank_score": 93
     },
     {
       "id": "ie-tamin-lipsey-brings-out-the-best-of-cy-h",
@@ -383,7 +418,7 @@
       "views": null,
       "topic": "Iowa Everywhere",
       "source_priority": "iowa_everywhere",
-      "rank_score": 94
+      "rank_score": 92
     },
     {
       "id": "ie-four-in-a-row-iowa-state-takes-care-of-i",
@@ -394,40 +429,6 @@
       "url": "https://www.youtube.com/watch?v=vakEF-jd5po",
       "published": "2026-12-10T21:11:14-06:00",
       "published_display": "Dec 10, 2026",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "topic": "Iowa Everywhere",
-      "source_priority": "iowa_everywhere",
-      "rank_score": 93
-    },
-    {
-      "id": "ie-who-is-cy-hawk-bigger-for",
-      "type": "news",
-      "author": "Iowa Everywhere",
-      "author_name": "Iowa Everywhere",
-      "text": "Who is Cy-Hawk bigger for? (YouTube clip)",
-      "url": "https://www.youtube.com/watch?v=yxMvhoCWpgo",
-      "published": "2026-12-10T08:30:39-06:00",
-      "published_display": "Dec 10, 2026",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "topic": "Iowa Everywhere",
-      "source_priority": "iowa_everywhere",
-      "rank_score": 92
-    },
-    {
-      "id": "ie-analyzing-the-matchup-iowa-vs-tennessee",
-      "type": "news",
-      "author": "Iowa Everywhere",
-      "author_name": "Iowa Everywhere",
-      "text": "Analyzing the Matchup: Iowa vs. Tennessee, Cy-Hawk Hoops preview | Two Guys (YouTube)",
-      "url": "https://www.youtube.com/watch?v=IvaqlVggDNQ",
-      "published": "2026-12-09T17:21:26-06:00",
-      "published_display": "Dec 9, 2026",
       "likes": null,
       "retweets": null,
       "replies": null,
@@ -448,7 +449,7 @@
       "likes": 5829,
       "retweets": 741,
       "replies": 53,
-      "views": 123252,
+      "views": 123253,
       "topic": "Cyclones in the NFL — Brock Purdy",
       "source_priority": "other",
       "rank_score": 90
@@ -482,7 +483,7 @@
       "likes": 1244,
       "retweets": 225,
       "replies": 9,
-      "views": 899603,
+      "views": 899606,
       "topic": "Official — SEMO highlight",
       "source_priority": "other",
       "rank_score": 88
