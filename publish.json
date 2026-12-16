@@ -1,14 +1,34 @@
 {
-  "updated_at": "2026-12-16T06:12:00-06:00",
-  "last_slot": "6am CT",
+  "updated_at": "2026-12-16T14:21:32-06:00",
+  "last_slot": "2pm CT",
   "last_published": true,
   "pages_url": "https://jefftexas1836.github.io/isu-sports-launchpad/",
-  "reason": "Daily Clone URL changed; YouTube top5 membership changed; new high-signal YT in top8: yt-1GtwHMDEpFc, yt-67rJGyM9xTk",
-  "change_summary": "Wednesday 6am CT refresh: New Daily Clone — New OL Coach, New Commish, Flora Consensus, Chaos in Courts is first; What's the Portal Plan for the Cyclones? DAILY CLONE moves to second. New on the launchpad: New OL Coach, New Commish, Flora Consensus, Chaos in Courts | DAILY CLONE; Aiden Flora wins the Doak Walker Award!!.",
-  "generated_at": "2026-12-16T06:11:59-06:00",
-  "generated_at_display": "Wed Dec 16, 2026 · 6:11 AM CT",
+  "reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt--0RYhtOcOPw, yt-B-JGX45jv1g, yt-KZxavJoXbDE, yt-KyZ3VSXxkLo, yt-u8Cz_ZztAAM; new high-signal social in top8: cf-isu-star-killyan-toure-s-return-to-the-p, cf-peterson-the-big-12-must-prove-it-can-ch, cf-watch-otzelberger-bond-and-johnson-at-we, cf-watch-rogers-flora-and-schlimgen-at-wedn",
+  "change_summary": "Wednesday 2pm CT refresh: Daily Clone pair unchanged — New OL Coach, New Commish, Flora Consensus, Chaos in Courts remains first, What's the Portal Plan for the Cyclones? DAILY CLONE remains second. New on the launchpad: Protect College Sports Act, Castellanos Eligibility, and LSU shake-up | Williams & Blum; Jimmy Rogers Dec. 16 Press Conference; Otzelberger shares update on Killyan Toure; Sullivan Schlimgen on his return, excitement for future and more; Aiden Flora on Doak Walker Award, chance of being unanimous All-American, how he can be better; Can you name Santa's reindeer w//MBB; WATCH Rogers, Flora and Schlimgen at Wednesday’s availability; PETERSON: The Big 12 must prove it can change its football perception.",
+  "generated_at": "2026-12-16T14:21:31-06:00",
+  "generated_at_display": "Wed Dec 16, 2026 · 2:21 PM CT",
   "meaningful": true,
   "daily_clones": [
+    {
+      "title": "New OL Coach, New Commish, Flora Consensus, Chaos in Courts | DAILY CLONE",
+      "url": "https://www.youtube.com/watch?v=1GtwHMDEpFc",
+      "published_display": "22 hours ago"
+    },
+    {
+      "title": "What's the Portal Plan for the Cyclones? DAILY CLONE",
+      "url": "https://www.youtube.com/watch?v=8snnlBKQVCw",
+      "published_display": "1 day ago"
+    }
+  ],
+  "last_checked_at": "2026-12-16T14:21:32-06:00",
+  "last_checked_slot": "2pm CT Wed Dec 16",
+  "last_check_meaningful": true,
+  "last_check_published": true,
+  "last_check_reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt--0RYhtOcOPw, yt-B-JGX45jv1g, yt-KZxavJoXbDE, yt-KyZ3VSXxkLo, yt-u8Cz_ZztAAM; new high-signal social in top8: cf-isu-star-killyan-toure-s-return-to-the-p, cf-peterson-the-big-12-must-prove-it-can-ch, cf-watch-otzelberger-bond-and-johnson-at-we, cf-watch-rogers-flora-and-schlimgen-at-wedn",
+  "prior_meaningful": true,
+  "prior_reason": "Daily Clone URL changed; YouTube top5 membership changed; new high-signal YT in top8: yt-1GtwHMDEpFc, yt-67rJGyM9xTk",
+  "prior_change_summary": "Wednesday 6am CT refresh: New Daily Clone — New OL Coach, New Commish, Flora Consensus, Chaos in Courts is first; What's the Portal Plan for the Cyclones? DAILY CLONE moves to second. New on the launchpad: New OL Coach, New Commish, Flora Consensus, Chaos in Courts | DAILY CLONE; Aiden Flora wins the Doak Walker Award!!.",
+  "prior_daily_clones": [
     {
       "title": "New OL Coach, New Commish, Flora Consensus, Chaos in Courts | DAILY CLONE",
       "url": "https://www.youtube.com/watch?v=1GtwHMDEpFc",
@@ -20,33 +40,13 @@
       "published_display": "1 day ago"
     }
   ],
-  "last_checked_at": "2026-12-16T06:12:00-06:00",
-  "last_checked_slot": "6am CT Wed Dec 16",
-  "last_check_meaningful": true,
-  "last_check_published": true,
-  "last_check_reason": "Daily Clone URL changed; YouTube top5 membership changed; new high-signal YT in top8: yt-1GtwHMDEpFc, yt-67rJGyM9xTk",
-  "prior_meaningful": true,
-  "prior_reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-8VHKB8bOO-4, yt-YaTAeYm6Co4; new high-signal social in top8: cf-iowa-state-hires-ryan-olson-as-new-ol-co, ie-did-tamin-lipsey-really-need-to-apologiz, ie-jaylen-raynor-is-back-what-it-means-for",
-  "prior_change_summary": "Tuesday 2pm CT refresh: Daily Clone pair unchanged — What's the Portal Plan for the Cyclones? DAILY CLONE remains first, Three Keys to the Cy-Hawk Game remains second. New on the launchpad: Iowa State hires Ryan Olson as OL coach; Did Tamin Lipsey really need to apologize?; Jaylen Raynor Is BACK! What It Means for Iowa State Football | Two Guys; Iowa State hires Ryan Olson as new OL coach; Did Tamin Lipsey really need to apologize? (YouTube clip); Jaylen Raynor Is BACK! What It Means for Iowa State Football | Two Guys (YouTube).",
-  "prior_daily_clones": [
-    {
-      "title": "What's the Portal Plan for the Cyclones? DAILY CLONE",
-      "url": "https://www.youtube.com/watch?v=8snnlBKQVCw",
-      "published_display": "23 hours ago"
-    },
-    {
-      "title": "Three Keys to the Cy-Hawk Game | DAILY CLONE",
-      "url": "https://www.youtube.com/watch?v=f-M08amHW60",
-      "published_display": "5 days ago"
-    }
-  ],
   "prior_last_published": true,
-  "prior_updated_at": "2026-12-15T14:15:51-06:00",
-  "prior_last_slot": "2pm CT",
-  "prior_generated_at": "2026-12-15T14:15:44-06:00",
-  "prior_generated_at_display": "Tue Dec 15, 2026 · 2:15 PM CT",
+  "prior_updated_at": "2026-12-16T06:12:00-06:00",
+  "prior_last_slot": "6am CT",
+  "prior_generated_at": "2026-12-16T06:11:59-06:00",
+  "prior_generated_at_display": "Wed Dec 16, 2026 · 6:11 AM CT",
   "prior_published_at": "2026-12-15T14:15:51-06:00",
-  "prior_slot": "2pm CT",
+  "prior_slot": "6am CT",
   "last_actual_publish_at": "2026-12-15T14:15:51-06:00",
   "last_actual_publish_commit": "85c04c6"
 }
