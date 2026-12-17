@@ -1,7 +1,7 @@
 {
   "title": "Iowa State Sports Launchpad",
-  "generated_at": "2026-12-16T14:21:31-06:00",
-  "generated_at_display": "Wed Dec 16, 2026 · 2:21 PM CT",
+  "generated_at": "2026-12-17T06:13:18-06:00",
+  "generated_at_display": "Thu Dec 17, 2026 · 6:13 AM CT",
   "timezone": "America/Chicago",
   "source_priority": [
     "1. Cyclone Fanatic (latest two Daily Clones always featured)",
@@ -11,31 +11,31 @@
   ],
   "daily_clone": {
     "found": true,
-    "title": "New OL Coach, New Commish, Flora Consensus, Chaos in Courts | DAILY CLONE",
-    "url": "https://www.youtube.com/watch?v=1GtwHMDEpFc",
+    "title": "Killyan Toure Cleared for Practice, Six More Returners for Cyclone FB | DAILY CLONE",
+    "url": "https://www.youtube.com/watch?v=a77Ehve7k8o",
     "channel": "Cyclone Fanatic",
-    "published": "2026-12-15T15:56:12-06:00",
-    "published_display": "22 hours ago",
-    "views": 4895
+    "published": "2026-12-16T17:58:02-06:00",
+    "published_display": "12 hours ago",
+    "views": 2874
   },
   "daily_clones": [
+    {
+      "found": true,
+      "title": "Killyan Toure Cleared for Practice, Six More Returners for Cyclone FB | DAILY CLONE",
+      "url": "https://www.youtube.com/watch?v=a77Ehve7k8o",
+      "channel": "Cyclone Fanatic",
+      "published": "2026-12-16T17:58:02-06:00",
+      "published_display": "12 hours ago",
+      "views": 2874
+    },
     {
       "found": true,
       "title": "New OL Coach, New Commish, Flora Consensus, Chaos in Courts | DAILY CLONE",
       "url": "https://www.youtube.com/watch?v=1GtwHMDEpFc",
       "channel": "Cyclone Fanatic",
       "published": "2026-12-15T15:56:12-06:00",
-      "published_display": "22 hours ago",
-      "views": 4895
-    },
-    {
-      "found": true,
-      "title": "What's the Portal Plan for the Cyclones? DAILY CLONE",
-      "url": "https://www.youtube.com/watch?v=8snnlBKQVCw",
-      "channel": "Cyclone Fanatic",
-      "published": "2026-12-14T15:06:17-06:00",
       "published_display": "1 day ago",
-      "views": 5980
+      "views": 4895
     }
   ],
   "sources_note": {
@@ -59,7 +59,9 @@
       "YouTube @CyclonesTV handle maps to unrelated channel; used Cyclones.tv RSS UCOzN9D4MUO5jYbCSEE2iYEA",
       "YouTube @CycloneFanatic handle maps to empty channel; used UC7_Jgn6pDG-tS0dRgXqdBEA",
       "cyclones.com/rss.aspx empty; /news listing 404 — used football pages + known article URLs",
-      "iowaeverywhere.com/feed/ returns HTML not RSS; used episode pages + YouTube"
+      "iowaeverywhere.com/feed/ returns HTML not RSS; used episode pages + YouTube",
+      "Filled Daily Clone from search: New OL Coach, New Commish, Flora Consensus, Chaos in Courts | DAILY CLONE",
+      "Merged/filled 1 Daily Clone(s) to keep two featured"
     ]
   },
   "counts": {
@@ -68,43 +70,69 @@
   },
   "youtube": [
     {
-      "id": "yt-1GtwHMDEpFc",
-      "title": "New OL Coach, New Commish, Flora Consensus, Chaos in Courts | DAILY CLONE",
+      "id": "yt-a77Ehve7k8o",
+      "title": "Killyan Toure Cleared for Practice, Six More Returners for Cyclone FB | DAILY CLONE",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=1GtwHMDEpFc",
-      "published": "2026-12-15T15:56:12-06:00",
-      "published_display": "22 hours ago",
-      "views": 4895,
+      "url": "https://www.youtube.com/watch?v=a77Ehve7k8o",
+      "published": "2026-12-16T17:58:02-06:00",
+      "published_display": "12 hours ago",
+      "views": 2874,
       "sport": "football",
       "is_daily_clone": true,
       "source_priority": "cyclone_fanatic",
       "rank_score": 100
     },
     {
-      "id": "yt-8snnlBKQVCw",
-      "title": "What's the Portal Plan for the Cyclones? DAILY CLONE",
+      "id": "yt-1GtwHMDEpFc",
+      "title": "New OL Coach, New Commish, Flora Consensus, Chaos in Courts | DAILY CLONE",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=8snnlBKQVCw",
-      "published": "2026-12-14T15:06:17-06:00",
+      "url": "https://www.youtube.com/watch?v=1GtwHMDEpFc",
+      "published": "2026-12-15T15:56:12-06:00",
       "published_display": "1 day ago",
-      "views": 5980,
+      "views": 4895,
       "sport": "football",
       "is_daily_clone": true,
       "source_priority": "cyclone_fanatic",
       "rank_score": 99
     },
     {
-      "id": "yt-KyZ3VSXxkLo",
-      "title": "Protect College Sports Act, Castellanos Eligibility, and LSU shake-up | Williams & Blum",
+      "id": "yt-uydIrlYuQiA",
+      "title": "Iowa State Basketball Is Clicking! Plus, Aiden Flora's Incredible Rise | The Beat Reporters",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=KyZ3VSXxkLo",
-      "published": "2026-12-16T10:11:55-06:00",
-      "published_display": "4 hours ago",
-      "views": 1894,
-      "sport": "football",
+      "url": "https://www.youtube.com/watch?v=uydIrlYuQiA",
+      "published": "2026-12-17T04:00:14-06:00",
+      "published_display": "2 hours ago",
+      "views": 72,
+      "sport": "basketball",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 98
+    },
+    {
+      "id": "yt-Ag9yMUIO5HU",
+      "title": "Iowa State, LSU, Transfers and more | The Night Cap",
+      "channel": "Cyclone Fanatic",
+      "url": "https://www.youtube.com/watch?v=Ag9yMUIO5HU",
+      "published": "2026-12-16T19:44:24-06:00",
+      "published_display": "10 hours ago",
+      "views": 926,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 97
+    },
+    {
+      "id": "yt-ZceRpcpj3-8",
+      "title": "Three starting offensive lineman returing to Iowa State in 2027",
+      "channel": "Cyclone Fanatic",
+      "url": "https://www.youtube.com/watch?v=ZceRpcpj3-8",
+      "published": "2026-12-16T16:10:26-06:00",
+      "published_display": "14 hours ago",
+      "views": 2589,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 96
     },
     {
       "id": "yt-B-JGX45jv1g",
@@ -112,64 +140,25 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=B-JGX45jv1g",
       "published": "2026-12-16T13:42:22-06:00",
-      "published_display": "39 min ago",
-      "views": 256,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 97
-    },
-    {
-      "id": "yt-u8Cz_ZztAAM",
-      "title": "Otzelberger shares update on Killyan Toure",
-      "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=u8Cz_ZztAAM",
-      "published": "2026-12-16T11:46:27-06:00",
-      "published_display": "2 hours ago",
-      "views": 634,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 96
-    },
-    {
-      "id": "yt--0RYhtOcOPw",
-      "title": "Sullivan Schlimgen on his return, excitement for future and more",
-      "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=-0RYhtOcOPw",
-      "published": "2026-12-16T13:35:05-06:00",
-      "published_display": "46 min ago",
-      "views": 28,
+      "published_display": "16 hours ago",
+      "views": 3205,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 95
     },
     {
-      "id": "yt-KZxavJoXbDE",
-      "title": "Aiden Flora on Doak Walker Award, chance of being unanimous All-American, how he can be better",
+      "id": "yt-wkZpOu0EuBY",
+      "title": "Beau Goodwin re-signs for 2027",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=KZxavJoXbDE",
-      "published": "2026-12-16T13:28:50-06:00",
-      "published_display": "52 min ago",
-      "views": 35,
+      "url": "https://www.youtube.com/watch?v=wkZpOu0EuBY",
+      "published": "2026-12-16T16:20:30-06:00",
+      "published_display": "13 hours ago",
+      "views": 1371,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 94
-    },
-    {
-      "id": "yt-YaTAeYm6Co4",
-      "title": "Did Tamin Lipsey really need to apologize?",
-      "channel": "Iowa Everywhere",
-      "url": "https://www.youtube.com/watch?v=YaTAeYm6Co4",
-      "published": "2026-12-15T09:10:57-06:00",
-      "published_display": "1 day ago",
-      "views": 1391,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "iowa_everywhere",
-      "rank_score": 93
     },
     {
       "id": "yt-ypgxkJqd9r8",
@@ -178,7 +167,20 @@
       "url": "https://www.youtube.com/watch?v=ypgxkJqd9r8",
       "published": "2026-12-15T07:00:04-06:00",
       "published_display": "1 day ago",
-      "views": 2642,
+      "views": 3003,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "iowa_everywhere",
+      "rank_score": 93
+    },
+    {
+      "id": "yt-YaTAeYm6Co4",
+      "title": "Did Tamin Lipsey really need to apologize?",
+      "channel": "Iowa Everywhere",
+      "url": "https://www.youtube.com/watch?v=YaTAeYm6Co4",
+      "published": "2026-12-15T09:10:57-06:00",
+      "published_display": "1 day ago",
+      "views": 1480,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "iowa_everywhere",
@@ -190,8 +192,8 @@
       "channel": "Iowa Everywhere",
       "url": "https://www.youtube.com/watch?v=p6z6y-mFYrU",
       "published": "2026-12-14T20:10:23-06:00",
-      "published_display": "1 day ago",
-      "views": 1655,
+      "published_display": "2 days ago",
+      "views": 1770,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "iowa_everywhere",
@@ -203,12 +205,25 @@
       "channel": "Iowa Everywhere",
       "url": "https://www.youtube.com/watch?v=Pn_Smq603tA",
       "published": "2026-12-14T17:30:35-06:00",
-      "published_display": "1 day ago",
-      "views": 2710,
+      "published_display": "2 days ago",
+      "views": 2888,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "iowa_everywhere",
       "rank_score": 90
+    },
+    {
+      "id": "yt-BHx9nvWp7bc",
+      "title": "IOWA STATE NDI Recap",
+      "channel": "Cyclones.tv",
+      "url": "https://www.youtube.com/watch?v=BHx9nvWp7bc",
+      "published": "2026-12-16T14:50:07-06:00",
+      "published_display": "15 hours ago",
+      "views": 277,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "official",
+      "rank_score": 89
     },
     {
       "id": "yt-p5sHdK_HIV0",
@@ -216,24 +231,11 @@
       "channel": "Iowa State Athletics",
       "url": "https://www.youtube.com/watch?v=p5sHdK_HIV0",
       "published": "2026-12-16T08:53:32-06:00",
-      "published_display": "5 hours ago",
-      "views": 12,
+      "published_display": "21 hours ago",
+      "views": 55,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
-      "rank_score": 89
-    },
-    {
-      "id": "yt-orT9awI_1Vw",
-      "title": "BREAKING: Iowa State and Tamin Lipsey Face UNCERTAINTY After Latest NCAA Court Ruling",
-      "channel": "Locked On Cyclones",
-      "url": "https://www.youtube.com/watch?v=orT9awI_1Vw",
-      "published": "2026-12-16T07:00:18-06:00",
-      "published_display": "7 hours ago",
-      "views": 334,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "other",
       "rank_score": 88
     },
     {
@@ -241,29 +243,46 @@
       "title": "BIG 12 SQUAD - The Big 12 has TAKEN OVER College Football | How this impacts Iowa State",
       "channel": "Locked On Cyclones",
       "url": "https://www.youtube.com/watch?v=1T2GJ1-xRW8",
-      "published": "2026-12-16T09:41:08-06:00",
-      "published_display": "4 hours ago",
-      "views": 0,
+      "published": "2026-12-16T16:00:07-06:00",
+      "published_display": "14 hours ago",
+      "views": 109,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "other",
       "rank_score": 87
     },
     {
-      "id": "yt-yOELi-ybMpw",
-      "title": "Iowa State Wrestling Highlights vs. Missouri (2026)",
-      "channel": "Cyclones.tv",
-      "url": "https://www.youtube.com/watch?v=yOELi-ybMpw",
-      "published": "2026-12-14T11:40:49-06:00",
-      "published_display": "2 days ago",
-      "views": 168,
+      "id": "yt-orT9awI_1Vw",
+      "title": "BREAKING: Iowa State and Tamin Lipsey Face UNCERTAINTY After Latest NCAA Court Ruling",
+      "channel": "Locked On Cyclones",
+      "url": "https://www.youtube.com/watch?v=orT9awI_1Vw",
+      "published": "2026-12-16T07:00:18-06:00",
+      "published_display": "23 hours ago",
+      "views": 675,
       "sport": "football",
       "is_daily_clone": false,
-      "source_priority": "official",
+      "source_priority": "other",
       "rank_score": 86
     }
   ],
   "social": [
+    {
+      "id": "cf-isu-star-aiden-flora-s-liberty-bowl-prep",
+      "type": "news",
+      "author": "Cyclone Fanatic",
+      "author_name": "Cyclone Fanatic",
+      "text": "ISU star Aiden Flora’s Liberty Bowl prep centers on being his own “hardest critic”",
+      "url": "https://cyclonefanatic.com/2026/12/isu-star-aiden-floras-liberty-bowl-prep-centers-on-being-his-own-hardest-critic/",
+      "published": "2026-12-16T14:47:51-06:00",
+      "published_display": "Dec 16, 2026",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "CF headline",
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 100
+    },
     {
       "id": "cf-watch-rogers-flora-and-schlimgen-at-wedn",
       "type": "news",
@@ -279,7 +298,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 100
+      "rank_score": 99
     },
     {
       "id": "cf-2027-roster-tracker",
@@ -296,7 +315,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 99
+      "rank_score": 98
     },
     {
       "id": "cf-peterson-the-big-12-must-prove-it-can-ch",
@@ -313,7 +332,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 98
+      "rank_score": 97
     },
     {
       "id": "cf-isu-star-killyan-toure-s-return-to-the-p",
@@ -330,7 +349,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 97
+      "rank_score": 96
     },
     {
       "id": "cf-watch-otzelberger-bond-and-johnson-at-we",
@@ -341,23 +360,6 @@
       "url": "https://cyclonefanatic.com/2026/12/watch-otzelberger-bond-and-johnson-at-wednesdays-availability/",
       "published": "2026-12-16T11:31:15-06:00",
       "published_display": "Dec 16, 2026",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "topic": "CF headline",
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 96
-    },
-    {
-      "id": "cf-iowa-state-hires-ryan-olson-as-new-ol-co",
-      "type": "news",
-      "author": "Cyclone Fanatic",
-      "author_name": "Cyclone Fanatic",
-      "text": "Iowa State hires Ryan Olson as new OL coach",
-      "url": "https://cyclonefanatic.com/2026/12/iowa-state-hires-ryan-olson-as-new-ol-coach/",
-      "published": "2026-12-15T10:20:19-06:00",
-      "published_display": "Dec 15, 2026",
       "likes": null,
       "retweets": null,
       "replies": null,
@@ -446,7 +448,7 @@
       "likes": 5826,
       "retweets": 739,
       "replies": 53,
-      "views": 123277,
+      "views": 123282,
       "topic": "Cyclones in the NFL — Brock Purdy",
       "source_priority": "other",
       "rank_score": 90
@@ -480,7 +482,7 @@
       "likes": 1244,
       "retweets": 225,
       "replies": 9,
-      "views": 899668,
+      "views": 899675,
       "topic": "Official — SEMO highlight",
       "source_priority": "other",
       "rank_score": 88
