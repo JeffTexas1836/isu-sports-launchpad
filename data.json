@@ -1,7 +1,7 @@
 {
   "title": "Iowa State Sports Launchpad",
-  "generated_at": "2026-12-18T06:15:40-06:00",
-  "generated_at_display": "Fri Dec 18, 2026 · 6:15 AM CT",
+  "generated_at": "2026-12-18T14:11:59-06:00",
+  "generated_at_display": "Fri Dec 18, 2026 · 2:11 PM CT",
   "timezone": "America/Chicago",
   "source_priority": [
     "1. Cyclone Fanatic (latest two Daily Clones always featured)",
@@ -15,8 +15,8 @@
     "url": "https://www.youtube.com/watch?v=fAc7ah9K3Tw",
     "channel": "Cyclone Fanatic",
     "published": "2026-12-17T17:16:38-06:00",
-    "published_display": "12 hours ago",
-    "views": 1883
+    "published_display": "20 hours ago",
+    "views": 2382
   },
   "daily_clones": [
     {
@@ -25,8 +25,8 @@
       "url": "https://www.youtube.com/watch?v=fAc7ah9K3Tw",
       "channel": "Cyclone Fanatic",
       "published": "2026-12-17T17:16:38-06:00",
-      "published_display": "12 hours ago",
-      "views": 1883
+      "published_display": "20 hours ago",
+      "views": 2382
     },
     {
       "found": true,
@@ -35,7 +35,7 @@
       "channel": "Cyclone Fanatic",
       "published": "2026-12-16T17:58:02-06:00",
       "published_display": "1 day ago",
-      "views": 4502
+      "views": 4763
     }
   ],
   "sources_note": {
@@ -74,8 +74,8 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=fAc7ah9K3Tw",
       "published": "2026-12-17T17:16:38-06:00",
-      "published_display": "12 hours ago",
-      "views": 1883,
+      "published_display": "20 hours ago",
+      "views": 2382,
       "sport": "football",
       "is_daily_clone": true,
       "source_priority": "cyclone_fanatic",
@@ -88,11 +88,37 @@
       "url": "https://www.youtube.com/watch?v=a77Ehve7k8o",
       "published": "2026-12-16T17:58:02-06:00",
       "published_display": "1 day ago",
-      "views": 4502,
+      "views": 4763,
       "sport": "football",
       "is_daily_clone": true,
       "source_priority": "cyclone_fanatic",
       "rank_score": 99
+    },
+    {
+      "id": "yt-YUEVEoY866M",
+      "title": "Offensively Offensive: Breaking Down The Men's and Women's Season So Far",
+      "channel": "Cyclone Fanatic",
+      "url": "https://www.youtube.com/watch?v=YUEVEoY866M",
+      "published": "2026-12-18T12:23:47-06:00",
+      "published_display": "1 hour ago",
+      "views": 501,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 98
+    },
+    {
+      "id": "yt-jIyzXaeZtK0",
+      "title": "Caden Maas will return for the 2027 season",
+      "channel": "Cyclone Fanatic",
+      "url": "https://www.youtube.com/watch?v=jIyzXaeZtK0",
+      "published": "2026-12-18T12:43:41-06:00",
+      "published_display": "1 hour ago",
+      "views": 246,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 97
     },
     {
       "id": "yt-IGv-VQMSRWQ",
@@ -100,12 +126,12 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=IGv-VQMSRWQ",
       "published": "2026-12-17T17:37:09-06:00",
-      "published_display": "12 hours ago",
-      "views": 1829,
+      "published_display": "20 hours ago",
+      "views": 2334,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
-      "rank_score": 98
+      "rank_score": 96
     },
     {
       "id": "yt-Ccn2NOEGlLQ",
@@ -113,12 +139,12 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=Ccn2NOEGlLQ",
       "published": "2026-12-17T17:38:16-06:00",
-      "published_display": "12 hours ago",
-      "views": 1452,
+      "published_display": "20 hours ago",
+      "views": 1641,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
-      "rank_score": 97
+      "rank_score": 95
     },
     {
       "id": "yt-eTsACWr_qUY",
@@ -126,38 +152,25 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=eTsACWr_qUY",
       "published": "2026-12-17T17:38:49-06:00",
-      "published_display": "12 hours ago",
-      "views": 1316,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 96
-    },
-    {
-      "id": "yt-YUEVEoY866M",
-      "title": "Offensively Offensive: Breaking Down The Men's and Women's Season So Far",
-      "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=YUEVEoY866M",
-      "published": "2026-12-17T18:58:27-06:00",
-      "published_display": "11 hours ago",
-      "views": 337,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 95
-    },
-    {
-      "id": "yt-Ml7UWU67XNQ",
-      "title": "Aiden Flora is in a category with Breece Hall",
-      "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=Ml7UWU67XNQ",
-      "published": "2026-12-17T10:36:12-06:00",
-      "published_display": "19 hours ago",
-      "views": 1975,
+      "published_display": "20 hours ago",
+      "views": 1554,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 94
+    },
+    {
+      "id": "yt-w0WatfebMAw",
+      "title": "BREAKING: Iowa State Retaining MAJOR Core Players, Poised To Make 2027 Run In Big 12",
+      "channel": "Locked On Cyclones",
+      "url": "https://www.youtube.com/watch?v=w0WatfebMAw",
+      "published": "2026-12-18T07:42:33-06:00",
+      "published_display": "6 hours ago",
+      "views": 319,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "other",
+      "rank_score": 93
     },
     {
       "id": "yt-BHx9nvWp7bc",
@@ -166,23 +179,10 @@
       "url": "https://www.youtube.com/watch?v=BHx9nvWp7bc",
       "published": "2026-12-16T14:50:07-06:00",
       "published_display": "1 day ago",
-      "views": 423,
+      "views": 433,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
-      "rank_score": 93
-    },
-    {
-      "id": "yt-ay4aan91Ywc",
-      "title": "DOMINANT: Iowa State Hires New OL Coach, Will Run ALL OVER Big 12 With Aiden Flora Returning",
-      "channel": "Locked On Cyclones",
-      "url": "https://www.youtube.com/watch?v=ay4aan91Ywc",
-      "published": "2026-12-17T07:00:32-06:00",
-      "published_display": "23 hours ago",
-      "views": 579,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "other",
       "rank_score": 92
     },
     {
@@ -191,8 +191,8 @@
       "channel": "Cyclones.tv",
       "url": "https://www.youtube.com/watch?v=vYmJjfrfizI",
       "published": "2026-12-11T10:44:55-06:00",
-      "published_display": "6 days ago",
-      "views": 2677,
+      "published_display": "Dec 11, 2026",
+      "views": 2685,
       "sport": "basketball",
       "is_daily_clone": false,
       "source_priority": "official",
@@ -205,7 +205,7 @@
       "url": "https://www.youtube.com/watch?v=eQAXFUbI8_0",
       "published": "2026-11-29T10:34:51-06:00",
       "published_display": "Nov 29, 2026",
-      "views": 1502,
+      "views": 1503,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
@@ -218,7 +218,7 @@
       "url": "https://www.youtube.com/watch?v=4w9akaWmoVs",
       "published": "2026-12-06T09:42:13-06:00",
       "published_display": "Dec 6, 2026",
-      "views": 924,
+      "views": 925,
       "sport": "basketball",
       "is_daily_clone": false,
       "source_priority": "official",
@@ -266,6 +266,23 @@
   ],
   "social": [
     {
+      "id": "cf-big-12-buzz-golden-opportunity-for-the-b",
+      "type": "news",
+      "author": "Cyclone Fanatic",
+      "author_name": "Cyclone Fanatic",
+      "text": "Big 12 Buzz: Golden Opportunity for the Big 12",
+      "url": "https://cyclonefanatic.com/2026/12/big-12-buzz-golden-opportunity-for-the-big-12/",
+      "published": "2026-12-18T11:24:35-06:00",
+      "published_display": "Dec 18, 2026",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "CF headline",
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 100
+    },
+    {
       "id": "cf-2027-roster-tracker",
       "type": "news",
       "author": "Cyclone Fanatic",
@@ -280,7 +297,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 100
+      "rank_score": 99
     },
     {
       "id": "cf-aiden-flora-named-the-second-unanimous-a",
@@ -297,7 +314,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 99
+      "rank_score": 98
     },
     {
       "id": "cf-isu-star-aiden-flora-s-liberty-bowl-prep",
@@ -314,7 +331,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 98
+      "rank_score": 97
     },
     {
       "id": "cf-watch-rogers-flora-and-schlimgen-at-wedn",
@@ -331,7 +348,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 97
+      "rank_score": 96
     },
     {
       "id": "cf-peterson-the-big-12-must-prove-it-can-ch",
@@ -341,23 +358,6 @@
       "text": "PETERSON: The Big 12 must prove it can change its football perception",
       "url": "https://cyclonefanatic.com/2026/12/peterson-the-big-12-must-prove-it-can-change-its-football-perception/",
       "published": "2026-12-16T13:05:33-06:00",
-      "published_display": "Dec 16, 2026",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "topic": "CF headline",
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 96
-    },
-    {
-      "id": "cf-isu-star-killyan-toure-s-return-to-the-p",
-      "type": "news",
-      "author": "Cyclone Fanatic",
-      "author_name": "Cyclone Fanatic",
-      "text": "ISU star Killyan Toure’s return to the practice court “elevates everybody”",
-      "url": "https://cyclonefanatic.com/2026/12/isu-star-killyan-toures-return-to-the-practice-court-elevates-everybody/",
-      "published": "2026-12-16T11:34:50-06:00",
       "published_display": "Dec 16, 2026",
       "likes": null,
       "retweets": null,
@@ -376,10 +376,10 @@
       "url": "https://x.com/realapp/status/2098256013858165182",
       "published": "2026-09-10T22:43:12-05:00",
       "published_display": "Sep 10, 2026",
-      "likes": 5826,
+      "likes": 5824,
       "retweets": 739,
       "replies": 53,
-      "views": 123285,
+      "views": 123286,
       "topic": "Cyclones in the NFL — Brock Purdy",
       "source_priority": "other",
       "rank_score": 94
@@ -393,7 +393,7 @@
       "url": "https://x.com/YahooSports/status/2099592706225832265",
       "published": "2026-09-14T15:14:44-05:00",
       "published_display": "Sep 14, 2026",
-      "likes": 2754,
+      "likes": 2755,
       "retweets": 159,
       "replies": 20,
       "views": 63903,
@@ -413,7 +413,7 @@
       "likes": 1244,
       "retweets": 225,
       "replies": 9,
-      "views": 899687,
+      "views": 899696,
       "topic": "Official — SEMO highlight",
       "source_priority": "other",
       "rank_score": 92
@@ -498,7 +498,7 @@
       "likes": 3125,
       "retweets": 389,
       "replies": 32,
-      "views": 121318,
+      "views": 121354,
       "topic": "X / social",
       "source_priority": "other",
       "rank_score": 87
@@ -515,7 +515,7 @@
       "likes": 2764,
       "retweets": 409,
       "replies": 31,
-      "views": 153112,
+      "views": 153118,
       "topic": "X / social",
       "source_priority": "other",
       "rank_score": 86
