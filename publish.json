@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:14:39-06:00",
+  "updated_at": "2026-12-19T14:14:42-06:00",
   "last_slot": "2pm CT",
   "last_published": true,
   "pages_url": "https://jefftexas1836.github.io/isu-sports-launchpad/",
@@ -47,6 +47,6 @@
   "prior_generated_at_display": "Sat Dec 19, 2026 · 6:19 AM CT",
   "prior_published_at": "2026-12-19T06:20:03-06:00",
   "prior_slot": "6am CT",
-  "last_actual_publish_at": "2026-12-19T06:20:03-06:00",
-  "last_actual_publish_commit": "46a68ef"
+  "last_actual_publish_at": "2026-12-19T14:14:42-06:00",
+  "last_actual_publish_commit": "e0061b1"
 }
