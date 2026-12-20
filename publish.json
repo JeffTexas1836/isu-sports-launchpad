@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-19T14:14:42-06:00",
-  "last_slot": "2pm CT",
+  "updated_at": "2026-12-20T06:12:39-06:00",
+  "last_slot": "6am CT",
   "last_published": true,
   "pages_url": "https://jefftexas1836.github.io/isu-sports-launchpad/",
-  "reason": "YouTube top5 membership changed; new high-signal YT in top8: yt-vYmJjfrfizI",
-  "change_summary": "Saturday 2pm CT refresh: Daily Clone pair unchanged — Aiden Flora is Iowa State's Second Unanimous All-American remains first, Killyan Toure Cleared for Practice, Six More Returners for Cyclone FB remains second.",
-  "generated_at": "2026-12-19T14:14:37-06:00",
-  "generated_at_display": "Sat Dec 19, 2026 · 2:14 PM CT",
+  "reason": "Social top5 membership changed; new high-signal social in top8: cf-radio-recap-isu-women-fall-66-59-in-over",
+  "change_summary": "Sunday 6am CT refresh: Daily Clone pair unchanged — Aiden Flora is Iowa State's Second Unanimous All-American remains first, Killyan Toure Cleared for Practice, Six More Returners for Cyclone FB remains second. New on the launchpad: Iowa State Football Highlights vs. UCF (2026); RADIO RECAP: ISU women fall 66-59 in overtime in Big 12 opener at K-State.",
+  "generated_at": "2026-12-20T06:12:37-06:00",
+  "generated_at_display": "Sun Dec 20, 2026 · 6:12 AM CT",
   "meaningful": true,
   "daily_clones": [
     {
       "title": "Aiden Flora is Iowa State's Second Unanimous All-American | DAILY CLONE",
       "url": "https://www.youtube.com/watch?v=fAc7ah9K3Tw",
-      "published_display": "1 day ago"
+      "published_display": "2 days ago"
     },
     {
       "title": "Killyan Toure Cleared for Practice, Six More Returners for Cyclone FB | DAILY CLONE",
       "url": "https://www.youtube.com/watch?v=a77Ehve7k8o",
-      "published_display": "2 days ago"
+      "published_display": "3 days ago"
     }
   ],
-  "last_checked_at": "2026-12-19T14:14:39-06:00",
-  "last_checked_slot": "2pm CT Sat Dec 19",
+  "last_checked_at": "2026-12-20T06:12:39-06:00",
+  "last_checked_slot": "6am CT Sun Dec 20",
   "last_check_meaningful": true,
   "last_check_published": true,
-  "last_check_reason": "YouTube top5 membership changed; new high-signal YT in top8: yt-vYmJjfrfizI",
+  "last_check_reason": "Social top5 membership changed; new high-signal social in top8: cf-radio-recap-isu-women-fall-66-59-in-over",
   "prior_meaningful": true,
-  "prior_reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-E4gezNvMaBo, yt-MBs_pH7-klI, yt-REajG8qTDjM, yt-Vai3F8ewEG0, yt-vKqe2MWnOmU; new high-signal social in top8: cf-arianna-jackson-returns-to-isu-s-lineup, cf-isu-s-23-1-second-half-run-finally-break, cf-missouri-state-recap-with-jake-brend",
-  "prior_change_summary": "Saturday 6am CT refresh: Daily Clone pair unchanged — Aiden Flora is Iowa State's Second Unanimous All-American remains first, Killyan Toure Cleared for Practice, Six More Returners for Cyclone FB remains second. New on the launchpad: ISU goes on 23-1 run; Iowa State pulls away from Missouri State; T.J. Otzelberger, Ryan Prather and Blake Buchanan following win over Missouri State; Missouri State Recap with Jake Brend; HIGHLIGHTS: Iowa State 69, Missouri State 55; Missouri State Recap with Jake Brend; ISU’s 23-1 second-half run finally breaks Missouri State in 69-55 win in Kansas City; Arianna Jackson returns to ISU’s lineup for Big 12 season opener at K-State.",
+  "prior_reason": "YouTube top5 membership changed; new high-signal YT in top8: yt-vYmJjfrfizI",
+  "prior_change_summary": "Saturday 2pm CT refresh: Daily Clone pair unchanged — Aiden Flora is Iowa State's Second Unanimous All-American remains first, Killyan Toure Cleared for Practice, Six More Returners for Cyclone FB remains second.",
   "prior_daily_clones": [
     {
       "title": "Aiden Flora is Iowa State's Second Unanimous All-American | DAILY CLONE",
@@ -41,12 +41,12 @@
     }
   ],
   "prior_last_published": true,
-  "prior_updated_at": "2026-12-19T06:20:03-06:00",
-  "prior_last_slot": "6am CT",
-  "prior_generated_at": "2026-12-19T06:19:58-06:00",
-  "prior_generated_at_display": "Sat Dec 19, 2026 · 6:19 AM CT",
-  "prior_published_at": "2026-12-19T06:20:03-06:00",
-  "prior_slot": "6am CT",
+  "prior_updated_at": "2026-12-19T14:14:42-06:00",
+  "prior_last_slot": "2pm CT",
+  "prior_generated_at": "2026-12-19T14:14:37-06:00",
+  "prior_generated_at_display": "Sat Dec 19, 2026 · 2:14 PM CT",
+  "prior_published_at": "2026-12-19T14:14:42-06:00",
+  "prior_slot": "2pm CT",
   "last_actual_publish_at": "2026-12-19T14:14:42-06:00",
   "last_actual_publish_commit": "e0061b1"
 }

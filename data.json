@@ -1,7 +1,7 @@
 {
   "title": "Iowa State Sports Launchpad",
-  "generated_at": "2026-12-19T14:14:37-06:00",
-  "generated_at_display": "Sat Dec 19, 2026 · 2:14 PM CT",
+  "generated_at": "2026-12-20T06:12:37-06:00",
+  "generated_at_display": "Sun Dec 20, 2026 · 6:12 AM CT",
   "timezone": "America/Chicago",
   "source_priority": [
     "1. Cyclone Fanatic (latest two Daily Clones always featured)",
@@ -15,8 +15,8 @@
     "url": "https://www.youtube.com/watch?v=fAc7ah9K3Tw",
     "channel": "Cyclone Fanatic",
     "published": "2026-12-17T17:16:38-06:00",
-    "published_display": "1 day ago",
-    "views": 2788
+    "published_display": "2 days ago",
+    "views": 2908
   },
   "daily_clones": [
     {
@@ -25,8 +25,8 @@
       "url": "https://www.youtube.com/watch?v=fAc7ah9K3Tw",
       "channel": "Cyclone Fanatic",
       "published": "2026-12-17T17:16:38-06:00",
-      "published_display": "1 day ago",
-      "views": 2788
+      "published_display": "2 days ago",
+      "views": 2908
     },
     {
       "found": true,
@@ -34,7 +34,7 @@
       "url": "https://www.youtube.com/watch?v=a77Ehve7k8o",
       "channel": "Cyclone Fanatic",
       "published": "2026-12-16T17:58:02-06:00",
-      "published_display": "2 days ago",
+      "published_display": "3 days ago",
       "views": 4763
     }
   ],
@@ -76,8 +76,8 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=fAc7ah9K3Tw",
       "published": "2026-12-17T17:16:38-06:00",
-      "published_display": "1 day ago",
-      "views": 2788,
+      "published_display": "2 days ago",
+      "views": 2908,
       "sport": "football",
       "is_daily_clone": true,
       "source_priority": "cyclone_fanatic",
@@ -89,7 +89,7 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=a77Ehve7k8o",
       "published": "2026-12-16T17:58:02-06:00",
-      "published_display": "2 days ago",
+      "published_display": "3 days ago",
       "views": 4763,
       "sport": "football",
       "is_daily_clone": true,
@@ -102,25 +102,12 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=vKqe2MWnOmU",
       "published": "2026-12-19T02:13:17-06:00",
-      "published_display": "12 hours ago",
-      "views": 1725,
+      "published_display": "1 day ago",
+      "views": 2428,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 98
-    },
-    {
-      "id": "yt-Vai3F8ewEG0",
-      "title": "Iowa State pulls away from Missouri State",
-      "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=Vai3F8ewEG0",
-      "published": "2026-12-18T23:06:12-06:00",
-      "published_display": "15 hours ago",
-      "views": 1750,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 97
     },
     {
       "id": "yt-MBs_pH7-klI",
@@ -128,8 +115,21 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=MBs_pH7-klI",
       "published": "2026-12-19T00:05:20-06:00",
-      "published_display": "14 hours ago",
-      "views": 1132,
+      "published_display": "1 day ago",
+      "views": 1607,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 97
+    },
+    {
+      "id": "yt-Vai3F8ewEG0",
+      "title": "Iowa State pulls away from Missouri State",
+      "channel": "Cyclone Fanatic",
+      "url": "https://www.youtube.com/watch?v=Vai3F8ewEG0",
+      "published": "2026-12-18T23:06:12-06:00",
+      "published_display": "1 day ago",
+      "views": 2037,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
@@ -141,8 +141,8 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=REajG8qTDjM",
       "published": "2026-12-18T23:28:19-06:00",
-      "published_display": "14 hours ago",
-      "views": 1321,
+      "published_display": "1 day ago",
+      "views": 1782,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
@@ -154,8 +154,8 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=E4gezNvMaBo",
       "published": "2026-12-18T23:22:31-06:00",
-      "published_display": "14 hours ago",
-      "views": 355,
+      "published_display": "1 day ago",
+      "views": 623,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
@@ -168,7 +168,7 @@
       "url": "https://www.youtube.com/watch?v=vYmJjfrfizI",
       "published": "2026-12-11T10:44:55-06:00",
       "published_display": "Dec 11, 2026",
-      "views": 2759,
+      "views": 2768,
       "sport": "basketball",
       "is_daily_clone": false,
       "source_priority": "official",
@@ -181,7 +181,7 @@
       "url": "https://www.youtube.com/watch?v=eQAXFUbI8_0",
       "published": "2026-11-29T10:34:51-06:00",
       "published_display": "Nov 29, 2026",
-      "views": 1505,
+      "views": 1507,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
@@ -201,30 +201,17 @@
       "rank_score": 91
     },
     {
-      "id": "yt-w0WatfebMAw",
-      "title": "BREAKING: Iowa State Retaining MAJOR Core Players, Poised To Make 2027 Run In Big 12",
-      "channel": "Locked On Cyclones",
-      "url": "https://www.youtube.com/watch?v=w0WatfebMAw",
-      "published": "2026-12-18T07:42:33-06:00",
-      "published_display": "1 day ago",
-      "views": 624,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "other",
-      "rank_score": 90
-    },
-    {
       "id": "yt-BHx9nvWp7bc",
       "title": "IOWA STATE NDI Recap",
       "channel": "Cyclones.tv",
       "url": "https://www.youtube.com/watch?v=BHx9nvWp7bc",
       "published": "2026-12-16T14:50:07-06:00",
-      "published_display": "2 days ago",
-      "views": 457,
+      "published_display": "3 days ago",
+      "views": 495,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
-      "rank_score": 89
+      "rank_score": 90
     },
     {
       "id": "yt-nKf_2l-u3LU",
@@ -237,7 +224,7 @@
       "sport": "basketball",
       "is_daily_clone": false,
       "source_priority": "official",
-      "rank_score": 88
+      "rank_score": 89
     },
     {
       "id": "yt-u83LfSINZfo",
@@ -250,7 +237,7 @@
       "sport": "basketball",
       "is_daily_clone": false,
       "source_priority": "official",
-      "rank_score": 87
+      "rank_score": 88
     },
     {
       "id": "yt-I2b88Vnj-Wk",
@@ -259,14 +246,44 @@
       "url": "https://www.youtube.com/watch?v=I2b88Vnj-Wk",
       "published": "2026-12-07T11:22:18-06:00",
       "published_display": "Dec 7, 2026",
-      "views": 337,
+      "views": 341,
       "sport": "basketball",
+      "is_daily_clone": false,
+      "source_priority": "official",
+      "rank_score": 87
+    },
+    {
+      "id": "yt-5yJMhpmS5A8",
+      "title": "Iowa State Football Highlights vs. UCF (2026)",
+      "channel": "Cyclones.tv",
+      "url": "https://www.youtube.com/watch?v=5yJMhpmS5A8",
+      "published": "2026-11-22T17:46:32-06:00",
+      "published_display": "Nov 22, 2026",
+      "views": 329,
+      "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
       "rank_score": 86
     }
   ],
   "social": [
+    {
+      "id": "cf-radio-recap-isu-women-fall-66-59-in-over",
+      "type": "news",
+      "author": "Cyclone Fanatic",
+      "author_name": "Cyclone Fanatic",
+      "text": "RADIO RECAP: ISU women fall 66-59 in overtime in Big 12 opener at K-State",
+      "url": "https://cyclonefanatic.com/2026/12/radio-recap-isu-women-fall-66-59-in-overtime-in-big-12-opener-at-k-state/",
+      "published": "2026-12-19T18:55:19-06:00",
+      "published_display": "Dec 19, 2026",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "CF headline",
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 100
+    },
     {
       "id": "cf-missouri-state-recap-with-jake-brend",
       "type": "news",
@@ -282,7 +299,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 100
+      "rank_score": 99
     },
     {
       "id": "cf-isu-s-23-1-second-half-run-finally-break",
@@ -299,7 +316,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 99
+      "rank_score": 98
     },
     {
       "id": "cf-arianna-jackson-returns-to-isu-s-lineup",
@@ -316,7 +333,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 98
+      "rank_score": 97
     },
     {
       "id": "cf-big-12-buzz-golden-opportunity-for-the-b",
@@ -333,7 +350,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 97
+      "rank_score": 96
     },
     {
       "id": "cf-2027-roster-tracker",
@@ -343,23 +360,6 @@
       "text": "2027 Roster Tracker",
       "url": "https://cyclonefanatic.com/2026/12/2027-roster-tracker/",
       "published": "2026-12-17T17:39:00-06:00",
-      "published_display": "Dec 17, 2026",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "topic": "CF headline",
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 96
-    },
-    {
-      "id": "cf-aiden-flora-named-the-second-unanimous-a",
-      "type": "news",
-      "author": "Cyclone Fanatic",
-      "author_name": "Cyclone Fanatic",
-      "text": "Aiden Flora named the second unanimous All-American in program history",
-      "url": "https://cyclonefanatic.com/2026/12/aiden-flora-named-the-second-unanimous-all-american-in-program-history/",
-      "published": "2026-12-17T10:54:14-06:00",
       "published_display": "Dec 17, 2026",
       "likes": null,
       "retweets": null,
@@ -378,10 +378,10 @@
       "url": "https://x.com/realapp/status/2098256013858165182",
       "published": "2026-09-10T22:43:12-05:00",
       "published_display": "Sep 10, 2026",
-      "likes": 5822,
+      "likes": 5823,
       "retweets": 739,
       "replies": 53,
-      "views": 123287,
+      "views": 123293,
       "topic": "Cyclones in the NFL — Brock Purdy",
       "source_priority": "other",
       "rank_score": 94
@@ -395,7 +395,7 @@
       "url": "https://x.com/YahooSports/status/2099592706225832265",
       "published": "2026-09-14T15:14:44-05:00",
       "published_display": "Sep 14, 2026",
-      "likes": 2754,
+      "likes": 2755,
       "retweets": 159,
       "replies": 20,
       "views": 63903,
@@ -415,7 +415,7 @@
       "likes": 1245,
       "retweets": 225,
       "replies": 9,
-      "views": 899715,
+      "views": 899728,
       "topic": "Official — SEMO highlight",
       "source_priority": "other",
       "rank_score": 92
@@ -500,7 +500,7 @@
       "likes": 3125,
       "retweets": 389,
       "replies": 32,
-      "views": 121481,
+      "views": 121550,
       "topic": "X / social",
       "source_priority": "other",
       "rank_score": 87
@@ -517,7 +517,7 @@
       "likes": 2764,
       "retweets": 409,
       "replies": 31,
-      "views": 153137,
+      "views": 153146,
       "topic": "X / social",
       "source_priority": "other",
       "rank_score": 86
