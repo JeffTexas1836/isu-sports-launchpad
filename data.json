@@ -1,7 +1,7 @@
 {
   "title": "Iowa State Sports Launchpad",
-  "generated_at": "2026-12-20T06:12:37-06:00",
-  "generated_at_display": "Sun Dec 20, 2026 · 6:12 AM CT",
+  "generated_at": "2026-12-20T14:11:15-06:00",
+  "generated_at_display": "Sun Dec 20, 2026 · 2:11 PM CT",
   "timezone": "America/Chicago",
   "source_priority": [
     "1. Cyclone Fanatic (latest two Daily Clones always featured)",
@@ -16,7 +16,7 @@
     "channel": "Cyclone Fanatic",
     "published": "2026-12-17T17:16:38-06:00",
     "published_display": "2 days ago",
-    "views": 2908
+    "views": 2914
   },
   "daily_clones": [
     {
@@ -26,7 +26,7 @@
       "channel": "Cyclone Fanatic",
       "published": "2026-12-17T17:16:38-06:00",
       "published_display": "2 days ago",
-      "views": 2908
+      "views": 2914
     },
     {
       "found": true,
@@ -77,7 +77,7 @@
       "url": "https://www.youtube.com/watch?v=fAc7ah9K3Tw",
       "published": "2026-12-17T17:16:38-06:00",
       "published_display": "2 days ago",
-      "views": 2908,
+      "views": 2914,
       "sport": "football",
       "is_daily_clone": true,
       "source_priority": "cyclone_fanatic",
@@ -103,7 +103,7 @@
       "url": "https://www.youtube.com/watch?v=vKqe2MWnOmU",
       "published": "2026-12-19T02:13:17-06:00",
       "published_display": "1 day ago",
-      "views": 2428,
+      "views": 2450,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
@@ -116,7 +116,7 @@
       "url": "https://www.youtube.com/watch?v=MBs_pH7-klI",
       "published": "2026-12-19T00:05:20-06:00",
       "published_display": "1 day ago",
-      "views": 1607,
+      "views": 1685,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
@@ -129,7 +129,7 @@
       "url": "https://www.youtube.com/watch?v=Vai3F8ewEG0",
       "published": "2026-12-18T23:06:12-06:00",
       "published_display": "1 day ago",
-      "views": 2037,
+      "views": 2055,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
@@ -142,7 +142,7 @@
       "url": "https://www.youtube.com/watch?v=REajG8qTDjM",
       "published": "2026-12-18T23:28:19-06:00",
       "published_display": "1 day ago",
-      "views": 1782,
+      "views": 1813,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
@@ -155,7 +155,7 @@
       "url": "https://www.youtube.com/watch?v=E4gezNvMaBo",
       "published": "2026-12-18T23:22:31-06:00",
       "published_display": "1 day ago",
-      "views": 623,
+      "views": 631,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
@@ -168,7 +168,7 @@
       "url": "https://www.youtube.com/watch?v=vYmJjfrfizI",
       "published": "2026-12-11T10:44:55-06:00",
       "published_display": "Dec 11, 2026",
-      "views": 2768,
+      "views": 2771,
       "sport": "basketball",
       "is_daily_clone": false,
       "source_priority": "official",
@@ -207,7 +207,7 @@
       "url": "https://www.youtube.com/watch?v=BHx9nvWp7bc",
       "published": "2026-12-16T14:50:07-06:00",
       "published_display": "3 days ago",
-      "views": 495,
+      "views": 504,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
@@ -268,6 +268,23 @@
   ],
   "social": [
     {
+      "id": "cf-peterson-aiden-flora-kalani-sitake-and-k",
+      "type": "news",
+      "author": "Cyclone Fanatic",
+      "author_name": "Cyclone Fanatic",
+      "text": "PETERSON: Aiden Flora, Kalani Sitake and Kirk Ferentz prove there’s still good in college football",
+      "url": "https://cyclonefanatic.com/2026/12/peterson-aiden-flora-kalani-sitake-and-kirk-ferentz-prove-theres-still-good-in-college-football/",
+      "published": "2026-12-20T11:30:14-06:00",
+      "published_display": "Dec 20, 2026",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "CF headline",
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 100
+    },
+    {
       "id": "cf-radio-recap-isu-women-fall-66-59-in-over",
       "type": "news",
       "author": "Cyclone Fanatic",
@@ -282,7 +299,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 100
+      "rank_score": 99
     },
     {
       "id": "cf-missouri-state-recap-with-jake-brend",
@@ -299,7 +316,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 99
+      "rank_score": 98
     },
     {
       "id": "cf-isu-s-23-1-second-half-run-finally-break",
@@ -316,7 +333,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 98
+      "rank_score": 97
     },
     {
       "id": "cf-arianna-jackson-returns-to-isu-s-lineup",
@@ -333,7 +350,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 97
+      "rank_score": 96
     },
     {
       "id": "cf-big-12-buzz-golden-opportunity-for-the-b",
@@ -344,23 +361,6 @@
       "url": "https://cyclonefanatic.com/2026/12/big-12-buzz-golden-opportunity-for-the-big-12/",
       "published": "2026-12-18T11:24:35-06:00",
       "published_display": "Dec 18, 2026",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "topic": "CF headline",
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 96
-    },
-    {
-      "id": "cf-2027-roster-tracker",
-      "type": "news",
-      "author": "Cyclone Fanatic",
-      "author_name": "Cyclone Fanatic",
-      "text": "2027 Roster Tracker",
-      "url": "https://cyclonefanatic.com/2026/12/2027-roster-tracker/",
-      "published": "2026-12-17T17:39:00-06:00",
-      "published_display": "Dec 17, 2026",
       "likes": null,
       "retweets": null,
       "replies": null,
@@ -381,7 +381,7 @@
       "likes": 5823,
       "retweets": 739,
       "replies": 53,
-      "views": 123293,
+      "views": 123297,
       "topic": "Cyclones in the NFL — Brock Purdy",
       "source_priority": "other",
       "rank_score": 94
@@ -415,7 +415,7 @@
       "likes": 1245,
       "retweets": 225,
       "replies": 9,
-      "views": 899728,
+      "views": 899730,
       "topic": "Official — SEMO highlight",
       "source_priority": "other",
       "rank_score": 92
@@ -500,7 +500,7 @@
       "likes": 3125,
       "retweets": 389,
       "replies": 32,
-      "views": 121550,
+      "views": 121587,
       "topic": "X / social",
       "source_priority": "other",
       "rank_score": 87
@@ -517,7 +517,7 @@
       "likes": 2764,
       "retweets": 409,
       "replies": 31,
-      "views": 153146,
+      "views": 153153,
       "topic": "X / social",
       "source_priority": "other",
       "rank_score": 86
