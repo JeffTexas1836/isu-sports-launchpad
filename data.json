@@ -1,7 +1,7 @@
 {
   "title": "Iowa State Sports Launchpad",
-  "generated_at": "2026-12-21T06:11:18-06:00",
-  "generated_at_display": "Mon Dec 21, 2026 · 6:11 AM CT",
+  "generated_at": "2026-12-21T14:11:04-06:00",
+  "generated_at_display": "Mon Dec 21, 2026 · 2:11 PM CT",
   "timezone": "America/Chicago",
   "source_priority": [
     "1. Cyclone Fanatic (latest two Daily Clones always featured)",
@@ -11,14 +11,23 @@
   ],
   "daily_clone": {
     "found": true,
-    "title": "Aiden Flora is Iowa State's Second Unanimous All-American | DAILY CLONE",
-    "url": "https://www.youtube.com/watch?v=fAc7ah9K3Tw",
+    "title": "The Protect College Sports Act's Impact on Iowa State | DAILY CLONE",
+    "url": "https://www.youtube.com/watch?v=tXPY2765POc",
     "channel": "Cyclone Fanatic",
-    "published": "2026-12-17T17:16:38-06:00",
-    "published_display": "3 days ago",
-    "views": 3017
+    "published": "2026-12-21T08:11:04.919690-06:00",
+    "published_display": "6 hours ago",
+    "views": 1027
   },
   "daily_clones": [
+    {
+      "found": true,
+      "title": "The Protect College Sports Act's Impact on Iowa State | DAILY CLONE",
+      "url": "https://www.youtube.com/watch?v=tXPY2765POc",
+      "channel": "Cyclone Fanatic",
+      "published": "2026-12-21T08:11:04.919690-06:00",
+      "published_display": "6 hours ago",
+      "views": 1027
+    },
     {
       "found": true,
       "title": "Aiden Flora is Iowa State's Second Unanimous All-American | DAILY CLONE",
@@ -27,15 +36,6 @@
       "published": "2026-12-17T17:16:38-06:00",
       "published_display": "3 days ago",
       "views": 3017
-    },
-    {
-      "found": true,
-      "title": "Killyan Toure Cleared for Practice, Six More Returners for Cyclone FB | DAILY CLONE",
-      "url": "https://www.youtube.com/watch?v=a77Ehve7k8o",
-      "channel": "Cyclone Fanatic",
-      "published": "2026-12-16T17:58:02-06:00",
-      "published_display": "4 days ago",
-      "views": 4763
     }
   ],
   "sources_note": {
@@ -60,7 +60,6 @@
       "YouTube @CycloneFanatic handle maps to empty channel; used UC7_Jgn6pDG-tS0dRgXqdBEA",
       "cyclones.com/rss.aspx empty; /news listing 404 — used football pages + known article URLs",
       "iowaeverywhere.com/feed/ returns HTML not RSS; used episode pages + YouTube",
-      "Filled Daily Clone from search: Killyan Toure Cleared for Practice, Six More Returners for Cyclone FB | DAILY CLONE",
       "Merged/filled 1 Daily Clone(s) to keep two featured"
     ]
   },
@@ -69,6 +68,19 @@
     "social": 15
   },
   "youtube": [
+    {
+      "id": "yt-tXPY2765POc",
+      "title": "The Protect College Sports Act's Impact on Iowa State | DAILY CLONE",
+      "channel": "Cyclone Fanatic",
+      "url": "https://www.youtube.com/watch?v=tXPY2765POc",
+      "published": "2026-12-21T08:11:04.919690-06:00",
+      "published_display": "6 hours ago",
+      "views": 1027,
+      "sport": "football",
+      "is_daily_clone": true,
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 100
+    },
     {
       "id": "yt-fAc7ah9K3Tw",
       "title": "Aiden Flora is Iowa State's Second Unanimous All-American | DAILY CLONE",
@@ -80,19 +92,6 @@
       "sport": "football",
       "is_daily_clone": true,
       "source_priority": "cyclone_fanatic",
-      "rank_score": 100
-    },
-    {
-      "id": "yt-a77Ehve7k8o",
-      "title": "Killyan Toure Cleared for Practice, Six More Returners for Cyclone FB | DAILY CLONE",
-      "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=a77Ehve7k8o",
-      "published": "2026-12-16T17:58:02-06:00",
-      "published_display": "4 days ago",
-      "views": 4763,
-      "sport": "football",
-      "is_daily_clone": true,
-      "source_priority": "cyclone_fanatic",
       "rank_score": 99
     },
     {
@@ -101,12 +100,25 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=MEyL557IWPA",
       "published": "2026-12-20T18:00:59-06:00",
-      "published_display": "12 hours ago",
+      "published_display": "20 hours ago",
       "views": 4760,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 98
+    },
+    {
+      "id": "yt-IGv-VQMSRWQ",
+      "title": "Cam Pettaway returns for 2027 season",
+      "channel": "Cyclone Fanatic",
+      "url": "https://www.youtube.com/watch?v=IGv-VQMSRWQ",
+      "published": "2026-12-17T17:37:09-06:00",
+      "published_display": "3 days ago",
+      "views": 2643,
+      "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 97
     },
     {
       "id": "yt-vKqe2MWnOmU",
@@ -119,29 +131,16 @@
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
-      "rank_score": 97
-    },
-    {
-      "id": "yt-MBs_pH7-klI",
-      "title": "Missouri State Recap with Jake Brend",
-      "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=MBs_pH7-klI",
-      "published": "2026-12-19T00:05:20-06:00",
-      "published_display": "2 days ago",
-      "views": 1894,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "cyclone_fanatic",
       "rank_score": 96
     },
     {
-      "id": "yt-REajG8qTDjM",
-      "title": "T.J. Otzelberger, Ryan Prather and Blake Buchanan following win over Missouri State",
+      "id": "yt-Ml7UWU67XNQ",
+      "title": "Aiden Flora is in a category with Breece Hall",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=REajG8qTDjM",
-      "published": "2026-12-18T23:28:19-06:00",
-      "published_display": "2 days ago",
-      "views": 2020,
+      "url": "https://www.youtube.com/watch?v=Ml7UWU67XNQ",
+      "published": "2026-12-17T10:36:12-06:00",
+      "published_display": "4 days ago",
+      "views": 2290,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
@@ -166,8 +165,8 @@
       "channel": "Iowa Everywhere",
       "url": "https://www.youtube.com/watch?v=qvXkRibg4D0",
       "published": "2026-12-21T04:00:36-06:00",
-      "published_display": "2 hours ago",
-      "views": 56,
+      "published_display": "10 hours ago",
+      "views": 1551,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "iowa_everywhere",
@@ -180,7 +179,7 @@
       "url": "https://www.youtube.com/watch?v=vYmJjfrfizI",
       "published": "2026-12-11T10:44:55-06:00",
       "published_display": "Dec 11, 2026",
-      "views": 2784,
+      "views": 2783,
       "sport": "basketball",
       "is_daily_clone": false,
       "source_priority": "official",
@@ -219,7 +218,7 @@
       "url": "https://www.youtube.com/watch?v=BHx9nvWp7bc",
       "published": "2026-12-16T14:50:07-06:00",
       "published_display": "4 days ago",
-      "views": 514,
+      "views": 516,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
@@ -267,6 +266,23 @@
   ],
   "social": [
     {
+      "id": "cf-monday-musings-a-cyclone-christmas-wish",
+      "type": "news",
+      "author": "Cyclone Fanatic",
+      "author_name": "Cyclone Fanatic",
+      "text": "Monday Musings: A Cyclone Christmas wish list",
+      "url": "https://cyclonefanatic.com/2026/12/monday-musings-a-cyclone-christmas-wish-list/",
+      "published": "2026-12-21T06:11:00-06:00",
+      "published_display": "Dec 21, 2026",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "CF headline",
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 100
+    },
+    {
       "id": "cf-peterson-aiden-flora-kalani-sitake-and-k",
       "type": "news",
       "author": "Cyclone Fanatic",
@@ -281,7 +297,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 100
+      "rank_score": 99
     },
     {
       "id": "cf-radio-recap-isu-women-fall-66-59-in-over",
@@ -298,7 +314,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 99
+      "rank_score": 98
     },
     {
       "id": "cf-missouri-state-recap-with-jake-brend",
@@ -315,7 +331,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 98
+      "rank_score": 97
     },
     {
       "id": "cf-isu-s-23-1-second-half-run-finally-break",
@@ -332,7 +348,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 97
+      "rank_score": 96
     },
     {
       "id": "cf-arianna-jackson-returns-to-isu-s-lineup",
@@ -342,23 +358,6 @@
       "text": "Arianna Jackson returns to ISU’s lineup for Big 12 season opener at K-State",
       "url": "https://cyclonefanatic.com/2026/12/arianna-jackson-returns-to-isus-lineup-for-big-12-season-opener-at-k-state/",
       "published": "2026-12-18T15:40:47-06:00",
-      "published_display": "Dec 18, 2026",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "topic": "CF headline",
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 96
-    },
-    {
-      "id": "cf-big-12-buzz-golden-opportunity-for-the-b",
-      "type": "news",
-      "author": "Cyclone Fanatic",
-      "author_name": "Cyclone Fanatic",
-      "text": "Big 12 Buzz: Golden Opportunity for the Big 12",
-      "url": "https://cyclonefanatic.com/2026/12/big-12-buzz-golden-opportunity-for-the-big-12/",
-      "published": "2026-12-18T11:24:35-06:00",
       "published_display": "Dec 18, 2026",
       "likes": null,
       "retweets": null,
@@ -386,6 +385,23 @@
       "rank_score": 94
     },
     {
+      "id": "ie-the-cw-pod-ryan-harklau-on-jimmy-rogers",
+      "type": "news",
+      "author": "Iowa Everywhere",
+      "author_name": "Iowa Everywhere",
+      "text": "The CW Pod / Ryan Harklau on Jimmy Rogers, Iowa State's Future & the Road to 2027 10 hours ago",
+      "url": "https://www.iowaeverywhere.com/episodes/ryan-harklau-on-jimmy-rogers-iowa-states-future-the-road-to-2027",
+      "published": null,
+      "published_display": "",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "Iowa Everywhere",
+      "source_priority": "iowa_everywhere",
+      "rank_score": 93
+    },
+    {
       "id": "x-2098256013858165182",
       "type": "x",
       "author": "@realapp",
@@ -394,13 +410,13 @@
       "url": "https://x.com/realapp/status/2098256013858165182",
       "published": "2026-09-10T22:43:12-05:00",
       "published_display": "Sep 10, 2026",
-      "likes": 5820,
+      "likes": 5817,
       "retweets": 738,
       "replies": 53,
-      "views": 123302,
+      "views": 123304,
       "topic": "Cyclones in the NFL — Brock Purdy",
       "source_priority": "other",
-      "rank_score": 93
+      "rank_score": 92
     },
     {
       "id": "x-2099592706225832265",
@@ -411,13 +427,13 @@
       "url": "https://x.com/YahooSports/status/2099592706225832265",
       "published": "2026-09-14T15:14:44-05:00",
       "published_display": "Sep 14, 2026",
-      "likes": 2754,
+      "likes": 2753,
       "retweets": 159,
       "replies": 20,
       "views": 63903,
       "topic": "Cyclones in the NFL",
       "source_priority": "other",
-      "rank_score": 92
+      "rank_score": 91
     },
     {
       "id": "x-2096309361005969853",
@@ -431,10 +447,10 @@
       "likes": 1245,
       "retweets": 225,
       "replies": 9,
-      "views": 899733,
+      "views": 899735,
       "topic": "Official — SEMO highlight",
       "source_priority": "other",
-      "rank_score": 91
+      "rank_score": 90
     },
     {
       "id": "news-2026-9-16-football-cyclones-in-the-nfl-2",
@@ -451,7 +467,7 @@
       "views": null,
       "topic": "Official news",
       "source_priority": "official",
-      "rank_score": 90
+      "rank_score": 89
     },
     {
       "id": "news-2026-9-15-football-primer-iowa-state-vs",
@@ -468,7 +484,7 @@
       "views": null,
       "topic": "Gameday primer",
       "source_priority": "official",
-      "rank_score": 89
+      "rank_score": 88
     },
     {
       "id": "x-2099262200737128671",
@@ -485,7 +501,7 @@
       "views": 38370,
       "topic": "Official social",
       "source_priority": "other",
-      "rank_score": 88
+      "rank_score": 87
     },
     {
       "id": "news-2026-9-14-football-iowa-state-utah-to-ki",
@@ -502,23 +518,6 @@
       "views": null,
       "topic": "Schedule",
       "source_priority": "official",
-      "rank_score": 87
-    },
-    {
-      "id": "x-2126803367695421575",
-      "type": "x",
-      "author": "@CycloneFB",
-      "author_name": "Iowa State Football",
-      "text": "bowl bound ✅🌪️",
-      "url": "https://x.com/CycloneFB/status/2126803367695421575",
-      "published": "2026-11-28T16:20:11-06:00",
-      "published_display": "Nov 28, 2026",
-      "likes": 3125,
-      "retweets": 389,
-      "replies": 32,
-      "views": 121656,
-      "topic": "X / social",
-      "source_priority": "other",
       "rank_score": 86
     }
   ]

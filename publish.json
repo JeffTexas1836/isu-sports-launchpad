@@ -1,14 +1,34 @@
 {
-  "updated_at": "2026-12-21T06:11:24-06:00",
-  "last_slot": "6am CT",
+  "updated_at": "2026-12-21T14:11:08-06:00",
+  "last_slot": "2pm CT",
   "last_published": true,
   "pages_url": "https://jefftexas1836.github.io/isu-sports-launchpad/",
-  "reason": "YouTube top5 membership changed; new high-signal YT in top8: yt-MEyL557IWPA, yt-qvXkRibg4D0; new high-signal social in top8: ie-ryan-harklau-on-jimmy-rogers-iowa-state",
-  "change_summary": "Monday 6am CT refresh: Daily Clone pair unchanged — Aiden Flora is Iowa State's Second Unanimous All-American remains first, Killyan Toure Cleared for Practice, Six More Returners for Cyclone FB remains second. New on the launchpad: Major football roster update; what the Protect College Sports Act means for ISU | Williams & Blum; Ryan Harklau on Jimmy Rogers, Iowa State's Future & the Road to 2027 | CW Pod; Ryan Harklau on Jimmy Rogers, Iowa State's Future & the Road to 2027 | CW Pod (YouTube).",
-  "generated_at": "2026-12-21T06:11:18-06:00",
-  "generated_at_display": "Mon Dec 21, 2026 · 6:11 AM CT",
+  "reason": "Daily Clone URL changed; YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-IGv-VQMSRWQ, yt-Ml7UWU67XNQ, yt-tXPY2765POc; new high-signal social in top8: cf-monday-musings-a-cyclone-christmas-wish, ie-the-cw-pod-ryan-harklau-on-jimmy-rogers",
+  "change_summary": "Monday 2pm CT refresh: New Daily Clone — The Protect College Sports Act's Impact on Iowa State is first; Aiden Flora is Iowa State's Second Unanimous All-American moves to second. New on the launchpad: The Protect College Sports Act's Impact on Iowa State | DAILY CLONE; Cam Pettaway returns for 2027 season; Aiden Flora is in a category with Breece Hall; Monday Musings: A Cyclone Christmas wish list; The CW Pod / Ryan Harklau on Jimmy Rogers, Iowa State's Future & the Road to 2027 10 hours ago.",
+  "generated_at": "2026-12-21T14:11:04-06:00",
+  "generated_at_display": "Mon Dec 21, 2026 · 2:11 PM CT",
   "meaningful": true,
   "daily_clones": [
+    {
+      "title": "The Protect College Sports Act's Impact on Iowa State | DAILY CLONE",
+      "url": "https://www.youtube.com/watch?v=tXPY2765POc",
+      "published_display": "6 hours ago"
+    },
+    {
+      "title": "Aiden Flora is Iowa State's Second Unanimous All-American | DAILY CLONE",
+      "url": "https://www.youtube.com/watch?v=fAc7ah9K3Tw",
+      "published_display": "3 days ago"
+    }
+  ],
+  "last_checked_at": "2026-12-21T14:11:08-06:00",
+  "last_checked_slot": "2pm CT Mon Dec 21",
+  "last_check_meaningful": true,
+  "last_check_published": true,
+  "last_check_reason": "Daily Clone URL changed; YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-IGv-VQMSRWQ, yt-Ml7UWU67XNQ, yt-tXPY2765POc; new high-signal social in top8: cf-monday-musings-a-cyclone-christmas-wish, ie-the-cw-pod-ryan-harklau-on-jimmy-rogers",
+  "prior_meaningful": true,
+  "prior_reason": "YouTube top5 membership changed; new high-signal YT in top8: yt-MEyL557IWPA, yt-qvXkRibg4D0; new high-signal social in top8: ie-ryan-harklau-on-jimmy-rogers-iowa-state",
+  "prior_change_summary": "Monday 6am CT refresh: Daily Clone pair unchanged — Aiden Flora is Iowa State's Second Unanimous All-American remains first, Killyan Toure Cleared for Practice, Six More Returners for Cyclone FB remains second. New on the launchpad: Major football roster update; what the Protect College Sports Act means for ISU | Williams & Blum; Ryan Harklau on Jimmy Rogers, Iowa State's Future & the Road to 2027 | CW Pod; Ryan Harklau on Jimmy Rogers, Iowa State's Future & the Road to 2027 | CW Pod (YouTube).",
+  "prior_daily_clones": [
     {
       "title": "Aiden Flora is Iowa State's Second Unanimous All-American | DAILY CLONE",
       "url": "https://www.youtube.com/watch?v=fAc7ah9K3Tw",
@@ -20,33 +40,13 @@
       "published_display": "4 days ago"
     }
   ],
-  "last_checked_at": "2026-12-21T06:11:20-06:00",
-  "last_checked_slot": "6am CT Mon Dec 21",
-  "last_check_meaningful": true,
-  "last_check_published": true,
-  "last_check_reason": "YouTube top5 membership changed; new high-signal YT in top8: yt-MEyL557IWPA, yt-qvXkRibg4D0; new high-signal social in top8: ie-ryan-harklau-on-jimmy-rogers-iowa-state",
-  "prior_meaningful": true,
-  "prior_reason": "Social top5 membership changed; new high-signal social in top8: cf-peterson-aiden-flora-kalani-sitake-and-k",
-  "prior_change_summary": "Sunday 2pm CT refresh: Daily Clone pair unchanged — Aiden Flora is Iowa State's Second Unanimous All-American remains first, Killyan Toure Cleared for Practice, Six More Returners for Cyclone FB remains second. New on the launchpad: PETERSON: Aiden Flora, Kalani Sitake and Kirk Ferentz prove there’s still good in college football.",
-  "prior_daily_clones": [
-    {
-      "title": "Aiden Flora is Iowa State's Second Unanimous All-American | DAILY CLONE",
-      "url": "https://www.youtube.com/watch?v=fAc7ah9K3Tw",
-      "published_display": "2 days ago"
-    },
-    {
-      "title": "Killyan Toure Cleared for Practice, Six More Returners for Cyclone FB | DAILY CLONE",
-      "url": "https://www.youtube.com/watch?v=a77Ehve7k8o",
-      "published_display": "3 days ago"
-    }
-  ],
   "prior_last_published": true,
-  "prior_updated_at": "2026-12-20T14:11:21-06:00",
-  "prior_last_slot": "2pm CT",
-  "prior_generated_at": "2026-12-20T14:11:15-06:00",
-  "prior_generated_at_display": "Sun Dec 20, 2026 · 2:11 PM CT",
-  "prior_published_at": "2026-12-20T14:11:21-06:00",
-  "prior_slot": "2pm CT",
+  "prior_updated_at": "2026-12-21T06:11:24-06:00",
+  "prior_last_slot": "6am CT",
+  "prior_generated_at": "2026-12-21T06:11:18-06:00",
+  "prior_generated_at_display": "Mon Dec 21, 2026 · 6:11 AM CT",
+  "prior_published_at": "2026-12-21T06:11:24-06:00",
+  "prior_slot": "6am CT",
   "last_actual_publish_at": "2026-12-21T06:11:24-06:00",
   "last_actual_publish_commit": "930cee4"
 }
