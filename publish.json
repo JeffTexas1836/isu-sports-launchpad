@@ -1,14 +1,34 @@
 {
-  "updated_at": "2026-12-22T06:12:17-06:00",
-  "last_slot": "6am CT",
+  "updated_at": "2026-12-22T14:20:42-06:00",
+  "last_slot": "2pm CT",
   "last_published": true,
   "pages_url": "https://jefftexas1836.github.io/isu-sports-launchpad/",
-  "reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-9XSZe22xrG4, yt-ZNjTQsrCVTM, yt-cMG87axbDf8, yt-tEMz480dFsU; new high-signal social in top8: cf-jamarion-batemon-goes-6-for-6-from-deep, cf-northern-arizona-recap-with-jake-brend",
-  "change_summary": "Tuesday 6am CT refresh: Daily Clone pair unchanged — The Protect College Sports Act's Impact on Iowa State remains first, Aiden Flora is Iowa State's Second Unanimous All-American remains second. New on the launchpad: Northern Arizona Recap with Jake Brend; T.J. Otzelberger Northern Arizona Postgame Press Conference; HIGHLIGHTS: Iowa State 75, Northern Arizona 52; Blake Buchanan & Jamarion Batemon Northern Arizona Postgame Press Conference; BREAKING: Protect College Sports Act CHANGES Iowa State's Future BIG TIME, How Will Cyclones Respond; Northern Arizona Recap with Jake Brend; Jamarion Batemon goes 6-for-6 from deep as ISU routs Northern Arizona, 75-52.",
-  "generated_at": "2026-12-22T06:12:11-06:00",
-  "generated_at_display": "Tue Dec 22, 2026 · 6:12 AM CT",
+  "reason": "YouTube top5 membership changed",
+  "change_summary": "Tuesday 2pm CT refresh: Daily Clone pair unchanged — The Protect College Sports Act's Impact on Iowa State remains first, Aiden Flora is Iowa State's Second Unanimous All-American remains second. New on the launchpad: WARNING: Iowa State Has SOLVED Offense After Win Over Northern Arizona, Cyclones Look To DOMINATE.",
+  "generated_at": "2026-12-22T14:20:40-06:00",
+  "generated_at_display": "Tue Dec 22, 2026 · 2:20 PM CT",
   "meaningful": true,
   "daily_clones": [
+    {
+      "title": "The Protect College Sports Act's Impact on Iowa State | DAILY CLONE",
+      "url": "https://www.youtube.com/watch?v=tXPY2765POc",
+      "published_display": "1 day ago"
+    },
+    {
+      "title": "Aiden Flora is Iowa State's Second Unanimous All-American | DAILY CLONE",
+      "url": "https://www.youtube.com/watch?v=fAc7ah9K3Tw",
+      "published_display": "4 days ago"
+    }
+  ],
+  "last_checked_at": "2026-12-22T14:20:42-06:00",
+  "last_checked_slot": "2pm CT Tue Dec 22",
+  "last_check_meaningful": true,
+  "last_check_published": true,
+  "last_check_reason": "YouTube top5 membership changed",
+  "prior_meaningful": true,
+  "prior_reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-9XSZe22xrG4, yt-ZNjTQsrCVTM, yt-cMG87axbDf8, yt-tEMz480dFsU; new high-signal social in top8: cf-jamarion-batemon-goes-6-for-6-from-deep, cf-northern-arizona-recap-with-jake-brend",
+  "prior_change_summary": "Tuesday 6am CT refresh: Daily Clone pair unchanged — The Protect College Sports Act's Impact on Iowa State remains first, Aiden Flora is Iowa State's Second Unanimous All-American remains second. New on the launchpad: Northern Arizona Recap with Jake Brend; T.J. Otzelberger Northern Arizona Postgame Press Conference; HIGHLIGHTS: Iowa State 75, Northern Arizona 52; Blake Buchanan & Jamarion Batemon Northern Arizona Postgame Press Conference; BREAKING: Protect College Sports Act CHANGES Iowa State's Future BIG TIME, How Will Cyclones Respond; Northern Arizona Recap with Jake Brend; Jamarion Batemon goes 6-for-6 from deep as ISU routs Northern Arizona, 75-52.",
+  "prior_daily_clones": [
     {
       "title": "The Protect College Sports Act's Impact on Iowa State | DAILY CLONE",
       "url": "https://www.youtube.com/watch?v=tXPY2765POc",
@@ -20,33 +40,13 @@
       "published_display": "4 days ago"
     }
   ],
-  "last_checked_at": "2026-12-22T06:12:13-06:00",
-  "last_checked_slot": "6am CT Tue Dec 22",
-  "last_check_meaningful": true,
-  "last_check_published": true,
-  "last_check_reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-9XSZe22xrG4, yt-ZNjTQsrCVTM, yt-cMG87axbDf8, yt-tEMz480dFsU; new high-signal social in top8: cf-jamarion-batemon-goes-6-for-6-from-deep, cf-northern-arizona-recap-with-jake-brend",
-  "prior_meaningful": true,
-  "prior_reason": "Daily Clone URL changed; YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-IGv-VQMSRWQ, yt-Ml7UWU67XNQ, yt-tXPY2765POc; new high-signal social in top8: cf-monday-musings-a-cyclone-christmas-wish, ie-the-cw-pod-ryan-harklau-on-jimmy-rogers",
-  "prior_change_summary": "Monday 2pm CT refresh: New Daily Clone — The Protect College Sports Act's Impact on Iowa State is first; Aiden Flora is Iowa State's Second Unanimous All-American moves to second. New on the launchpad: The Protect College Sports Act's Impact on Iowa State | DAILY CLONE; Cam Pettaway returns for 2027 season; Aiden Flora is in a category with Breece Hall; Monday Musings: A Cyclone Christmas wish list; The CW Pod / Ryan Harklau on Jimmy Rogers, Iowa State's Future & the Road to 2027 10 hours ago.",
-  "prior_daily_clones": [
-    {
-      "title": "The Protect College Sports Act's Impact on Iowa State | DAILY CLONE",
-      "url": "https://www.youtube.com/watch?v=tXPY2765POc",
-      "published_display": "6 hours ago"
-    },
-    {
-      "title": "Aiden Flora is Iowa State's Second Unanimous All-American | DAILY CLONE",
-      "url": "https://www.youtube.com/watch?v=fAc7ah9K3Tw",
-      "published_display": "3 days ago"
-    }
-  ],
   "prior_last_published": true,
-  "prior_updated_at": "2026-12-21T14:11:13-06:00",
-  "prior_last_slot": "2pm CT",
-  "prior_generated_at": "2026-12-21T14:11:04-06:00",
-  "prior_generated_at_display": "Mon Dec 21, 2026 · 2:11 PM CT",
-  "prior_published_at": "2026-12-21T14:11:13-06:00",
-  "prior_slot": "2pm CT",
+  "prior_updated_at": "2026-12-22T06:12:17-06:00",
+  "prior_last_slot": "6am CT",
+  "prior_generated_at": "2026-12-22T06:12:11-06:00",
+  "prior_generated_at_display": "Tue Dec 22, 2026 · 6:12 AM CT",
+  "prior_published_at": "2026-12-22T06:12:17-06:00",
+  "prior_slot": "6am CT",
   "last_actual_publish_at": "2026-12-22T06:12:17-06:00",
   "last_actual_publish_commit": "9ff680b"
 }
