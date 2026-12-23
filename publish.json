@@ -1,14 +1,34 @@
 {
-  "updated_at": "2026-12-22T14:20:45-06:00",
-  "last_slot": "2pm CT",
+  "updated_at": "2026-12-23T06:14:54-06:00",
+  "last_slot": "6am CT",
   "last_published": true,
   "pages_url": "https://jefftexas1836.github.io/isu-sports-launchpad/",
-  "reason": "YouTube top5 membership changed",
-  "change_summary": "Tuesday 2pm CT refresh: Daily Clone pair unchanged — The Protect College Sports Act's Impact on Iowa State remains first, Aiden Flora is Iowa State's Second Unanimous All-American remains second. New on the launchpad: WARNING: Iowa State Has SOLVED Offense After Win Over Northern Arizona, Cyclones Look To DOMINATE.",
-  "generated_at": "2026-12-22T14:20:40-06:00",
-  "generated_at_display": "Tue Dec 22, 2026 · 2:20 PM CT",
+  "reason": "Daily Clone URL changed; YouTube top5 membership changed; new high-signal YT in top8: yt-Wu8IJbhztSY",
+  "change_summary": "Wednesday 6am CT refresh: New Daily Clone — Blake Buchanan is Under-appreciated is first; The Protect College Sports Act's Impact on Iowa State moves to second. New on the launchpad: Blake Buchanan is Under-appreciated | DAILY CLONE; Iowa State Men's Basketball Highlights vs. Alcorn State (2026).",
+  "generated_at": "2026-12-23T06:14:52-06:00",
+  "generated_at_display": "Wed Dec 23, 2026 · 6:14 AM CT",
   "meaningful": true,
   "daily_clones": [
+    {
+      "title": "Blake Buchanan is Under-appreciated | DAILY CLONE",
+      "url": "https://www.youtube.com/watch?v=Wu8IJbhztSY",
+      "published_display": "16 hours ago"
+    },
+    {
+      "title": "The Protect College Sports Act's Impact on Iowa State | DAILY CLONE",
+      "url": "https://www.youtube.com/watch?v=tXPY2765POc",
+      "published_display": "1 day ago"
+    }
+  ],
+  "last_checked_at": "2026-12-23T06:14:54-06:00",
+  "last_checked_slot": "6am CT Wed Dec 23",
+  "last_check_meaningful": true,
+  "last_check_published": true,
+  "last_check_reason": "Daily Clone URL changed; YouTube top5 membership changed; new high-signal YT in top8: yt-Wu8IJbhztSY",
+  "prior_meaningful": true,
+  "prior_reason": "YouTube top5 membership changed",
+  "prior_change_summary": "Tuesday 2pm CT refresh: Daily Clone pair unchanged — The Protect College Sports Act's Impact on Iowa State remains first, Aiden Flora is Iowa State's Second Unanimous All-American remains second. New on the launchpad: WARNING: Iowa State Has SOLVED Offense After Win Over Northern Arizona, Cyclones Look To DOMINATE.",
+  "prior_daily_clones": [
     {
       "title": "The Protect College Sports Act's Impact on Iowa State | DAILY CLONE",
       "url": "https://www.youtube.com/watch?v=tXPY2765POc",
@@ -20,33 +40,13 @@
       "published_display": "4 days ago"
     }
   ],
-  "last_checked_at": "2026-12-22T14:20:42-06:00",
-  "last_checked_slot": "2pm CT Tue Dec 22",
-  "last_check_meaningful": true,
-  "last_check_published": true,
-  "last_check_reason": "YouTube top5 membership changed",
-  "prior_meaningful": true,
-  "prior_reason": "YouTube top5 membership changed; Social top5 membership changed; new high-signal YT in top8: yt-9XSZe22xrG4, yt-ZNjTQsrCVTM, yt-cMG87axbDf8, yt-tEMz480dFsU; new high-signal social in top8: cf-jamarion-batemon-goes-6-for-6-from-deep, cf-northern-arizona-recap-with-jake-brend",
-  "prior_change_summary": "Tuesday 6am CT refresh: Daily Clone pair unchanged — The Protect College Sports Act's Impact on Iowa State remains first, Aiden Flora is Iowa State's Second Unanimous All-American remains second. New on the launchpad: Northern Arizona Recap with Jake Brend; T.J. Otzelberger Northern Arizona Postgame Press Conference; HIGHLIGHTS: Iowa State 75, Northern Arizona 52; Blake Buchanan & Jamarion Batemon Northern Arizona Postgame Press Conference; BREAKING: Protect College Sports Act CHANGES Iowa State's Future BIG TIME, How Will Cyclones Respond; Northern Arizona Recap with Jake Brend; Jamarion Batemon goes 6-for-6 from deep as ISU routs Northern Arizona, 75-52.",
-  "prior_daily_clones": [
-    {
-      "title": "The Protect College Sports Act's Impact on Iowa State | DAILY CLONE",
-      "url": "https://www.youtube.com/watch?v=tXPY2765POc",
-      "published_display": "22 hours ago"
-    },
-    {
-      "title": "Aiden Flora is Iowa State's Second Unanimous All-American | DAILY CLONE",
-      "url": "https://www.youtube.com/watch?v=fAc7ah9K3Tw",
-      "published_display": "4 days ago"
-    }
-  ],
   "prior_last_published": true,
-  "prior_updated_at": "2026-12-22T06:12:17-06:00",
-  "prior_last_slot": "6am CT",
-  "prior_generated_at": "2026-12-22T06:12:11-06:00",
-  "prior_generated_at_display": "Tue Dec 22, 2026 · 6:12 AM CT",
-  "prior_published_at": "2026-12-22T06:12:17-06:00",
-  "prior_slot": "6am CT",
+  "prior_updated_at": "2026-12-22T14:20:45-06:00",
+  "prior_last_slot": "2pm CT",
+  "prior_generated_at": "2026-12-22T14:20:40-06:00",
+  "prior_generated_at_display": "Tue Dec 22, 2026 · 2:20 PM CT",
+  "prior_published_at": "2026-12-22T14:20:45-06:00",
+  "prior_slot": "2pm CT",
   "last_actual_publish_at": "2026-12-22T14:20:45-06:00",
   "last_actual_publish_commit": "bb8d2be"
 }
