@@ -1,14 +1,34 @@
 {
-  "updated_at": "2026-12-26T06:10:26-06:00",
+  "updated_at": "2026-12-27T06:09:40-06:00",
   "last_slot": "6am CT",
   "last_published": true,
   "pages_url": "https://jefftexas1836.github.io/isu-sports-launchpad/",
-  "reason": "YouTube top5 membership changed; new high-signal YT in top8: yt-vKqe2MWnOmU",
-  "change_summary": "Saturday 6am CT refresh: Daily Clone pair unchanged — Airing Out Cyclone Grievances on Festivus remains first, Blake Buchanan is Under-appreciated remains second. New on the launchpad: ISU goes on 23-1 run; Iowa State Men's Basketball Highlights vs. San Diego State (2026 Players Era).",
-  "generated_at": "2026-12-26T06:10:21-06:00",
-  "generated_at_display": "Sat Dec 26, 2026 · 6:10 AM CT",
+  "reason": "YouTube top5 membership changed; new high-signal YT in top8: yt-cMG87axbDf8, yt-v6QrhadNo8c",
+  "change_summary": "Sunday 6am CT refresh: Daily Clone pair unchanged — Airing Out Cyclone Grievances on Festivus remains first, Blake Buchanan is Under-appreciated remains second. New on the launchpad: Northern Arizona Recap with Jake Brend.",
+  "generated_at": "2026-12-27T06:09:38-06:00",
+  "generated_at_display": "Sun Dec 27, 2026 · 6:09 AM CT",
   "meaningful": true,
   "daily_clones": [
+    {
+      "title": "Airing Out Cyclone Grievances on Festivus | DAILY CLONE",
+      "url": "https://www.youtube.com/watch?v=Q3CAVP-a7-A",
+      "published_display": "3 days ago"
+    },
+    {
+      "title": "Blake Buchanan is Under-appreciated | DAILY CLONE",
+      "url": "https://www.youtube.com/watch?v=Wu8IJbhztSY",
+      "published_display": "4 days ago"
+    }
+  ],
+  "last_checked_at": "2026-12-27T06:09:40-06:00",
+  "last_checked_slot": "6am CT Sun Dec 27",
+  "last_check_meaningful": true,
+  "last_check_published": true,
+  "last_check_reason": "YouTube top5 membership changed; new high-signal YT in top8: yt-cMG87axbDf8, yt-v6QrhadNo8c",
+  "prior_meaningful": true,
+  "prior_reason": "YouTube top5 membership changed; new high-signal YT in top8: yt-vKqe2MWnOmU",
+  "prior_change_summary": "Saturday 6am CT refresh: Daily Clone pair unchanged — Airing Out Cyclone Grievances on Festivus remains first, Blake Buchanan is Under-appreciated remains second. New on the launchpad: ISU goes on 23-1 run; Iowa State Men's Basketball Highlights vs. San Diego State (2026 Players Era).",
+  "prior_daily_clones": [
     {
       "title": "Airing Out Cyclone Grievances on Festivus | DAILY CLONE",
       "url": "https://www.youtube.com/watch?v=Q3CAVP-a7-A",
@@ -20,33 +40,13 @@
       "published_display": "3 days ago"
     }
   ],
-  "last_checked_at": "2026-12-26T06:10:23-06:00",
-  "last_checked_slot": "6am CT Sat Dec 26",
-  "last_check_meaningful": true,
-  "last_check_published": true,
-  "last_check_reason": "YouTube top5 membership changed; new high-signal YT in top8: yt-vKqe2MWnOmU",
-  "prior_meaningful": true,
-  "prior_reason": "new high-signal YT in top8: yt-gErR3UXiv58, yt-tXPY2765POc; new high-signal social in top8: ie-the-mightiest-moments-from-iowa-iowa-sta",
-  "prior_change_summary": "Thursday 2pm CT refresh: Daily Clone pair unchanged — Airing Out Cyclone Grievances on Festivus remains first, Blake Buchanan is Under-appreciated remains second. New on the launchpad: The Protect College Sports Act's Impact on Iowa State | DAILY CLONE; The Mightiest Moments from Iowa, Iowa State, and UNI in 2026; Iowa State's Wish List For Next Football Season, Jimmy Rogers Performance In First Year GRADED; The Mightiest Moments from Iowa, Iowa State, and UNI in 2026 (YouTube).",
-  "prior_daily_clones": [
-    {
-      "title": "Airing Out Cyclone Grievances on Festivus | DAILY CLONE",
-      "url": "https://www.youtube.com/watch?v=Q3CAVP-a7-A",
-      "published_display": "1 day ago"
-    },
-    {
-      "title": "Blake Buchanan is Under-appreciated | DAILY CLONE",
-      "url": "https://www.youtube.com/watch?v=Wu8IJbhztSY",
-      "published_display": "2 days ago"
-    }
-  ],
   "prior_last_published": true,
-  "prior_updated_at": "2026-12-24T14:11:36-06:00",
-  "prior_last_slot": "2pm CT",
-  "prior_generated_at": "2026-12-24T14:11:31-06:00",
-  "prior_generated_at_display": "Thu Dec 24, 2026 · 2:11 PM CT",
-  "prior_published_at": "2026-12-24T14:11:36-06:00",
-  "prior_slot": "2pm CT",
+  "prior_updated_at": "2026-12-26T06:10:26-06:00",
+  "prior_last_slot": "6am CT",
+  "prior_generated_at": "2026-12-26T06:10:21-06:00",
+  "prior_generated_at_display": "Sat Dec 26, 2026 · 6:10 AM CT",
+  "prior_published_at": "2026-12-26T06:10:26-06:00",
+  "prior_slot": "6am CT",
   "last_actual_publish_at": "2026-12-26T06:10:26-06:00",
   "last_actual_publish_commit": "e705127"
 }
