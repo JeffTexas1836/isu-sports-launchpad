@@ -1,7 +1,7 @@
 {
   "title": "Iowa State Sports Launchpad",
-  "generated_at": "2026-12-29T14:11:28-06:00",
-  "generated_at_display": "Tue Dec 29, 2026 · 2:11 PM CT",
+  "generated_at": "2026-12-30T06:15:02-06:00",
+  "generated_at_display": "Wed Dec 30, 2026 · 6:15 AM CT",
   "timezone": "America/Chicago",
   "source_priority": [
     "1. Cyclone Fanatic (latest two Daily Clones always featured)",
@@ -15,8 +15,8 @@
     "url": "https://www.youtube.com/watch?v=TEBDu0xCepg",
     "channel": "Cyclone Fanatic",
     "published": "2026-12-29T12:50:45-06:00",
-    "published_display": "1 hour ago",
-    "views": 188
+    "published_display": "17 hours ago",
+    "views": 2308
   },
   "daily_clones": [
     {
@@ -25,8 +25,8 @@
       "url": "https://www.youtube.com/watch?v=TEBDu0xCepg",
       "channel": "Cyclone Fanatic",
       "published": "2026-12-29T12:50:45-06:00",
-      "published_display": "1 hour ago",
-      "views": 188
+      "published_display": "17 hours ago",
+      "views": 2308
     },
     {
       "found": true,
@@ -34,8 +34,8 @@
       "url": "https://www.youtube.com/watch?v=aQLyknngsLE",
       "channel": "Cyclone Fanatic",
       "published": "2026-12-28T17:17:47-06:00",
-      "published_display": "20 hours ago",
-      "views": 3003
+      "published_display": "1 day ago",
+      "views": 3534
     }
   ],
   "sources_note": {
@@ -59,7 +59,8 @@
       "YouTube @CyclonesTV handle maps to unrelated channel; used Cyclones.tv RSS UCOzN9D4MUO5jYbCSEE2iYEA",
       "YouTube @CycloneFanatic handle maps to empty channel; used UC7_Jgn6pDG-tS0dRgXqdBEA",
       "cyclones.com/rss.aspx empty; /news listing 404 — used football pages + known article URLs",
-      "iowaeverywhere.com/feed/ returns HTML not RSS; used episode pages + YouTube"
+      "iowaeverywhere.com/feed/ returns HTML not RSS; used episode pages + YouTube",
+      "YouTube feed empty/failed: yt_ie.xml"
     ]
   },
   "counts": {
@@ -73,8 +74,8 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=TEBDu0xCepg",
       "published": "2026-12-29T12:50:45-06:00",
-      "published_display": "1 hour ago",
-      "views": 188,
+      "published_display": "17 hours ago",
+      "views": 2308,
       "sport": "football",
       "is_daily_clone": true,
       "source_priority": "cyclone_fanatic",
@@ -86,90 +87,77 @@
       "channel": "Cyclone Fanatic",
       "url": "https://www.youtube.com/watch?v=aQLyknngsLE",
       "published": "2026-12-28T17:17:47-06:00",
-      "published_display": "20 hours ago",
-      "views": 3003,
+      "published_display": "1 day ago",
+      "views": 3534,
       "sport": "football",
       "is_daily_clone": true,
       "source_priority": "cyclone_fanatic",
       "rank_score": 99
     },
     {
-      "id": "yt-3j6oE6Q8jRY",
-      "title": "Liberty Bowl Preview | DOWN THE PIPE",
+      "id": "yt-RwIrn64FeF0",
+      "title": "Christmas Recap, (Not) Happy New Years, Toure Back, Bowl Week & More! | The Litecast",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=3j6oE6Q8jRY",
-      "published": "2026-12-29T12:40:48-06:00",
+      "url": "https://www.youtube.com/watch?v=RwIrn64FeF0",
+      "published": "2026-12-30T04:25:25-06:00",
       "published_display": "1 hour ago",
-      "views": 784,
+      "views": 527,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 98
     },
     {
-      "id": "yt-KyP5QVtLgrc",
-      "title": "T.J. Otzelberger Pre New Hampshire Press Conference",
+      "id": "yt-tkTJrksVK2Q",
+      "title": "2027 CF Liberty Bowl Special",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=KyP5QVtLgrc",
-      "published": "2026-12-28T11:02:55-06:00",
-      "published_display": "1 day ago",
-      "views": 1495,
+      "url": "https://www.youtube.com/watch?v=tkTJrksVK2Q",
+      "published": "2026-12-29T20:00:46-06:00",
+      "published_display": "10 hours ago",
+      "views": 2555,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 97
     },
     {
-      "id": "yt-R7OPgeGYlcg",
-      "title": "Tamin Lipsey & Leon Bond Pre New Hampshire Press Conference",
+      "id": "yt-HyYOiilXOQ8",
+      "title": "Otzelberger impressed with Toure",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=R7OPgeGYlcg",
-      "published": "2026-12-28T10:58:04-06:00",
-      "published_display": "1 day ago",
-      "views": 799,
+      "url": "https://www.youtube.com/watch?v=HyYOiilXOQ8",
+      "published": "2026-12-30T01:06:52-06:00",
+      "published_display": "5 hours ago",
+      "views": 124,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 96
     },
     {
-      "id": "yt-3T_Oaz6SfYI",
-      "title": "Football roster talk, LSU opt-outs & re-ranking Big 12 basketball | Williams & Blum",
+      "id": "yt-pJNG4uBWbcI",
+      "title": "New Hampshire Recap with Jake Brend",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=3T_Oaz6SfYI",
-      "published": "2026-12-27T18:10:26-06:00",
-      "published_display": "1 day ago",
-      "views": 8861,
-      "sport": "basketball",
+      "url": "https://www.youtube.com/watch?v=pJNG4uBWbcI",
+      "published": "2026-12-29T23:23:55-06:00",
+      "published_display": "6 hours ago",
+      "views": 481,
+      "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 95
     },
     {
-      "id": "yt-w7IVCq0YBuY",
-      "title": "Iowa State Christmas Wish List | Williams & Blum",
+      "id": "yt-C6_VuhNYhS4",
+      "title": "HIGHLIGHTS: Iowa State 97, New Hampshire 41",
       "channel": "Cyclone Fanatic",
-      "url": "https://www.youtube.com/watch?v=w7IVCq0YBuY",
-      "published": "2026-12-23T10:13:08-06:00",
-      "published_display": "6 days ago",
-      "views": 7827,
+      "url": "https://www.youtube.com/watch?v=C6_VuhNYhS4",
+      "published": "2026-12-29T21:21:34-06:00",
+      "published_display": "8 hours ago",
+      "views": 997,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "cyclone_fanatic",
       "rank_score": 94
-    },
-    {
-      "id": "yt-gErR3UXiv58",
-      "title": "The Mightiest Moments from Iowa, Iowa State, and UNI in 2026",
-      "channel": "Iowa Everywhere",
-      "url": "https://www.youtube.com/watch?v=gErR3UXiv58",
-      "published": "2026-12-24T11:23:13-06:00",
-      "published_display": "5 days ago",
-      "views": 1405,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "iowa_everywhere",
-      "rank_score": 93
     },
     {
       "id": "yt-M7oV0nE_pWo",
@@ -177,12 +165,12 @@
       "channel": "Iowa State Athletics",
       "url": "https://www.youtube.com/watch?v=M7oV0nE_pWo",
       "published": "2026-12-29T11:15:12-06:00",
-      "published_display": "2 hours ago",
-      "views": 24,
+      "published_display": "18 hours ago",
+      "views": 124,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
-      "rank_score": 92
+      "rank_score": 93
     },
     {
       "id": "yt-JrhyltF3V6Y",
@@ -190,12 +178,12 @@
       "channel": "Locked On Cyclones",
       "url": "https://www.youtube.com/watch?v=JrhyltF3V6Y",
       "published": "2026-12-29T07:49:18-06:00",
-      "published_display": "6 hours ago",
-      "views": 98,
+      "published_display": "22 hours ago",
+      "views": 411,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "other",
-      "rank_score": 91
+      "rank_score": 92
     },
     {
       "id": "yt-vYmJjfrfizI",
@@ -204,11 +192,11 @@
       "url": "https://www.youtube.com/watch?v=vYmJjfrfizI",
       "published": "2026-12-11T10:44:55-06:00",
       "published_display": "Dec 11, 2026",
-      "views": 2896,
+      "views": 2934,
       "sport": "basketball",
       "is_daily_clone": false,
       "source_priority": "official",
-      "rank_score": 90
+      "rank_score": 91
     },
     {
       "id": "yt-eQAXFUbI8_0",
@@ -217,24 +205,11 @@
       "url": "https://www.youtube.com/watch?v=eQAXFUbI8_0",
       "published": "2026-11-29T10:34:51-06:00",
       "published_display": "Nov 29, 2026",
-      "views": 1513,
+      "views": 1514,
       "sport": "football",
       "is_daily_clone": false,
       "source_priority": "official",
-      "rank_score": 89
-    },
-    {
-      "id": "yt-dKKrMWiPxOQ",
-      "title": "SHOCK: Iowa State BREAKING The Portal Mold Is EXACTLY What Cyclones Need To Find Big 12 Success",
-      "channel": "Locked On Cyclones",
-      "url": "https://www.youtube.com/watch?v=dKKrMWiPxOQ",
-      "published": "2026-12-28T08:14:39-06:00",
-      "published_display": "1 day ago",
-      "views": 954,
-      "sport": "football",
-      "is_daily_clone": false,
-      "source_priority": "other",
-      "rank_score": 88
+      "rank_score": 90
     },
     {
       "id": "yt-4w9akaWmoVs",
@@ -243,11 +218,11 @@
       "url": "https://www.youtube.com/watch?v=4w9akaWmoVs",
       "published": "2026-12-06T09:42:13-06:00",
       "published_display": "Dec 6, 2026",
-      "views": 938,
+      "views": 947,
       "sport": "basketball",
       "is_daily_clone": false,
       "source_priority": "official",
-      "rank_score": 87
+      "rank_score": 89
     },
     {
       "id": "yt-BHx9nvWp7bc",
@@ -256,14 +231,125 @@
       "url": "https://www.youtube.com/watch?v=BHx9nvWp7bc",
       "published": "2026-12-16T14:50:07-06:00",
       "published_display": "Dec 16, 2026",
-      "views": 585,
+      "views": 595,
       "sport": "football",
+      "is_daily_clone": false,
+      "source_priority": "official",
+      "rank_score": 88
+    },
+    {
+      "id": "yt-nKf_2l-u3LU",
+      "title": "Iowa State Men's Basketball Highlights vs. San Diego State (2026 Players Era)",
+      "channel": "Cyclones.tv",
+      "url": "https://www.youtube.com/watch?v=nKf_2l-u3LU",
+      "published": "2026-11-25T09:07:34-06:00",
+      "published_display": "Nov 25, 2026",
+      "views": 461,
+      "sport": "basketball",
+      "is_daily_clone": false,
+      "source_priority": "official",
+      "rank_score": 87
+    },
+    {
+      "id": "yt-u83LfSINZfo",
+      "title": "Iowa State Men's Basketball Highlights vs. Alcorn State (2026)",
+      "channel": "Cyclones.tv",
+      "url": "https://www.youtube.com/watch?v=u83LfSINZfo",
+      "published": "2026-12-01T21:35:56-06:00",
+      "published_display": "Dec 1, 2026",
+      "views": 440,
+      "sport": "basketball",
       "is_daily_clone": false,
       "source_priority": "official",
       "rank_score": 86
     }
   ],
   "social": [
+    {
+      "id": "cf-watch-otzelberger-toure-and-lipsey-follo",
+      "type": "news",
+      "author": "Cyclone Fanatic",
+      "author_name": "Cyclone Fanatic",
+      "text": "WATCH Otzelberger, Toure and Lipsey following New Hampshire win",
+      "url": "https://cyclonefanatic.com/2026/12/watch-otzelberger-toure-and-lipsey-following-new-hampshire-win/",
+      "published": "2026-12-29T23:29:17-06:00",
+      "published_display": "Dec 29, 2026",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "CF headline",
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 100
+    },
+    {
+      "id": "cf-new-hampshire-recap-with-jake-brend",
+      "type": "news",
+      "author": "Cyclone Fanatic",
+      "author_name": "Cyclone Fanatic",
+      "text": "New Hampshire Recap with Jake Brend",
+      "url": "https://cyclonefanatic.com/2026/12/new-hampshire-recap-with-jake-brend/",
+      "published": "2026-12-29T23:24:41-06:00",
+      "published_display": "Dec 29, 2026",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "CF headline",
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 99
+    },
+    {
+      "id": "cf-toure-de-force-killyan-toure-shines-in-s",
+      "type": "news",
+      "author": "Cyclone Fanatic",
+      "author_name": "Cyclone Fanatic",
+      "text": "TOURE DE FORCE: Killyan Toure shines in season debut as ISU rolls, 97-41",
+      "url": "https://cyclonefanatic.com/2026/12/toure-de-force-killyan-toure-shines-in-season-debut-as-isu-rolls-97-41/",
+      "published": "2026-12-29T23:01:47-06:00",
+      "published_display": "Dec 29, 2026",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "CF headline",
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 98
+    },
+    {
+      "id": "cf-isu-women-will-need-that-little-edge-aga",
+      "type": "news",
+      "author": "Cyclone Fanatic",
+      "author_name": "Cyclone Fanatic",
+      "text": "ISU women will need “that little edge” against No. 10 TCU Wednesday at Hilton",
+      "url": "https://cyclonefanatic.com/2026/12/isu-women-will-need-that-little-edge-against-no-10-tcu-wednesday-at-hilton/",
+      "published": "2026-12-29T18:16:46-06:00",
+      "published_display": "Dec 29, 2026",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "CF headline",
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 97
+    },
+    {
+      "id": "cf-2027-roster-tracker",
+      "type": "news",
+      "author": "Cyclone Fanatic",
+      "author_name": "Cyclone Fanatic",
+      "text": "2027 Roster Tracker",
+      "url": "https://cyclonefanatic.com/2026/12/2027-roster-tracker/",
+      "published": "2026-12-29T15:33:00-06:00",
+      "published_display": "Dec 29, 2026",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "topic": "CF headline",
+      "source_priority": "cyclone_fanatic",
+      "rank_score": 96
+    },
     {
       "id": "cf-it-s-toure-time-isu-star-s-season-debut",
       "type": "news",
@@ -279,109 +365,7 @@
       "views": null,
       "topic": "CF headline",
       "source_priority": "cyclone_fanatic",
-      "rank_score": 100
-    },
-    {
-      "id": "cf-watch-otzelberger-lipsey-and-bond-at-mon",
-      "type": "news",
-      "author": "Cyclone Fanatic",
-      "author_name": "Cyclone Fanatic",
-      "text": "WATCH Otzelberger, Lipsey and Bond at Monday’s press conference",
-      "url": "https://cyclonefanatic.com/2026/12/watch-otzelberger-lipsey-and-bond-at-mondays-press-conference/",
-      "published": "2026-12-28T12:45:21-06:00",
-      "published_display": "Dec 28, 2026",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "topic": "CF headline",
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 99
-    },
-    {
-      "id": "cf-monday-musings-days-like-saturday-are-wh",
-      "type": "news",
-      "author": "Cyclone Fanatic",
-      "author_name": "Cyclone Fanatic",
-      "text": "Monday Musings: Days like Saturday are what make college sports great",
-      "url": "https://cyclonefanatic.com/2026/12/monday-musings-days-like-saturday-are-what-make-college-sports-great/",
-      "published": "2026-12-28T08:22:18-06:00",
-      "published_display": "Dec 28, 2026",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "topic": "CF headline",
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 98
-    },
-    {
-      "id": "cf-iowa-state-lands-commitment-from-2027-ol",
-      "type": "news",
-      "author": "Cyclone Fanatic",
-      "author_name": "Cyclone Fanatic",
-      "text": "Iowa State lands commitment from 2027 OL Gavin Roth",
-      "url": "https://cyclonefanatic.com/2026/12/iowa-state-lands-commitment-from-2027-ol-gavin-roth/",
-      "published": "2026-12-27T22:31:43-06:00",
-      "published_display": "Dec 27, 2026",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "topic": "CF headline",
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 97
-    },
-    {
-      "id": "cf-peterson-55-years-after-losing-its-coach",
-      "type": "news",
-      "author": "Cyclone Fanatic",
-      "author_name": "Cyclone Fanatic",
-      "text": "PETERSON: 55 years after losing its coach at the Liberty Bowl, Iowa State expects less drama this time",
-      "url": "https://cyclonefanatic.com/2026/12/peterson-55-years-after-losing-its-coach-at-the-liberty-bowl-iowa-state-expects-less-drama-this-time/",
-      "published": "2026-12-27T16:01:02-06:00",
-      "published_display": "Dec 27, 2026",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "topic": "CF headline",
-      "source_priority": "cyclone_fanatic",
-      "rank_score": 96
-    },
-    {
-      "id": "cf-2027-roster-tracker",
-      "type": "news",
-      "author": "Cyclone Fanatic",
-      "author_name": "Cyclone Fanatic",
-      "text": "2027 Roster Tracker",
-      "url": "https://cyclonefanatic.com/2026/12/2027-roster-tracker/",
-      "published": "2026-12-23T11:41:00-06:00",
-      "published_display": "Dec 23, 2026",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "topic": "CF headline",
-      "source_priority": "cyclone_fanatic",
       "rank_score": 95
-    },
-    {
-      "id": "ie-the-mightiest-moments-from-iowa-iowa-sta",
-      "type": "news",
-      "author": "Iowa Everywhere",
-      "author_name": "Iowa Everywhere",
-      "text": "The Mightiest Moments from Iowa, Iowa State, and UNI in 2026 (YouTube)",
-      "url": "https://www.youtube.com/watch?v=gErR3UXiv58",
-      "published": "2026-12-24T11:23:13-06:00",
-      "published_display": "Dec 24, 2026",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "topic": "Iowa Everywhere",
-      "source_priority": "iowa_everywhere",
-      "rank_score": 94
     },
     {
       "id": "x-2098256013858165182",
@@ -393,12 +377,12 @@
       "published": "2026-09-10T22:43:12-05:00",
       "published_display": "Sep 10, 2026",
       "likes": 5813,
-      "retweets": 738,
+      "retweets": 737,
       "replies": 53,
-      "views": 123324,
+      "views": 123327,
       "topic": "Cyclones in the NFL — Brock Purdy",
       "source_priority": "other",
-      "rank_score": 93
+      "rank_score": 94
     },
     {
       "id": "x-2099592706225832265",
@@ -412,10 +396,10 @@
       "likes": 2751,
       "retweets": 159,
       "replies": 20,
-      "views": 63906,
+      "views": 63907,
       "topic": "Cyclones in the NFL",
       "source_priority": "other",
-      "rank_score": 92
+      "rank_score": 93
     },
     {
       "id": "x-2096309361005969853",
@@ -429,10 +413,10 @@
       "likes": 1245,
       "retweets": 225,
       "replies": 9,
-      "views": 899819,
+      "views": 899825,
       "topic": "Official — SEMO highlight",
       "source_priority": "other",
-      "rank_score": 91
+      "rank_score": 92
     },
     {
       "id": "news-2026-9-16-football-cyclones-in-the-nfl-2",
@@ -449,7 +433,7 @@
       "views": null,
       "topic": "Official news",
       "source_priority": "official",
-      "rank_score": 90
+      "rank_score": 91
     },
     {
       "id": "news-2026-9-15-football-primer-iowa-state-vs",
@@ -466,7 +450,7 @@
       "views": null,
       "topic": "Gameday primer",
       "source_priority": "official",
-      "rank_score": 89
+      "rank_score": 90
     },
     {
       "id": "x-2099262200737128671",
@@ -483,7 +467,7 @@
       "views": 38374,
       "topic": "Official social",
       "source_priority": "other",
-      "rank_score": 88
+      "rank_score": 89
     },
     {
       "id": "news-2026-9-14-football-iowa-state-utah-to-ki",
@@ -500,7 +484,7 @@
       "views": null,
       "topic": "Schedule",
       "source_priority": "official",
-      "rank_score": 87
+      "rank_score": 88
     },
     {
       "id": "x-2126803367695421575",
@@ -511,10 +495,27 @@
       "url": "https://x.com/CycloneFB/status/2126803367695421575",
       "published": "2026-11-28T16:20:11-06:00",
       "published_display": "Nov 28, 2026",
-      "likes": 3121,
+      "likes": 3122,
       "retweets": 389,
       "replies": 32,
-      "views": 122656,
+      "views": 122745,
+      "topic": "X / social",
+      "source_priority": "other",
+      "rank_score": 87
+    },
+    {
+      "id": "x-2121660283835875559",
+      "type": "x",
+      "author": "@CycloneFB",
+      "author_name": "Iowa State Football",
+      "text": "may we have your attention?\n\n@HeismanTrophy",
+      "url": "https://x.com/CycloneFB/status/2121660283835875559",
+      "published": "2026-11-14T11:43:24-06:00",
+      "published_display": "Nov 14, 2026",
+      "likes": 2761,
+      "retweets": 409,
+      "replies": 31,
+      "views": 153246,
       "topic": "X / social",
       "source_priority": "other",
       "rank_score": 86
